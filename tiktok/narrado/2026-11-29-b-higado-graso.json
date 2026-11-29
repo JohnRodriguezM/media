@@ -1,0 +1,81 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "molecule",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "METABOLISMO",
+   "big": "1/3",
+   "sub": "DE LOS ADULTOS",
+   "size": 300,
+   "pause": 0.2,
+   "say": "Uno de cada tres adultos tiene hígado graso.",
+   "show": "1 de cada 3 adultos tiene hígado graso."
+  },
+  {
+   "vis": "texto",
+   "label": "CASI NUNCA DA SÍNTOMAS",
+   "say": "Y muchos no lo saben: casi nunca da síntomas.",
+   "show": "Y muchos no lo saben: casi nunca da síntomas."
+  },
+  {
+   "vis": "mito",
+   "text": "Solo pasa si tomas alcohol",
+   "say": "No es solo por alcohol: también aparece en personas que casi no beben.",
+   "show": "No es solo por alcohol: también aparece en personas que casi no beben."
+  },
+  {
+   "vis": "lista",
+   "title": "SE ASOCIA A",
+   "items": [
+    "Cintura grande",
+    "Resistencia a la insulina",
+    "Diabetes tipo 2"
+   ],
+   "icon": "→",
+   "color": "#ffc46b",
+   "say": "Se asocia a cintura grande, resistencia a la insulina y diabetes tipo dos.",
+   "show": "Se asocia a cintura grande, resistencia a la insulina y diabetes tipo 2."
+  },
+  {
+   "vis": "barras",
+   "label": "GRASA EN EL HÍGADO",
+   "from": 0.85,
+   "to": 0.4,
+   "color": "#ffc46b",
+   "say": "La buena noticia: el hígado puede mejorar. Bajar de peso reduce su grasa.",
+   "show": "La buena noticia: el hígado puede mejorar. Bajar de peso reduce su grasa."
+  },
+  {
+   "vis": "dato",
+   "label": "BAJAR DE PESO",
+   "value": "7-10",
+   "unit": "% DEL PESO",
+   "say": "Perder entre siete y diez por ciento del peso puede mejorar también la inflamación.",
+   "show": "Perder entre 7 y 10 por ciento del peso puede mejorar también la inflamación."
+  },
+  {
+   "vis": "texto",
+   "label": "MOVERTE AYUDA",
+   "say": "El ejercicio ayuda, incluso si el peso casi no baja.",
+   "show": "El ejercicio ayuda, incluso si el peso casi no baja."
+  },
+  {
+   "vis": "sello",
+   "text": "PREGUNTA A TU MÉDICO",
+   "color": "#73eff7",
+   "say": "Si tienes diabetes o cintura grande, pregúntale a tu médico por tu hígado.",
+   "show": "Si tienes diabetes o cintura grande, pregúntale a tu médico por tu hígado."
+  },
+  {
+   "vis": "cierre",
+   "next": "LA GRASA VISCERAL",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para entender la grasa visceral.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para entender la grasa visceral."
+  }
+ ],
+ "description": "Hígado graso: 1 de cada 3 adultos 👇\n\n→ Cerca de 1 de cada 3 adultos tiene hígado graso, y muchos no lo saben: casi nunca da síntomas.\n❌ Mito: \"solo pasa si tomas alcohol\". También aparece en personas que casi no beben.\n→ Se asocia a cintura grande, resistencia a la insulina y diabetes tipo 2.\n→ La buena noticia: el hígado puede mejorar. Bajar de peso reduce su grasa, y perder entre 7 y 10% del peso puede mejorar también la inflamación.\n→ El ejercicio ayuda, incluso si el peso casi no baja.\n⚠️ Si tienes diabetes o cintura grande, pregúntale a tu médico por tu hígado.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Te han dicho alguna vez que tienes hígado graso? Te leo en comentarios.\n\nPróximo video: LA GRASA VISCERAL\n\n#higadograso #metabolismo #insulina #diabetes #salud #medicina #hormonas #nutricion #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "Hígado graso: 1 de cada 3 adultos 👇\n\n→ Cerca de 1 de cada 3 adultos tiene hígado graso, y muchos no lo saben: casi nunca da síntomas.\n❌ Mito: \"solo pasa si tomas alcohol\". También aparece en personas que casi no beben.\n→ Se asocia a cintura grande, resistencia a la insulina y diabetes tipo 2.\n→ La buena noticia: el hígado puede mejorar. Bajar de peso reduce su grasa, y perder entre 7 y 10% del peso puede mejorar también la inflamación.\n→ El ejercicio ayuda, incluso si el peso casi no baja.\n⚠️ Si tienes diabetes o cintura grande, pregúntale a tu médico por tu hígado.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Te han dicho alguna vez que tienes hígado graso? Te leo en comentarios.\n\nPróximo video: LA GRASA VISCERAL\n\n#higadograso #metabolismo #salud #medicina #dosisdeciencia"
+}

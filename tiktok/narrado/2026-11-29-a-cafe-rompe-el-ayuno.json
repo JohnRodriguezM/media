@@ -1,0 +1,87 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO · CAFÉ",
+   "big": "2",
+   "sub": "KCAL EN UNA TAZA",
+   "size": 340,
+   "pause": 0.2,
+   "say": "Una taza de café negro: unas dos calorías.",
+   "show": "Una taza de café negro: unas 2 calorías."
+  },
+  {
+   "vis": "texto",
+   "label": "NEGRO Y SIN AZÚCAR: NO",
+   "say": "¿Rompe tu ayuno? Si es negro y sin azúcar, en la práctica no.",
+   "show": "¿Rompe tu ayuno? Si es negro y sin azúcar, en la práctica no."
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "NO LO ROMPE",
+    "text": "Café negro, agua, té"
+   },
+   "b": {
+    "title": "SÍ LO ROMPE",
+    "text": "Azúcar, leche, crema"
+   },
+   "say": "Lo que sí lo rompe: azúcar, leche, crema o panela.",
+   "show": "Lo que sí lo rompe: azúcar, leche, crema o panela."
+  },
+  {
+   "vis": "sello",
+   "text": "ZONA GRIS",
+   "color": "#ffc46b",
+   "say": "¿Y los endulzantes sin calorías? Zona gris: la evidencia es mixta.",
+   "show": "¿Y los endulzantes sin calorías? Zona gris: la evidencia es mixta."
+  },
+  {
+   "vis": "dato",
+   "label": "LÍMITE EN ADULTOS SANOS",
+   "value": "400",
+   "unit": "MG ≈ 3-4 TAZAS",
+   "say": "En adultos sanos, el límite son unos cuatrocientos miligramos de cafeína al día.",
+   "show": "En adultos sanos, el límite son unos 400 miligramos de cafeína al día."
+  },
+  {
+   "vis": "linea",
+   "h": 14,
+   "label": "ÚLTIMO CAFÉ: TEMPRANO",
+   "label2": "CUIDA TU SUEÑO",
+   "say": "La cafeína dura horas: tomarlo tarde puede quitarte sueño.",
+   "show": "La cafeína dura horas: tomarlo tarde puede quitarte sueño."
+  },
+  {
+   "vis": "texto",
+   "label": "¿ACIDEZ? CONSULTA",
+   "say": "¿Acidez o palpitaciones en ayunas? Coméntalo con tu médico.",
+   "show": "¿Acidez o palpitaciones en ayunas? Coméntalo con tu médico."
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA ANTES SI",
+   "items": [
+    "Embarazo o lactancia",
+    "Diabetes con medicamentos",
+    "Arritmias"
+   ],
+   "icon": "!",
+   "color": "#ff6b57",
+   "say": "Con embarazo, diabetes en tratamiento o arritmias, pregunta a tu médico antes.",
+   "show": "Con embarazo, diabetes en tratamiento o arritmias, pregunta a tu médico antes."
+  },
+  {
+   "vis": "cierre",
+   "next": "AYUNO DESPUÉS DE LOS 50",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para el ayuno después de los cincuenta.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para el ayuno después de los 50."
+  }
+ ],
+ "description": "¿El café rompe el ayuno? 👇\n\n→ Una taza de café negro tiene unas 2 calorías y nada de azúcar: en la práctica no rompe el ayuno.\n❌ Sí lo rompen el azúcar, la leche, la crema o la panela.\n⚠️ Endulzantes sin calorías: zona gris, la evidencia es mixta.\n→ En adultos sanos, el límite es de unos 400 mg de cafeína al día (≈3-4 tazas).\n→ La cafeína dura horas en el cuerpo: tómalo temprano para cuidar tu sueño.\n⚠️ Si en ayunas te da acidez o palpitaciones, coméntalo con tu médico.\n⚠️ Con embarazo o lactancia, diabetes en tratamiento o arritmias, pregunta a tu médico antes.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Cómo tomas tu café durante el ayuno? Te leo en comentarios.\n\nPróximo video: AYUNO DESPUÉS DE LOS 50\n\n#ayuno #ayunointermitente #cafe #cafeina #nutricion #salud #metabolismo #medicina #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "¿El café rompe el ayuno? 👇\n\n→ Una taza de café negro tiene unas 2 calorías y nada de azúcar: en la práctica no rompe el ayuno.\n❌ Sí lo rompen el azúcar, la leche, la crema o la panela.\n⚠️ Endulzantes sin calorías: zona gris, la evidencia es mixta.\n→ En adultos sanos, el límite es de unos 400 mg de cafeína al día (≈3-4 tazas).\n→ La cafeína dura horas en el cuerpo: tómalo temprano para cuidar tu sueño.\n⚠️ Si en ayunas te da acidez o palpitaciones, coméntalo con tu médico.\n⚠️ Con embarazo o lactancia, diabetes en tratamiento o arritmias, pregunta a tu médico antes.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Cómo tomas tu café durante el ayuno? Te leo en comentarios.\n\nPróximo video: AYUNO DESPUÉS DE LOS 50\n\n#ayuno #ayunointermitente #cafe #salud #dosisdeciencia"
+}

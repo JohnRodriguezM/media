@@ -1,0 +1,640 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO · CAFÉ",
+   "big": "2",
+   "sub": "KCAL EN UNA TAZA",
+   "size": 340,
+   "pause": 0.2,
+   "say": "Una taza de café negro: unas dos calorías.",
+   "show": "Una taza de café negro: unas 2 calorías.",
+   "start": 0.45,
+   "end": 2.929,
+   "words": [
+    {
+     "w": "Una",
+     "s": 0.45,
+     "e": 0.76
+    },
+    {
+     "w": "taza",
+     "s": 0.76,
+     "e": 1.07
+    },
+    {
+     "w": "de",
+     "s": 1.07,
+     "e": 1.235
+    },
+    {
+     "w": "café",
+     "s": 1.235,
+     "e": 1.545
+    },
+    {
+     "w": "negro:",
+     "s": 1.545,
+     "e": 1.855
+    },
+    {
+     "w": "unas",
+     "s": 1.855,
+     "e": 2.165
+    },
+    {
+     "w": "2",
+     "s": 2.165,
+     "e": 2.475
+    },
+    {
+     "w": "calorías.",
+     "s": 2.475,
+     "e": 2.929
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "NEGRO Y SIN AZÚCAR: NO",
+   "say": "¿Rompe tu ayuno? Si es negro y sin azúcar, en la práctica no.",
+   "show": "¿Rompe tu ayuno? Si es negro y sin azúcar, en la práctica no.",
+   "start": 3.129,
+   "end": 6.525,
+   "words": [
+    {
+     "w": "¿Rompe",
+     "s": 3.129,
+     "e": 3.447
+    },
+    {
+     "w": "tu",
+     "s": 3.447,
+     "e": 3.617
+    },
+    {
+     "w": "ayuno?",
+     "s": 3.617,
+     "e": 4.083
+    },
+    {
+     "w": "Si",
+     "s": 4.083,
+     "e": 4.253
+    },
+    {
+     "w": "es",
+     "s": 4.253,
+     "e": 4.423
+    },
+    {
+     "w": "negro",
+     "s": 4.423,
+     "e": 4.742
+    },
+    {
+     "w": "y",
+     "s": 4.742,
+     "e": 4.912
+    },
+    {
+     "w": "sin",
+     "s": 4.912,
+     "e": 5.082
+    },
+    {
+     "w": "azúcar,",
+     "s": 5.082,
+     "e": 5.548
+    },
+    {
+     "w": "en",
+     "s": 5.548,
+     "e": 5.718
+    },
+    {
+     "w": "la",
+     "s": 5.718,
+     "e": 5.888
+    },
+    {
+     "w": "práctica",
+     "s": 5.888,
+     "e": 6.354
+    },
+    {
+     "w": "no.",
+     "s": 6.354,
+     "e": 6.525
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "NO LO ROMPE",
+    "text": "Café negro, agua, té"
+   },
+   "b": {
+    "title": "SÍ LO ROMPE",
+    "text": "Azúcar, leche, crema"
+   },
+   "say": "Lo que sí lo rompe: azúcar, leche, crema o panela.",
+   "show": "Lo que sí lo rompe: azúcar, leche, crema o panela.",
+   "start": 6.805,
+   "end": 9.561,
+   "words": [
+    {
+     "w": "Lo",
+     "s": 6.805,
+     "e": 6.976
+    },
+    {
+     "w": "que",
+     "s": 6.976,
+     "e": 7.147
+    },
+    {
+     "w": "sí",
+     "s": 7.147,
+     "e": 7.319
+    },
+    {
+     "w": "lo",
+     "s": 7.319,
+     "e": 7.49
+    },
+    {
+     "w": "rompe:",
+     "s": 7.49,
+     "e": 7.81
+    },
+    {
+     "w": "azúcar,",
+     "s": 7.81,
+     "e": 8.28
+    },
+    {
+     "w": "leche,",
+     "s": 8.28,
+     "e": 8.6
+    },
+    {
+     "w": "crema",
+     "s": 8.6,
+     "e": 8.92
+    },
+    {
+     "w": "o",
+     "s": 8.92,
+     "e": 9.091
+    },
+    {
+     "w": "panela.",
+     "s": 9.091,
+     "e": 9.561
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "text": "ZONA GRIS",
+   "color": "#ffc46b",
+   "say": "¿Y los endulzantes sin calorías? Zona gris: la evidencia es mixta.",
+   "show": "¿Y los endulzantes sin calorías? Zona gris: la evidencia es mixta.",
+   "start": 9.841,
+   "end": 13.45,
+   "words": [
+    {
+     "w": "¿Y",
+     "s": 9.841,
+     "e": 10.024
+    },
+    {
+     "w": "los",
+     "s": 10.024,
+     "e": 10.207
+    },
+    {
+     "w": "endulzantes",
+     "s": 10.207,
+     "e": 10.868
+    },
+    {
+     "w": "sin",
+     "s": 10.868,
+     "e": 11.052
+    },
+    {
+     "w": "calorías?",
+     "s": 11.052,
+     "e": 11.554
+    },
+    {
+     "w": "Zona",
+     "s": 11.554,
+     "e": 11.896
+    },
+    {
+     "w": "gris:",
+     "s": 11.896,
+     "e": 12.079
+    },
+    {
+     "w": "la",
+     "s": 12.079,
+     "e": 12.263
+    },
+    {
+     "w": "evidencia",
+     "s": 12.263,
+     "e": 12.924
+    },
+    {
+     "w": "es",
+     "s": 12.924,
+     "e": 13.107
+    },
+    {
+     "w": "mixta.",
+     "s": 13.107,
+     "e": 13.45
+    }
+   ]
+  },
+  {
+   "vis": "dato",
+   "label": "LÍMITE EN ADULTOS SANOS",
+   "value": "400",
+   "unit": "MG ≈ 3-4 TAZAS",
+   "say": "En adultos sanos, el límite son unos cuatrocientos miligramos de cafeína al día.",
+   "show": "En adultos sanos, el límite son unos 400 miligramos de cafeína al día.",
+   "start": 13.73,
+   "end": 18.214,
+   "words": [
+    {
+     "w": "En",
+     "s": 13.73,
+     "e": 13.908
+    },
+    {
+     "w": "adultos",
+     "s": 13.908,
+     "e": 14.396
+    },
+    {
+     "w": "sanos,",
+     "s": 14.396,
+     "e": 14.729
+    },
+    {
+     "w": "el",
+     "s": 14.729,
+     "e": 14.907
+    },
+    {
+     "w": "límite",
+     "s": 14.907,
+     "e": 15.395
+    },
+    {
+     "w": "son",
+     "s": 15.395,
+     "e": 15.573
+    },
+    {
+     "w": "unos",
+     "s": 15.573,
+     "e": 15.906
+    },
+    {
+     "w": "400",
+     "s": 15.906,
+     "e": 16.549
+    },
+    {
+     "w": "miligramos",
+     "s": 16.549,
+     "e": 17.192
+    },
+    {
+     "w": "de",
+     "s": 17.192,
+     "e": 17.37
+    },
+    {
+     "w": "cafeína",
+     "s": 17.37,
+     "e": 17.858
+    },
+    {
+     "w": "al",
+     "s": 17.858,
+     "e": 18.036
+    },
+    {
+     "w": "día.",
+     "s": 18.036,
+     "e": 18.214
+    }
+   ]
+  },
+  {
+   "vis": "linea",
+   "h": 14,
+   "label": "ÚLTIMO CAFÉ: TEMPRANO",
+   "label2": "CUIDA TU SUEÑO",
+   "say": "La cafeína dura horas: tomarlo tarde puede quitarte sueño.",
+   "show": "La cafeína dura horas: tomarlo tarde puede quitarte sueño.",
+   "start": 18.494,
+   "end": 21.847,
+   "words": [
+    {
+     "w": "La",
+     "s": 18.494,
+     "e": 18.674
+    },
+    {
+     "w": "cafeína",
+     "s": 18.674,
+     "e": 19.169
+    },
+    {
+     "w": "dura",
+     "s": 19.169,
+     "e": 19.507
+    },
+    {
+     "w": "horas:",
+     "s": 19.507,
+     "e": 19.845
+    },
+    {
+     "w": "tomarlo",
+     "s": 19.845,
+     "e": 20.339
+    },
+    {
+     "w": "tarde",
+     "s": 20.339,
+     "e": 20.677
+    },
+    {
+     "w": "puede",
+     "s": 20.677,
+     "e": 21.015
+    },
+    {
+     "w": "quitarte",
+     "s": 21.015,
+     "e": 21.509
+    },
+    {
+     "w": "sueño.",
+     "s": 21.509,
+     "e": 21.847
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "¿ACIDEZ? CONSULTA",
+   "say": "¿Acidez o palpitaciones en ayunas? Coméntalo con tu médico.",
+   "show": "¿Acidez o palpitaciones en ayunas? Coméntalo con tu médico.",
+   "start": 22.127,
+   "end": 25.736,
+   "words": [
+    {
+     "w": "¿Acidez",
+     "s": 22.127,
+     "e": 22.614
+    },
+    {
+     "w": "o",
+     "s": 22.614,
+     "e": 22.792
+    },
+    {
+     "w": "palpitaciones",
+     "s": 22.792,
+     "e": 23.588
+    },
+    {
+     "w": "en",
+     "s": 23.588,
+     "e": 23.766
+    },
+    {
+     "w": "ayunas?",
+     "s": 23.766,
+     "e": 24.253
+    },
+    {
+     "w": "Coméntalo",
+     "s": 24.253,
+     "e": 24.894
+    },
+    {
+     "w": "con",
+     "s": 24.894,
+     "e": 25.072
+    },
+    {
+     "w": "tu",
+     "s": 25.072,
+     "e": 25.25
+    },
+    {
+     "w": "médico.",
+     "s": 25.25,
+     "e": 25.736
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA ANTES SI",
+   "items": [
+    "Embarazo o lactancia",
+    "Diabetes con medicamentos",
+    "Arritmias"
+   ],
+   "icon": "!",
+   "color": "#ff6b57",
+   "say": "Con embarazo, diabetes en tratamiento o arritmias, pregunta a tu médico antes.",
+   "show": "Con embarazo, diabetes en tratamiento o arritmias, pregunta a tu médico antes.",
+   "start": 26.016,
+   "end": 30.564,
+   "words": [
+    {
+     "w": "Con",
+     "s": 26.016,
+     "e": 26.198
+    },
+    {
+     "w": "embarazo,",
+     "s": 26.198,
+     "e": 26.853
+    },
+    {
+     "w": "diabetes",
+     "s": 26.853,
+     "e": 27.351
+    },
+    {
+     "w": "en",
+     "s": 27.351,
+     "e": 27.532
+    },
+    {
+     "w": "tratamiento",
+     "s": 27.532,
+     "e": 28.188
+    },
+    {
+     "w": "o",
+     "s": 28.188,
+     "e": 28.369
+    },
+    {
+     "w": "arritmias,",
+     "s": 28.369,
+     "e": 28.867
+    },
+    {
+     "w": "pregunta",
+     "s": 28.867,
+     "e": 29.364
+    },
+    {
+     "w": "a",
+     "s": 29.364,
+     "e": 29.546
+    },
+    {
+     "w": "tu",
+     "s": 29.546,
+     "e": 29.727
+    },
+    {
+     "w": "médico",
+     "s": 29.727,
+     "e": 30.225
+    },
+    {
+     "w": "antes.",
+     "s": 30.225,
+     "e": 30.564
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "AYUNO DESPUÉS DE LOS 50",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para el ayuno después de los cincuenta.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para el ayuno después de los 50.",
+   "start": 30.844,
+   "end": 36.096,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 30.844,
+     "e": 31.293
+    },
+    {
+     "w": "tu",
+     "s": 31.293,
+     "e": 31.457
+    },
+    {
+     "w": "ventana",
+     "s": 31.457,
+     "e": 31.906
+    },
+    {
+     "w": "de",
+     "s": 31.906,
+     "e": 32.07
+    },
+    {
+     "w": "ayuno",
+     "s": 32.07,
+     "e": 32.519
+    },
+    {
+     "w": "en",
+     "s": 32.519,
+     "e": 32.683
+    },
+    {
+     "w": "el",
+     "s": 32.683,
+     "e": 32.847
+    },
+    {
+     "w": "link",
+     "s": 32.847,
+     "e": 33.011
+    },
+    {
+     "w": "de",
+     "s": 33.011,
+     "e": 33.174
+    },
+    {
+     "w": "mi",
+     "s": 33.174,
+     "e": 33.338
+    },
+    {
+     "w": "perfil.",
+     "s": 33.338,
+     "e": 33.645
+    },
+    {
+     "w": "Sígueme",
+     "s": 33.645,
+     "e": 34.094
+    },
+    {
+     "w": "para",
+     "s": 34.094,
+     "e": 34.4
+    },
+    {
+     "w": "el",
+     "s": 34.4,
+     "e": 34.564
+    },
+    {
+     "w": "ayuno",
+     "s": 34.564,
+     "e": 35.013
+    },
+    {
+     "w": "después",
+     "s": 35.013,
+     "e": 35.319
+    },
+    {
+     "w": "de",
+     "s": 35.319,
+     "e": 35.483
+    },
+    {
+     "w": "los",
+     "s": 35.483,
+     "e": 35.647
+    },
+    {
+     "w": "50.",
+     "s": 35.647,
+     "e": 36.096
+    }
+   ]
+  }
+ ],
+ "total": 37.49616666666667,
+ "scene3d": "cell"
+}

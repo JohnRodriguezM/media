@@ -1,0 +1,664 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "METABOLISMO",
+   "big": "1/3",
+   "sub": "DE LOS ADULTOS",
+   "size": 300,
+   "pause": 0.2,
+   "say": "Uno de cada tres adultos tiene hígado graso.",
+   "show": "1 de cada 3 adultos tiene hígado graso.",
+   "start": 0.45,
+   "end": 3.206,
+   "words": [
+    {
+     "w": "1",
+     "s": 0.45,
+     "e": 0.776
+    },
+    {
+     "w": "de",
+     "s": 0.776,
+     "e": 0.95
+    },
+    {
+     "w": "cada",
+     "s": 0.95,
+     "e": 1.275
+    },
+    {
+     "w": "3",
+     "s": 1.275,
+     "e": 1.601
+    },
+    {
+     "w": "adultos",
+     "s": 1.601,
+     "e": 2.078
+    },
+    {
+     "w": "tiene",
+     "s": 2.078,
+     "e": 2.403
+    },
+    {
+     "w": "hígado",
+     "s": 2.403,
+     "e": 2.88
+    },
+    {
+     "w": "graso.",
+     "s": 2.88,
+     "e": 3.206
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "CASI NUNCA DA SÍNTOMAS",
+   "say": "Y muchos no lo saben: casi nunca da síntomas.",
+   "show": "Y muchos no lo saben: casi nunca da síntomas.",
+   "start": 3.406,
+   "end": 6.1,
+   "words": [
+    {
+     "w": "Y",
+     "s": 3.406,
+     "e": 3.595
+    },
+    {
+     "w": "muchos",
+     "s": 3.595,
+     "e": 3.95
+    },
+    {
+     "w": "no",
+     "s": 3.95,
+     "e": 4.139
+    },
+    {
+     "w": "lo",
+     "s": 4.139,
+     "e": 4.329
+    },
+    {
+     "w": "saben:",
+     "s": 4.329,
+     "e": 4.683
+    },
+    {
+     "w": "casi",
+     "s": 4.683,
+     "e": 5.037
+    },
+    {
+     "w": "nunca",
+     "s": 5.037,
+     "e": 5.392
+    },
+    {
+     "w": "da",
+     "s": 5.392,
+     "e": 5.581
+    },
+    {
+     "w": "síntomas.",
+     "s": 5.581,
+     "e": 6.1
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "Solo pasa si tomas alcohol",
+   "say": "No es solo por alcohol: también aparece en personas que casi no beben.",
+   "show": "No es solo por alcohol: también aparece en personas que casi no beben.",
+   "start": 6.38,
+   "end": 10.139,
+   "words": [
+    {
+     "w": "No",
+     "s": 6.38,
+     "e": 6.547
+    },
+    {
+     "w": "es",
+     "s": 6.547,
+     "e": 6.713
+    },
+    {
+     "w": "solo",
+     "s": 6.713,
+     "e": 7.025
+    },
+    {
+     "w": "por",
+     "s": 7.025,
+     "e": 7.191
+    },
+    {
+     "w": "alcohol:",
+     "s": 7.191,
+     "e": 7.647
+    },
+    {
+     "w": "también",
+     "s": 7.647,
+     "e": 7.959
+    },
+    {
+     "w": "aparece",
+     "s": 7.959,
+     "e": 8.56
+    },
+    {
+     "w": "en",
+     "s": 8.56,
+     "e": 8.727
+    },
+    {
+     "w": "personas",
+     "s": 8.727,
+     "e": 9.183
+    },
+    {
+     "w": "que",
+     "s": 9.183,
+     "e": 9.349
+    },
+    {
+     "w": "casi",
+     "s": 9.349,
+     "e": 9.661
+    },
+    {
+     "w": "no",
+     "s": 9.661,
+     "e": 9.827
+    },
+    {
+     "w": "beben.",
+     "s": 9.827,
+     "e": 10.139
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "SE ASOCIA A",
+   "items": [
+    "Cintura grande",
+    "Resistencia a la insulina",
+    "Diabetes tipo 2"
+   ],
+   "icon": "→",
+   "color": "#ffc46b",
+   "say": "Se asocia a cintura grande, resistencia a la insulina y diabetes tipo dos.",
+   "show": "Se asocia a cintura grande, resistencia a la insulina y diabetes tipo 2.",
+   "start": 10.419,
+   "end": 14.796,
+   "words": [
+    {
+     "w": "Se",
+     "s": 10.419,
+     "e": 10.587
+    },
+    {
+     "w": "asocia",
+     "s": 10.587,
+     "e": 11.047
+    },
+    {
+     "w": "a",
+     "s": 11.047,
+     "e": 11.215
+    },
+    {
+     "w": "cintura",
+     "s": 11.215,
+     "e": 11.676
+    },
+    {
+     "w": "grande,",
+     "s": 11.676,
+     "e": 11.99
+    },
+    {
+     "w": "resistencia",
+     "s": 11.99,
+     "e": 12.596
+    },
+    {
+     "w": "a",
+     "s": 12.596,
+     "e": 12.764
+    },
+    {
+     "w": "la",
+     "s": 12.764,
+     "e": 12.932
+    },
+    {
+     "w": "insulina",
+     "s": 12.932,
+     "e": 13.539
+    },
+    {
+     "w": "y",
+     "s": 13.539,
+     "e": 13.707
+    },
+    {
+     "w": "diabetes",
+     "s": 13.707,
+     "e": 14.167
+    },
+    {
+     "w": "tipo",
+     "s": 14.167,
+     "e": 14.482
+    },
+    {
+     "w": "2.",
+     "s": 14.482,
+     "e": 14.796
+    }
+   ]
+  },
+  {
+   "vis": "barras",
+   "label": "GRASA EN EL HÍGADO",
+   "from": 0.85,
+   "to": 0.4,
+   "color": "#ffc46b",
+   "say": "La buena noticia: el hígado puede mejorar. Bajar de peso reduce su grasa.",
+   "show": "La buena noticia: el hígado puede mejorar. Bajar de peso reduce su grasa.",
+   "start": 15.076,
+   "end": 19.216,
+   "words": [
+    {
+     "w": "La",
+     "s": 15.076,
+     "e": 15.246
+    },
+    {
+     "w": "buena",
+     "s": 15.246,
+     "e": 15.565
+    },
+    {
+     "w": "noticia:",
+     "s": 15.565,
+     "e": 16.031
+    },
+    {
+     "w": "el",
+     "s": 16.031,
+     "e": 16.202
+    },
+    {
+     "w": "hígado",
+     "s": 16.202,
+     "e": 16.668
+    },
+    {
+     "w": "puede",
+     "s": 16.668,
+     "e": 16.987
+    },
+    {
+     "w": "mejorar.",
+     "s": 16.987,
+     "e": 17.453
+    },
+    {
+     "w": "Bajar",
+     "s": 17.453,
+     "e": 17.772
+    },
+    {
+     "w": "de",
+     "s": 17.772,
+     "e": 17.942
+    },
+    {
+     "w": "peso",
+     "s": 17.942,
+     "e": 18.261
+    },
+    {
+     "w": "reduce",
+     "s": 18.261,
+     "e": 18.727
+    },
+    {
+     "w": "su",
+     "s": 18.727,
+     "e": 18.898
+    },
+    {
+     "w": "grasa.",
+     "s": 18.898,
+     "e": 19.216
+    }
+   ]
+  },
+  {
+   "vis": "dato",
+   "label": "BAJAR DE PESO",
+   "value": "7-10",
+   "unit": "% DEL PESO",
+   "say": "Perder entre siete y diez por ciento del peso puede mejorar también la inflamación.",
+   "show": "Perder entre 7 y 10 por ciento del peso puede mejorar también la inflamación.",
+   "start": 19.496,
+   "end": 24.023,
+   "words": [
+    {
+     "w": "Perder",
+     "s": 19.496,
+     "e": 19.819
+    },
+    {
+     "w": "entre",
+     "s": 19.819,
+     "e": 20.143
+    },
+    {
+     "w": "7",
+     "s": 20.143,
+     "e": 20.466
+    },
+    {
+     "w": "y",
+     "s": 20.466,
+     "e": 20.639
+    },
+    {
+     "w": "10",
+     "s": 20.639,
+     "e": 21.113
+    },
+    {
+     "w": "por",
+     "s": 21.113,
+     "e": 21.286
+    },
+    {
+     "w": "ciento",
+     "s": 21.286,
+     "e": 21.609
+    },
+    {
+     "w": "del",
+     "s": 21.609,
+     "e": 21.782
+    },
+    {
+     "w": "peso",
+     "s": 21.782,
+     "e": 22.105
+    },
+    {
+     "w": "puede",
+     "s": 22.105,
+     "e": 22.429
+    },
+    {
+     "w": "mejorar",
+     "s": 22.429,
+     "e": 22.902
+    },
+    {
+     "w": "también",
+     "s": 22.902,
+     "e": 23.226
+    },
+    {
+     "w": "la",
+     "s": 23.226,
+     "e": 23.399
+    },
+    {
+     "w": "inflamación.",
+     "s": 23.399,
+     "e": 24.023
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "MOVERTE AYUDA",
+   "say": "El ejercicio ayuda, incluso si el peso casi no baja.",
+   "show": "El ejercicio ayuda, incluso si el peso casi no baja.",
+   "start": 24.303,
+   "end": 27.379,
+   "words": [
+    {
+     "w": "El",
+     "s": 24.303,
+     "e": 24.467
+    },
+    {
+     "w": "ejercicio",
+     "s": 24.467,
+     "e": 25.061
+    },
+    {
+     "w": "ayuda,",
+     "s": 25.061,
+     "e": 25.512
+    },
+    {
+     "w": "incluso",
+     "s": 25.512,
+     "e": 25.962
+    },
+    {
+     "w": "si",
+     "s": 25.962,
+     "e": 26.127
+    },
+    {
+     "w": "el",
+     "s": 26.127,
+     "e": 26.292
+    },
+    {
+     "w": "peso",
+     "s": 26.292,
+     "e": 26.599
+    },
+    {
+     "w": "casi",
+     "s": 26.599,
+     "e": 26.907
+    },
+    {
+     "w": "no",
+     "s": 26.907,
+     "e": 27.071
+    },
+    {
+     "w": "baja.",
+     "s": 27.071,
+     "e": 27.379
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "text": "PREGUNTA A TU MÉDICO",
+   "color": "#73eff7",
+   "say": "Si tienes diabetes o cintura grande, pregúntale a tu médico por tu hígado.",
+   "show": "Si tienes diabetes o cintura grande, pregúntale a tu médico por tu hígado.",
+   "start": 27.659,
+   "end": 31.798,
+   "words": [
+    {
+     "w": "Si",
+     "s": 27.659,
+     "e": 27.829
+    },
+    {
+     "w": "tienes",
+     "s": 27.829,
+     "e": 28.148
+    },
+    {
+     "w": "diabetes",
+     "s": 28.148,
+     "e": 28.614
+    },
+    {
+     "w": "o",
+     "s": 28.614,
+     "e": 28.784
+    },
+    {
+     "w": "cintura",
+     "s": 28.784,
+     "e": 29.251
+    },
+    {
+     "w": "grande,",
+     "s": 29.251,
+     "e": 29.569
+    },
+    {
+     "w": "pregúntale",
+     "s": 29.569,
+     "e": 30.184
+    },
+    {
+     "w": "a",
+     "s": 30.184,
+     "e": 30.354
+    },
+    {
+     "w": "tu",
+     "s": 30.354,
+     "e": 30.524
+    },
+    {
+     "w": "médico",
+     "s": 30.524,
+     "e": 30.991
+    },
+    {
+     "w": "por",
+     "s": 30.991,
+     "e": 31.161
+    },
+    {
+     "w": "tu",
+     "s": 31.161,
+     "e": 31.331
+    },
+    {
+     "w": "hígado.",
+     "s": 31.331,
+     "e": 31.798
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "LA GRASA VISCERAL",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para entender la grasa visceral.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para entender la grasa visceral.",
+   "start": 32.078,
+   "end": 37.172,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 32.078,
+     "e": 32.542
+    },
+    {
+     "w": "tu",
+     "s": 32.542,
+     "e": 32.712
+    },
+    {
+     "w": "ventana",
+     "s": 32.712,
+     "e": 33.176
+    },
+    {
+     "w": "de",
+     "s": 33.176,
+     "e": 33.346
+    },
+    {
+     "w": "ayuno",
+     "s": 33.346,
+     "e": 33.81
+    },
+    {
+     "w": "en",
+     "s": 33.81,
+     "e": 33.98
+    },
+    {
+     "w": "el",
+     "s": 33.98,
+     "e": 34.149
+    },
+    {
+     "w": "link",
+     "s": 34.149,
+     "e": 34.319
+    },
+    {
+     "w": "de",
+     "s": 34.319,
+     "e": 34.488
+    },
+    {
+     "w": "mi",
+     "s": 34.488,
+     "e": 34.658
+    },
+    {
+     "w": "perfil.",
+     "s": 34.658,
+     "e": 34.975
+    },
+    {
+     "w": "Sígueme",
+     "s": 34.975,
+     "e": 35.439
+    },
+    {
+     "w": "para",
+     "s": 35.439,
+     "e": 35.756
+    },
+    {
+     "w": "entender",
+     "s": 35.756,
+     "e": 36.221
+    },
+    {
+     "w": "la",
+     "s": 36.221,
+     "e": 36.39
+    },
+    {
+     "w": "grasa",
+     "s": 36.39,
+     "e": 36.707
+    },
+    {
+     "w": "visceral.",
+     "s": 36.707,
+     "e": 37.172
+    }
+   ]
+  }
+ ],
+ "total": 38.57183333333333,
+ "scene3d": "molecule"
+}
