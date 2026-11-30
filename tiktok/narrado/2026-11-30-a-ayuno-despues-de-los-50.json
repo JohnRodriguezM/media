@@ -1,0 +1,91 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO · EDAD",
+   "big": "50",
+   "sub": "AÑOS O MÁS",
+   "size": 340,
+   "pause": 0.2,
+   "say": "¿Tienes cincuenta años o más y quieres ayunar?",
+   "show": "¿Tienes 50 años o más y quieres ayunar?"
+  },
+  {
+   "vis": "texto",
+   "label": "SÍ, PERO CON CUIDADO",
+   "say": "Se puede, pero con más cuidado.",
+   "show": "Se puede, pero con más cuidado."
+  },
+  {
+   "vis": "nivel",
+   "label": "MÚSCULO",
+   "from": 0.9,
+   "to": 0.6,
+   "say": "Con la edad, el músculo se pierde más fácil.",
+   "show": "Con la edad, el músculo se pierde más fácil."
+  },
+  {
+   "vis": "lista",
+   "title": "EN TU VENTANA",
+   "items": [
+    "Proteína en cada comida",
+    "Fuerza 2 días/semana"
+   ],
+   "icon": "→",
+   "color": "#73eff7",
+   "say": "Incluye proteína en cada comida y haz fuerza dos días por semana.",
+   "show": "Incluye proteína en cada comida y haz fuerza 2 días por semana."
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "EMPIEZA",
+    "text": "12 horas"
+   },
+   "b": {
+    "title": "SI TE VA BIEN",
+    "text": "14 a 16 horas"
+   },
+   "say": "Empieza suave: doce horas. Si te va bien, sube a catorce o dieciséis.",
+   "show": "Empieza suave: 12 horas. Si te va bien, sube a 14 o 16."
+  },
+  {
+   "vis": "mito",
+   "text": "Más horas, más resultados",
+   "say": "¿Más horas, mejores resultados? No siempre: en estudios, ayunar da resultados parecidos a comer menos.",
+   "show": "¿Más horas, mejores resultados? No siempre: en estudios, ayunar da resultados parecidos a comer menos."
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA ANTES SI",
+   "items": [
+    "Diabetes con medicamentos",
+    "Pastillas para la presión",
+    "Bajo peso o fragilidad"
+   ],
+   "icon": "!",
+   "color": "#ff6b57",
+   "say": "Si tomas medicamentos para diabetes o presión, consulta antes: quizá haya que ajustarlos.",
+   "show": "Si tomas medicamentos para diabetes o presión, consulta antes: quizá haya que ajustarlos."
+  },
+  {
+   "vis": "sello",
+   "text": "¿MAREO? ROMPE EL AYUNO",
+   "color": "#ffc46b",
+   "say": "Y si te mareas o te sientes débil, rompe el ayuno.",
+   "show": "Y si te mareas o te sientes débil, rompe el ayuno."
+  },
+  {
+   "vis": "cierre",
+   "next": "AYUNO Y MENOPAUSIA",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para el ayuno en la menopausia.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para el ayuno en la menopausia."
+  }
+ ],
+ "description": "Ayuno después de los 50 👇\n\n→ Se puede ayunar después de los 50, pero con más cuidado.\n⚠️ Con la edad el músculo se pierde más fácil: incluye proteína en cada comida de tu ventana y haz ejercicios de fuerza 2 días por semana.\n→ Empieza suave: 12 horas. Solo si te va bien, sube a 14 o 16.\n❌ \"Más horas = mejores resultados\": no siempre. En estudios, el ayuno intermitente da resultados parecidos a simplemente comer menos.\n⚠️ Si tomas medicamentos para la diabetes o la presión, consulta a tu médico antes: puede ser necesario ajustarlos.\n⚠️ Con bajo peso o fragilidad, pregunta antes de ayunar.\n⚠️ Si te mareas o te sientes débil, rompe el ayuno.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿A qué edad empezaste a ayunar? Te leo en comentarios.\n\nPróximo video: AYUNO Y MENOPAUSIA\n\n#ayuno #ayunointermitente #despuesdelos50 #musculo #salud #metabolismo #nutricion #medicina #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "Ayuno después de los 50 👇\n\n→ Se puede ayunar después de los 50, pero con más cuidado.\n⚠️ Con la edad el músculo se pierde más fácil: incluye proteína en cada comida de tu ventana y haz ejercicios de fuerza 2 días por semana.\n→ Empieza suave: 12 horas. Solo si te va bien, sube a 14 o 16.\n❌ \"Más horas = mejores resultados\": no siempre. En estudios, el ayuno intermitente da resultados parecidos a simplemente comer menos.\n⚠️ Si tomas medicamentos para la diabetes o la presión, consulta a tu médico antes: puede ser necesario ajustarlos.\n⚠️ Con bajo peso o fragilidad, pregunta antes de ayunar.\n⚠️ Si te mareas o te sientes débil, rompe el ayuno.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿A qué edad empezaste a ayunar? Te leo en comentarios.\n\nPróximo video: AYUNO Y MENOPAUSIA\n\n#ayuno #ayunointermitente #despuesdelos50 #salud #dosisdeciencia"
+}

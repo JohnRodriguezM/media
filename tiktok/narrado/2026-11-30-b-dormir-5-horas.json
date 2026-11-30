@@ -1,0 +1,86 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "molecule",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "SUEÑO Y CEREBRO",
+   "big": "5",
+   "sub": "HORAS DE SUEÑO",
+   "size": 360,
+   "pause": 0.2,
+   "say": "Duermes cinco horas cada noche.",
+   "show": "Duermes 5 horas cada noche."
+  },
+  {
+   "vis": "texto",
+   "label": "ADULTOS: 7 HORAS O MÁS",
+   "say": "Los adultos necesitamos siete horas o más.",
+   "show": "Los adultos necesitamos 7 horas o más."
+  },
+  {
+   "vis": "barras",
+   "label": "ATENCIÓN Y MEMORIA",
+   "from": 0.9,
+   "to": 0.5,
+   "color": "#73eff7",
+   "say": "Tras una noche corta, bajan tu atención y tu memoria.",
+   "show": "Tras una noche corta, bajan tu atención y tu memoria."
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "7 A 9 HORAS",
+    "text": "Glucosa mejor regulada"
+   },
+   "b": {
+    "title": "5 HORAS",
+    "text": "La maneja peor"
+   },
+   "say": "En estudios, pocas noches así bastan para que tu cuerpo maneje peor la glucosa.",
+   "show": "En estudios, pocas noches así bastan para que tu cuerpo maneje peor la glucosa."
+  },
+  {
+   "vis": "texto",
+   "label": "MÁS HAMBRE",
+   "say": "Y al día siguiente, solemos comer más.",
+   "show": "Y al día siguiente, solemos comer más."
+  },
+  {
+   "vis": "mito",
+   "text": "Me acostumbré a dormir poco",
+   "say": "¿Te acostumbraste? Te sientes menos cansado, pero tu rendimiento sigue bajo.",
+   "show": "¿Te acostumbraste? Te sientes menos cansado, pero tu rendimiento sigue bajo."
+  },
+  {
+   "vis": "lista",
+   "title": "PARA DORMIR MÁS",
+   "items": [
+    "Horario fijo",
+    "Menos pantallas de noche",
+    "Café solo temprano"
+   ],
+   "icon": "→",
+   "color": "#73eff7",
+   "say": "Lo que ayuda: horario fijo, menos pantallas de noche y el café solo temprano.",
+   "show": "Lo que ayuda: horario fijo, menos pantallas de noche y el café solo temprano."
+  },
+  {
+   "vis": "sello",
+   "text": "CONSULTA A TU MÉDICO",
+   "color": "#ffc46b",
+   "say": "Si roncas fuerte o despiertas cansado, consulta a tu médico: puede ser apnea del sueño.",
+   "show": "Si roncas fuerte o despiertas cansado, consulta a tu médico: puede ser apnea del sueño."
+  },
+  {
+   "vis": "cierre",
+   "next": "LA SIESTA IDEAL",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para saber cuánto debe durar una siesta.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para saber cuánto debe durar una siesta."
+  }
+ ],
+ "description": "¿Qué pasa si duermes solo 5 horas? 👇\n\n→ Los adultos necesitamos 7 horas de sueño o más.\n⚠️ Tras una noche corta bajan la atención y la memoria del día siguiente.\n⚠️ En estudios, pocas noches seguidas durmiendo poco bastan para que el cuerpo maneje peor la glucosa.\n→ Al día siguiente solemos tener más hambre y comer más.\n❌ \"Me acostumbré a dormir poco\": te sientes menos cansado, pero el rendimiento sigue bajo.\n→ Lo que ayuda: horario fijo, menos pantallas de noche y el café solo temprano.\n⚠️ Si roncas fuerte o te despiertas cansado aunque duermas, consulta a tu médico: puede ser apnea del sueño.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Cuántas horas duermes de verdad? Te leo en comentarios.\n\nPróximo video: LA SIESTA IDEAL\n\n#sueño #dormir #insomnio #cerebro #memoria #salud #medicina #ciencia #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "¿Qué pasa si duermes solo 5 horas? 👇\n\n→ Los adultos necesitamos 7 horas de sueño o más.\n⚠️ Tras una noche corta bajan la atención y la memoria del día siguiente.\n⚠️ En estudios, pocas noches seguidas durmiendo poco bastan para que el cuerpo maneje peor la glucosa.\n→ Al día siguiente solemos tener más hambre y comer más.\n❌ \"Me acostumbré a dormir poco\": te sientes menos cansado, pero el rendimiento sigue bajo.\n→ Lo que ayuda: horario fijo, menos pantallas de noche y el café solo temprano.\n⚠️ Si roncas fuerte o te despiertas cansado aunque duermas, consulta a tu médico: puede ser apnea del sueño.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Cuántas horas duermes de verdad? Te leo en comentarios.\n\nPróximo video: LA SIESTA IDEAL\n\n#sueño #dormir #cerebro #salud #dosisdeciencia"
+}

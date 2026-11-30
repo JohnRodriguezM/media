@@ -1,0 +1,649 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO · EDAD",
+   "big": "50",
+   "sub": "AÑOS O MÁS",
+   "size": 340,
+   "pause": 0.2,
+   "say": "¿Tienes cincuenta años o más y quieres ayunar?",
+   "show": "¿Tienes 50 años o más y quieres ayunar?",
+   "start": 0.45,
+   "end": 3.1,
+   "words": [
+    {
+     "w": "¿Tienes",
+     "s": 0.45,
+     "e": 0.802
+    },
+    {
+     "w": "50",
+     "s": 0.802,
+     "e": 1.317
+    },
+    {
+     "w": "años",
+     "s": 1.317,
+     "e": 1.669
+    },
+    {
+     "w": "o",
+     "s": 1.669,
+     "e": 1.857
+    },
+    {
+     "w": "más",
+     "s": 1.857,
+     "e": 2.045
+    },
+    {
+     "w": "y",
+     "s": 2.045,
+     "e": 2.233
+    },
+    {
+     "w": "quieres",
+     "s": 2.233,
+     "e": 2.584
+    },
+    {
+     "w": "ayunar?",
+     "s": 2.584,
+     "e": 3.1
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "SÍ, PERO CON CUIDADO",
+   "say": "Se puede, pero con más cuidado.",
+   "show": "Se puede, pero con más cuidado.",
+   "start": 3.3,
+   "end": 5.12,
+   "words": [
+    {
+     "w": "Se",
+     "s": 3.3,
+     "e": 3.492
+    },
+    {
+     "w": "puede,",
+     "s": 3.492,
+     "e": 3.851
+    },
+    {
+     "w": "pero",
+     "s": 3.851,
+     "e": 4.21
+    },
+    {
+     "w": "con",
+     "s": 4.21,
+     "e": 4.402
+    },
+    {
+     "w": "más",
+     "s": 4.402,
+     "e": 4.594
+    },
+    {
+     "w": "cuidado.",
+     "s": 4.594,
+     "e": 5.12
+    }
+   ]
+  },
+  {
+   "vis": "nivel",
+   "label": "MÚSCULO",
+   "from": 0.9,
+   "to": 0.6,
+   "say": "Con la edad, el músculo se pierde más fácil.",
+   "show": "Con la edad, el músculo se pierde más fácil.",
+   "start": 5.4,
+   "end": 7.819,
+   "words": [
+    {
+     "w": "Con",
+     "s": 5.4,
+     "e": 5.581
+    },
+    {
+     "w": "la",
+     "s": 5.581,
+     "e": 5.763
+    },
+    {
+     "w": "edad,",
+     "s": 5.763,
+     "e": 6.101
+    },
+    {
+     "w": "el",
+     "s": 6.101,
+     "e": 6.283
+    },
+    {
+     "w": "músculo",
+     "s": 6.283,
+     "e": 6.779
+    },
+    {
+     "w": "se",
+     "s": 6.779,
+     "e": 6.96
+    },
+    {
+     "w": "pierde",
+     "s": 6.96,
+     "e": 7.299
+    },
+    {
+     "w": "más",
+     "s": 7.299,
+     "e": 7.48
+    },
+    {
+     "w": "fácil.",
+     "s": 7.48,
+     "e": 7.819
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "EN TU VENTANA",
+   "items": [
+    "Proteína en cada comida",
+    "Fuerza 2 días/semana"
+   ],
+   "icon": "→",
+   "color": "#73eff7",
+   "say": "Incluye proteína en cada comida y haz fuerza dos días por semana.",
+   "show": "Incluye proteína en cada comida y haz fuerza 2 días por semana.",
+   "start": 8.099,
+   "end": 11.773,
+   "words": [
+    {
+     "w": "Incluye",
+     "s": 8.099,
+     "e": 8.566
+    },
+    {
+     "w": "proteína",
+     "s": 8.566,
+     "e": 9.032
+    },
+    {
+     "w": "en",
+     "s": 9.032,
+     "e": 9.203
+    },
+    {
+     "w": "cada",
+     "s": 9.203,
+     "e": 9.521
+    },
+    {
+     "w": "comida",
+     "s": 9.521,
+     "e": 9.988
+    },
+    {
+     "w": "y",
+     "s": 9.988,
+     "e": 10.158
+    },
+    {
+     "w": "haz",
+     "s": 10.158,
+     "e": 10.328
+    },
+    {
+     "w": "fuerza",
+     "s": 10.328,
+     "e": 10.647
+    },
+    {
+     "w": "2",
+     "s": 10.647,
+     "e": 10.965
+    },
+    {
+     "w": "días",
+     "s": 10.965,
+     "e": 11.136
+    },
+    {
+     "w": "por",
+     "s": 11.136,
+     "e": 11.306
+    },
+    {
+     "w": "semana.",
+     "s": 11.306,
+     "e": 11.773
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "EMPIEZA",
+    "text": "12 horas"
+   },
+   "b": {
+    "title": "SI TE VA BIEN",
+    "text": "14 a 16 horas"
+   },
+   "say": "Empieza suave: doce horas. Si te va bien, sube a catorce o dieciséis.",
+   "show": "Empieza suave: 12 horas. Si te va bien, sube a 14 o 16.",
+   "start": 12.053,
+   "end": 16.046,
+   "words": [
+    {
+     "w": "Empieza",
+     "s": 12.053,
+     "e": 12.537
+    },
+    {
+     "w": "suave:",
+     "s": 12.537,
+     "e": 12.868
+    },
+    {
+     "w": "12",
+     "s": 12.868,
+     "e": 13.353
+    },
+    {
+     "w": "horas.",
+     "s": 13.353,
+     "e": 13.684
+    },
+    {
+     "w": "Si",
+     "s": 13.684,
+     "e": 13.861
+    },
+    {
+     "w": "te",
+     "s": 13.861,
+     "e": 14.038
+    },
+    {
+     "w": "va",
+     "s": 14.038,
+     "e": 14.215
+    },
+    {
+     "w": "bien,",
+     "s": 14.215,
+     "e": 14.392
+    },
+    {
+     "w": "sube",
+     "s": 14.392,
+     "e": 14.722
+    },
+    {
+     "w": "a",
+     "s": 14.722,
+     "e": 14.899
+    },
+    {
+     "w": "14",
+     "s": 14.899,
+     "e": 15.384
+    },
+    {
+     "w": "o",
+     "s": 15.384,
+     "e": 15.561
+    },
+    {
+     "w": "16.",
+     "s": 15.561,
+     "e": 16.046
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "Más horas, más resultados",
+   "say": "¿Más horas, mejores resultados? No siempre: en estudios, ayunar da resultados parecidos a comer menos.",
+   "show": "¿Más horas, mejores resultados? No siempre: en estudios, ayunar da resultados parecidos a comer menos.",
+   "start": 16.326,
+   "end": 22.218,
+   "words": [
+    {
+     "w": "¿Más",
+     "s": 16.326,
+     "e": 16.513
+    },
+    {
+     "w": "horas,",
+     "s": 16.513,
+     "e": 16.862
+    },
+    {
+     "w": "mejores",
+     "s": 16.862,
+     "e": 17.374
+    },
+    {
+     "w": "resultados?",
+     "s": 17.374,
+     "e": 18.049
+    },
+    {
+     "w": "No",
+     "s": 18.049,
+     "e": 18.236
+    },
+    {
+     "w": "siempre:",
+     "s": 18.236,
+     "e": 18.585
+    },
+    {
+     "w": "en",
+     "s": 18.585,
+     "e": 18.772
+    },
+    {
+     "w": "estudios,",
+     "s": 18.772,
+     "e": 19.284
+    },
+    {
+     "w": "ayunar",
+     "s": 19.284,
+     "e": 19.796
+    },
+    {
+     "w": "da",
+     "s": 19.796,
+     "e": 19.983
+    },
+    {
+     "w": "resultados",
+     "s": 19.983,
+     "e": 20.658
+    },
+    {
+     "w": "parecidos",
+     "s": 20.658,
+     "e": 21.332
+    },
+    {
+     "w": "a",
+     "s": 21.332,
+     "e": 21.519
+    },
+    {
+     "w": "comer",
+     "s": 21.519,
+     "e": 21.868
+    },
+    {
+     "w": "menos.",
+     "s": 21.868,
+     "e": 22.218
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA ANTES SI",
+   "items": [
+    "Diabetes con medicamentos",
+    "Pastillas para la presión",
+    "Bajo peso o fragilidad"
+   ],
+   "icon": "!",
+   "color": "#ff6b57",
+   "say": "Si tomas medicamentos para diabetes o presión, consulta antes: quizá haya que ajustarlos.",
+   "show": "Si tomas medicamentos para diabetes o presión, consulta antes: quizá haya que ajustarlos.",
+   "start": 22.498,
+   "end": 27.622,
+   "words": [
+    {
+     "w": "Si",
+     "s": 22.498,
+     "e": 22.682
+    },
+    {
+     "w": "tomas",
+     "s": 22.682,
+     "e": 23.027
+    },
+    {
+     "w": "medicamentos",
+     "s": 23.027,
+     "e": 23.853
+    },
+    {
+     "w": "para",
+     "s": 23.853,
+     "e": 24.198
+    },
+    {
+     "w": "diabetes",
+     "s": 24.198,
+     "e": 24.703
+    },
+    {
+     "w": "o",
+     "s": 24.703,
+     "e": 24.887
+    },
+    {
+     "w": "presión,",
+     "s": 24.887,
+     "e": 25.232
+    },
+    {
+     "w": "consulta",
+     "s": 25.232,
+     "e": 25.737
+    },
+    {
+     "w": "antes:",
+     "s": 25.737,
+     "e": 26.082
+    },
+    {
+     "w": "quizá",
+     "s": 26.082,
+     "e": 26.427
+    },
+    {
+     "w": "haya",
+     "s": 26.427,
+     "e": 26.772
+    },
+    {
+     "w": "que",
+     "s": 26.772,
+     "e": 26.956
+    },
+    {
+     "w": "ajustarlos.",
+     "s": 26.956,
+     "e": 27.622
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "text": "¿MAREO? ROMPE EL AYUNO",
+   "color": "#ffc46b",
+   "say": "Y si te mareas o te sientes débil, rompe el ayuno.",
+   "show": "Y si te mareas o te sientes débil, rompe el ayuno.",
+   "start": 27.902,
+   "end": 30.676,
+   "words": [
+    {
+     "w": "Y",
+     "s": 27.902,
+     "e": 28.073
+    },
+    {
+     "w": "si",
+     "s": 28.073,
+     "e": 28.244
+    },
+    {
+     "w": "te",
+     "s": 28.244,
+     "e": 28.415
+    },
+    {
+     "w": "mareas",
+     "s": 28.415,
+     "e": 28.735
+    },
+    {
+     "w": "o",
+     "s": 28.735,
+     "e": 28.906
+    },
+    {
+     "w": "te",
+     "s": 28.906,
+     "e": 29.077
+    },
+    {
+     "w": "sientes",
+     "s": 29.077,
+     "e": 29.397
+    },
+    {
+     "w": "débil,",
+     "s": 29.397,
+     "e": 29.717
+    },
+    {
+     "w": "rompe",
+     "s": 29.717,
+     "e": 30.037
+    },
+    {
+     "w": "el",
+     "s": 30.037,
+     "e": 30.208
+    },
+    {
+     "w": "ayuno.",
+     "s": 30.208,
+     "e": 30.676
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "AYUNO Y MENOPAUSIA",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para el ayuno en la menopausia.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para el ayuno en la menopausia.",
+   "start": 30.956,
+   "end": 35.82,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 30.956,
+     "e": 31.385
+    },
+    {
+     "w": "tu",
+     "s": 31.385,
+     "e": 31.542
+    },
+    {
+     "w": "ventana",
+     "s": 31.542,
+     "e": 31.971
+    },
+    {
+     "w": "de",
+     "s": 31.971,
+     "e": 32.128
+    },
+    {
+     "w": "ayuno",
+     "s": 32.128,
+     "e": 32.557
+    },
+    {
+     "w": "en",
+     "s": 32.557,
+     "e": 32.714
+    },
+    {
+     "w": "el",
+     "s": 32.714,
+     "e": 32.87
+    },
+    {
+     "w": "link",
+     "s": 32.87,
+     "e": 33.027
+    },
+    {
+     "w": "de",
+     "s": 33.027,
+     "e": 33.184
+    },
+    {
+     "w": "mi",
+     "s": 33.184,
+     "e": 33.34
+    },
+    {
+     "w": "perfil.",
+     "s": 33.34,
+     "e": 33.633
+    },
+    {
+     "w": "Sígueme",
+     "s": 33.633,
+     "e": 34.062
+    },
+    {
+     "w": "para",
+     "s": 34.062,
+     "e": 34.355
+    },
+    {
+     "w": "el",
+     "s": 34.355,
+     "e": 34.512
+    },
+    {
+     "w": "ayuno",
+     "s": 34.512,
+     "e": 34.941
+    },
+    {
+     "w": "en",
+     "s": 34.941,
+     "e": 35.098
+    },
+    {
+     "w": "la",
+     "s": 35.098,
+     "e": 35.254
+    },
+    {
+     "w": "menopausia.",
+     "s": 35.254,
+     "e": 35.82
+    }
+   ]
+  }
+ ],
+ "total": 37.21975,
+ "scene3d": "cell"
+}

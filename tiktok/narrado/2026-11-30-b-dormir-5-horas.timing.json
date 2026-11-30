@@ -1,0 +1,629 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "SUEÑO Y CEREBRO",
+   "big": "5",
+   "sub": "HORAS DE SUEÑO",
+   "size": 360,
+   "pause": 0.2,
+   "say": "Duermes cinco horas cada noche.",
+   "show": "Duermes 5 horas cada noche.",
+   "start": 0.45,
+   "end": 2.358,
+   "words": [
+    {
+     "w": "Duermes",
+     "s": 0.45,
+     "e": 0.832
+    },
+    {
+     "w": "5",
+     "s": 0.832,
+     "e": 1.213
+    },
+    {
+     "w": "horas",
+     "s": 1.213,
+     "e": 1.595
+    },
+    {
+     "w": "cada",
+     "s": 1.595,
+     "e": 1.977
+    },
+    {
+     "w": "noche.",
+     "s": 1.977,
+     "e": 2.358
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "ADULTOS: 7 HORAS O MÁS",
+   "say": "Los adultos necesitamos siete horas o más.",
+   "show": "Los adultos necesitamos 7 horas o más.",
+   "start": 2.558,
+   "end": 5.142,
+   "words": [
+    {
+     "w": "Los",
+     "s": 2.558,
+     "e": 2.743
+    },
+    {
+     "w": "adultos",
+     "s": 2.743,
+     "e": 3.25
+    },
+    {
+     "w": "necesitamos",
+     "s": 3.25,
+     "e": 4.079
+    },
+    {
+     "w": "7",
+     "s": 4.079,
+     "e": 4.425
+    },
+    {
+     "w": "horas",
+     "s": 4.425,
+     "e": 4.772
+    },
+    {
+     "w": "o",
+     "s": 4.772,
+     "e": 4.957
+    },
+    {
+     "w": "más.",
+     "s": 4.957,
+     "e": 5.142
+    }
+   ]
+  },
+  {
+   "vis": "barras",
+   "label": "ATENCIÓN Y MEMORIA",
+   "from": 0.9,
+   "to": 0.5,
+   "color": "#73eff7",
+   "say": "Tras una noche corta, bajan tu atención y tu memoria.",
+   "show": "Tras una noche corta, bajan tu atención y tu memoria.",
+   "start": 5.422,
+   "end": 8.412,
+   "words": [
+    {
+     "w": "Tras",
+     "s": 5.422,
+     "e": 5.598
+    },
+    {
+     "w": "una",
+     "s": 5.598,
+     "e": 5.928
+    },
+    {
+     "w": "noche",
+     "s": 5.928,
+     "e": 6.257
+    },
+    {
+     "w": "corta,",
+     "s": 6.257,
+     "e": 6.587
+    },
+    {
+     "w": "bajan",
+     "s": 6.587,
+     "e": 6.917
+    },
+    {
+     "w": "tu",
+     "s": 6.917,
+     "e": 7.093
+    },
+    {
+     "w": "atención",
+     "s": 7.093,
+     "e": 7.576
+    },
+    {
+     "w": "y",
+     "s": 7.576,
+     "e": 7.752
+    },
+    {
+     "w": "tu",
+     "s": 7.752,
+     "e": 7.929
+    },
+    {
+     "w": "memoria.",
+     "s": 7.929,
+     "e": 8.412
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "7 A 9 HORAS",
+    "text": "Glucosa mejor regulada"
+   },
+   "b": {
+    "title": "5 HORAS",
+    "text": "La maneja peor"
+   },
+   "say": "En estudios, pocas noches así bastan para que tu cuerpo maneje peor la glucosa.",
+   "show": "En estudios, pocas noches así bastan para que tu cuerpo maneje peor la glucosa.",
+   "start": 8.692,
+   "end": 13.154,
+   "words": [
+    {
+     "w": "En",
+     "s": 8.692,
+     "e": 8.874
+    },
+    {
+     "w": "estudios,",
+     "s": 8.874,
+     "e": 9.375
+    },
+    {
+     "w": "pocas",
+     "s": 9.375,
+     "e": 9.716
+    },
+    {
+     "w": "noches",
+     "s": 9.716,
+     "e": 10.057
+    },
+    {
+     "w": "así",
+     "s": 10.057,
+     "e": 10.399
+    },
+    {
+     "w": "bastan",
+     "s": 10.399,
+     "e": 10.74
+    },
+    {
+     "w": "para",
+     "s": 10.74,
+     "e": 11.082
+    },
+    {
+     "w": "que",
+     "s": 11.082,
+     "e": 11.264
+    },
+    {
+     "w": "tu",
+     "s": 11.264,
+     "e": 11.447
+    },
+    {
+     "w": "cuerpo",
+     "s": 11.447,
+     "e": 11.789
+    },
+    {
+     "w": "maneje",
+     "s": 11.789,
+     "e": 12.289
+    },
+    {
+     "w": "peor",
+     "s": 12.289,
+     "e": 12.471
+    },
+    {
+     "w": "la",
+     "s": 12.471,
+     "e": 12.654
+    },
+    {
+     "w": "glucosa.",
+     "s": 12.654,
+     "e": 13.154
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "MÁS HAMBRE",
+   "say": "Y al día siguiente, solemos comer más.",
+   "show": "Y al día siguiente, solemos comer más.",
+   "start": 13.434,
+   "end": 15.675,
+   "words": [
+    {
+     "w": "Y",
+     "s": 13.434,
+     "e": 13.632
+    },
+    {
+     "w": "al",
+     "s": 13.632,
+     "e": 13.829
+    },
+    {
+     "w": "día",
+     "s": 13.829,
+     "e": 14.027
+    },
+    {
+     "w": "siguiente,",
+     "s": 14.027,
+     "e": 14.568
+    },
+    {
+     "w": "solemos",
+     "s": 14.568,
+     "e": 15.108
+    },
+    {
+     "w": "comer",
+     "s": 15.108,
+     "e": 15.478
+    },
+    {
+     "w": "más.",
+     "s": 15.478,
+     "e": 15.675
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "Me acostumbré a dormir poco",
+   "say": "¿Te acostumbraste? Te sientes menos cansado, pero tu rendimiento sigue bajo.",
+   "show": "¿Te acostumbraste? Te sientes menos cansado, pero tu rendimiento sigue bajo.",
+   "start": 15.955,
+   "end": 20.204,
+   "words": [
+    {
+     "w": "¿Te",
+     "s": 15.955,
+     "e": 16.138
+    },
+    {
+     "w": "acostumbraste?",
+     "s": 16.138,
+     "e": 16.959
+    },
+    {
+     "w": "Te",
+     "s": 16.959,
+     "e": 17.143
+    },
+    {
+     "w": "sientes",
+     "s": 17.143,
+     "e": 17.486
+    },
+    {
+     "w": "menos",
+     "s": 17.486,
+     "e": 17.828
+    },
+    {
+     "w": "cansado,",
+     "s": 17.828,
+     "e": 18.331
+    },
+    {
+     "w": "pero",
+     "s": 18.331,
+     "e": 18.673
+    },
+    {
+     "w": "tu",
+     "s": 18.673,
+     "e": 18.857
+    },
+    {
+     "w": "rendimiento",
+     "s": 18.857,
+     "e": 19.518
+    },
+    {
+     "w": "sigue",
+     "s": 19.518,
+     "e": 19.861
+    },
+    {
+     "w": "bajo.",
+     "s": 19.861,
+     "e": 20.204
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "PARA DORMIR MÁS",
+   "items": [
+    "Horario fijo",
+    "Menos pantallas de noche",
+    "Café solo temprano"
+   ],
+   "icon": "→",
+   "color": "#73eff7",
+   "say": "Lo que ayuda: horario fijo, menos pantallas de noche y el café solo temprano.",
+   "show": "Lo que ayuda: horario fijo, menos pantallas de noche y el café solo temprano.",
+   "start": 20.484,
+   "end": 24.792,
+   "words": [
+    {
+     "w": "Lo",
+     "s": 20.484,
+     "e": 20.654
+    },
+    {
+     "w": "que",
+     "s": 20.654,
+     "e": 20.825
+    },
+    {
+     "w": "ayuda:",
+     "s": 20.825,
+     "e": 21.291
+    },
+    {
+     "w": "horario",
+     "s": 21.291,
+     "e": 21.757
+    },
+    {
+     "w": "fijo,",
+     "s": 21.757,
+     "e": 22.076
+    },
+    {
+     "w": "menos",
+     "s": 22.076,
+     "e": 22.394
+    },
+    {
+     "w": "pantallas",
+     "s": 22.394,
+     "e": 22.86
+    },
+    {
+     "w": "de",
+     "s": 22.86,
+     "e": 23.031
+    },
+    {
+     "w": "noche",
+     "s": 23.031,
+     "e": 23.349
+    },
+    {
+     "w": "y",
+     "s": 23.349,
+     "e": 23.519
+    },
+    {
+     "w": "el",
+     "s": 23.519,
+     "e": 23.689
+    },
+    {
+     "w": "café",
+     "s": 23.689,
+     "e": 24.008
+    },
+    {
+     "w": "solo",
+     "s": 24.008,
+     "e": 24.326
+    },
+    {
+     "w": "temprano.",
+     "s": 24.326,
+     "e": 24.792
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "text": "CONSULTA A TU MÉDICO",
+   "color": "#ffc46b",
+   "say": "Si roncas fuerte o despiertas cansado, consulta a tu médico: puede ser apnea del sueño.",
+   "show": "Si roncas fuerte o despiertas cansado, consulta a tu médico: puede ser apnea del sueño.",
+   "start": 25.072,
+   "end": 30.047,
+   "words": [
+    {
+     "w": "Si",
+     "s": 25.072,
+     "e": 25.261
+    },
+    {
+     "w": "roncas",
+     "s": 25.261,
+     "e": 25.615
+    },
+    {
+     "w": "fuerte",
+     "s": 25.615,
+     "e": 25.969
+    },
+    {
+     "w": "o",
+     "s": 25.969,
+     "e": 26.158
+    },
+    {
+     "w": "despiertas",
+     "s": 26.158,
+     "e": 26.676
+    },
+    {
+     "w": "cansado,",
+     "s": 26.676,
+     "e": 27.194
+    },
+    {
+     "w": "consulta",
+     "s": 27.194,
+     "e": 27.712
+    },
+    {
+     "w": "a",
+     "s": 27.712,
+     "e": 27.901
+    },
+    {
+     "w": "tu",
+     "s": 27.901,
+     "e": 28.09
+    },
+    {
+     "w": "médico:",
+     "s": 28.09,
+     "e": 28.608
+    },
+    {
+     "w": "puede",
+     "s": 28.608,
+     "e": 28.961
+    },
+    {
+     "w": "ser",
+     "s": 28.961,
+     "e": 29.15
+    },
+    {
+     "w": "apnea",
+     "s": 29.15,
+     "e": 29.504
+    },
+    {
+     "w": "del",
+     "s": 29.504,
+     "e": 29.693
+    },
+    {
+     "w": "sueño.",
+     "s": 29.693,
+     "e": 30.047
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "LA SIESTA IDEAL",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para saber cuánto debe durar una siesta.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para saber cuánto debe durar una siesta.",
+   "start": 30.327,
+   "end": 35.94,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 30.327,
+     "e": 30.794
+    },
+    {
+     "w": "tu",
+     "s": 30.794,
+     "e": 30.964
+    },
+    {
+     "w": "ventana",
+     "s": 30.964,
+     "e": 31.432
+    },
+    {
+     "w": "de",
+     "s": 31.432,
+     "e": 31.602
+    },
+    {
+     "w": "ayuno",
+     "s": 31.602,
+     "e": 32.069
+    },
+    {
+     "w": "en",
+     "s": 32.069,
+     "e": 32.24
+    },
+    {
+     "w": "el",
+     "s": 32.24,
+     "e": 32.41
+    },
+    {
+     "w": "link",
+     "s": 32.41,
+     "e": 32.581
+    },
+    {
+     "w": "de",
+     "s": 32.581,
+     "e": 32.752
+    },
+    {
+     "w": "mi",
+     "s": 32.752,
+     "e": 32.922
+    },
+    {
+     "w": "perfil.",
+     "s": 32.922,
+     "e": 33.241
+    },
+    {
+     "w": "Sígueme",
+     "s": 33.241,
+     "e": 33.708
+    },
+    {
+     "w": "para",
+     "s": 33.708,
+     "e": 34.027
+    },
+    {
+     "w": "saber",
+     "s": 34.027,
+     "e": 34.346
+    },
+    {
+     "w": "cuánto",
+     "s": 34.346,
+     "e": 34.665
+    },
+    {
+     "w": "debe",
+     "s": 34.665,
+     "e": 34.984
+    },
+    {
+     "w": "durar",
+     "s": 34.984,
+     "e": 35.302
+    },
+    {
+     "w": "una",
+     "s": 35.302,
+     "e": 35.621
+    },
+    {
+     "w": "siesta.",
+     "s": 35.621,
+     "e": 35.94
+    }
+   ]
+  }
+ ],
+ "total": 37.34020833333334,
+ "scene3d": "molecule"
+}
