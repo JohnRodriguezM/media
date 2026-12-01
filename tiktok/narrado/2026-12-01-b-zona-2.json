@@ -1,0 +1,94 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "EJERCICIO Y MÚSCULO",
+   "big": "2",
+   "sub": "ZONA",
+   "size": 380,
+   "pause": 0.2,
+   "say": "Zona dos: ejercicio en el que aún puedes hablar.",
+   "show": "Zona 2: ejercicio en el que aún puedes hablar."
+  },
+  {
+   "vis": "texto",
+   "label": "INTENSIDAD MODERADA",
+   "say": "Intensidad moderada: respiras más rápido, pero puedes conversar.",
+   "show": "Intensidad moderada: respiras más rápido, pero puedes conversar."
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "ZONA 2",
+    "text": "Hablas, no cantas"
+   },
+   "b": {
+    "title": "MUY INTENSO",
+    "text": "Solo frases cortas"
+   },
+   "say": "La prueba: puedes hablar, pero no cantar.",
+   "show": "La prueba: puedes hablar, pero no cantar."
+  },
+  {
+   "vis": "lista",
+   "title": "EJEMPLOS",
+   "items": [
+    "Caminar rápido",
+    "Bicicleta suave",
+    "Nadar a ritmo cómodo"
+   ],
+   "icon": "→",
+   "color": "#73eff7",
+   "say": "Por ejemplo: caminar rápido, bicicleta suave o nadar a ritmo cómodo.",
+   "show": "Por ejemplo: caminar rápido, bicicleta suave o nadar a ritmo cómodo."
+  },
+  {
+   "vis": "barras",
+   "label": "CORAZÓN Y GLUCOSA",
+   "from": 0.45,
+   "to": 0.8,
+   "color": "#7cf29a",
+   "say": "Con constancia, mejora tu condición física y ayuda a controlar la glucosa.",
+   "show": "Con constancia, mejora tu condición física y ayuda a controlar la glucosa."
+  },
+  {
+   "vis": "mito",
+   "text": "Solo la zona 2 quema grasa",
+   "say": "¿La única que quema grasa? No: para bajar de peso cuenta toda la semana.",
+   "show": "¿La única que quema grasa? No: para bajar de peso cuenta toda la semana."
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#ffc46b",
+   "say": "¿Mejor que el ejercicio intenso? Zona gris: importa más la constancia.",
+   "show": "¿Mejor que el ejercicio intenso? Zona gris: importa más la constancia."
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA ANTES SI",
+   "items": [
+    "Enfermedad del corazón",
+    "Dolor de pecho o mareo",
+    "Pastillas que bajan el pulso"
+   ],
+   "icon": "!",
+   "color": "#ff6b57",
+   "say": "Con enfermedad del corazón, dolor de pecho o mareo, consulta antes. Con pastillas que bajan el pulso, usa la prueba de hablar.",
+   "show": "Con enfermedad del corazón, dolor de pecho o mareo, consulta antes. Con pastillas que bajan el pulso, usa la prueba de hablar."
+  },
+  {
+   "vis": "cierre",
+   "next": "CAMINAR O CORRER",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para caminar o correr.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para caminar o correr."
+  }
+ ],
+ "description": "Zona 2: el ejercicio en el que todavía puedes hablar 👇\n\n→ Es una intensidad moderada: respiras más rápido, pero puedes conversar.\n→ La prueba más sencilla: puedes hablar, pero no cantar.\n→ Ejemplos: caminar rápido, bicicleta suave o nadar a ritmo cómodo.\n→ Con constancia mejora tu condición física y ayuda a controlar la glucosa.\n❌ \"Solo la zona 2 quema grasa\": falso. Para bajar de peso cuenta el total de la semana (lo que comes y lo que te mueves).\n⚠️ ¿Es mejor que el ejercicio intenso? Zona gris: lo que más importa es la constancia.\n⚠️ Si tienes una enfermedad del corazón, dolor de pecho o mareo al hacer ejercicio, consulta antes. Si tomas pastillas que bajan el pulso, el reloj puede engañarte: guíate por la prueba de hablar.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Cuál es tu ejercicio de zona 2 favorito? Te leo en comentarios.\n\nPróximo video: CAMINAR O CORRER\n\n#ejercicio #zona2 #cardio #caminar #salud #corazon #metabolismo #medicina #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "Zona 2: el ejercicio en el que todavía puedes hablar 👇\n\n→ Es una intensidad moderada: respiras más rápido, pero puedes conversar.\n→ La prueba más sencilla: puedes hablar, pero no cantar.\n→ Ejemplos: caminar rápido, bicicleta suave o nadar a ritmo cómodo.\n→ Con constancia mejora tu condición física y ayuda a controlar la glucosa.\n❌ \"Solo la zona 2 quema grasa\": falso. Para bajar de peso cuenta el total de la semana (lo que comes y lo que te mueves).\n⚠️ ¿Es mejor que el ejercicio intenso? Zona gris: lo que más importa es la constancia.\n⚠️ Si tienes una enfermedad del corazón, dolor de pecho o mareo al hacer ejercicio, consulta antes. Si tomas pastillas que bajan el pulso, el reloj puede engañarte: guíate por la prueba de hablar.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Cuál es tu ejercicio de zona 2 favorito? Te leo en comentarios.\n\nPróximo video: CAMINAR O CORRER\n\n#ejercicio #zona2 #cardio #salud #dosisdeciencia"
+}

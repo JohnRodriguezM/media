@@ -1,0 +1,677 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "EJERCICIO Y MÚSCULO",
+   "big": "2",
+   "sub": "ZONA",
+   "size": 380,
+   "pause": 0.2,
+   "say": "Zona dos: ejercicio en el que aún puedes hablar.",
+   "show": "Zona 2: ejercicio en el que aún puedes hablar.",
+   "start": 0.45,
+   "end": 3.037,
+   "words": [
+    {
+     "w": "Zona",
+     "s": 0.45,
+     "e": 0.771
+    },
+    {
+     "w": "2:",
+     "s": 0.771,
+     "e": 1.091
+    },
+    {
+     "w": "ejercicio",
+     "s": 1.091,
+     "e": 1.71
+    },
+    {
+     "w": "en",
+     "s": 1.71,
+     "e": 1.881
+    },
+    {
+     "w": "el",
+     "s": 1.881,
+     "e": 2.053
+    },
+    {
+     "w": "que",
+     "s": 2.053,
+     "e": 2.224
+    },
+    {
+     "w": "aún",
+     "s": 2.224,
+     "e": 2.396
+    },
+    {
+     "w": "puedes",
+     "s": 2.396,
+     "e": 2.716
+    },
+    {
+     "w": "hablar.",
+     "s": 2.716,
+     "e": 3.037
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "INTENSIDAD MODERADA",
+   "say": "Intensidad moderada: respiras más rápido, pero puedes conversar.",
+   "show": "Intensidad moderada: respiras más rápido, pero puedes conversar.",
+   "start": 3.237,
+   "end": 7.038,
+   "words": [
+    {
+     "w": "Intensidad",
+     "s": 3.237,
+     "e": 3.917
+    },
+    {
+     "w": "moderada:",
+     "s": 3.917,
+     "e": 4.597
+    },
+    {
+     "w": "respiras",
+     "s": 4.597,
+     "e": 5.113
+    },
+    {
+     "w": "más",
+     "s": 5.113,
+     "e": 5.301
+    },
+    {
+     "w": "rápido,",
+     "s": 5.301,
+     "e": 5.817
+    },
+    {
+     "w": "pero",
+     "s": 5.817,
+     "e": 6.17
+    },
+    {
+     "w": "puedes",
+     "s": 6.17,
+     "e": 6.522
+    },
+    {
+     "w": "conversar.",
+     "s": 6.522,
+     "e": 7.038
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "ZONA 2",
+    "text": "Hablas, no cantas"
+   },
+   "b": {
+    "title": "MUY INTENSO",
+    "text": "Solo frases cortas"
+   },
+   "say": "La prueba: puedes hablar, pero no cantar.",
+   "show": "La prueba: puedes hablar, pero no cantar.",
+   "start": 7.318,
+   "end": 9.459,
+   "words": [
+    {
+     "w": "La",
+     "s": 7.318,
+     "e": 7.507
+    },
+    {
+     "w": "prueba:",
+     "s": 7.507,
+     "e": 7.859
+    },
+    {
+     "w": "puedes",
+     "s": 7.859,
+     "e": 8.212
+    },
+    {
+     "w": "hablar,",
+     "s": 8.212,
+     "e": 8.565
+    },
+    {
+     "w": "pero",
+     "s": 8.565,
+     "e": 8.917
+    },
+    {
+     "w": "no",
+     "s": 8.917,
+     "e": 9.106
+    },
+    {
+     "w": "cantar.",
+     "s": 9.106,
+     "e": 9.459
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "EJEMPLOS",
+   "items": [
+    "Caminar rápido",
+    "Bicicleta suave",
+    "Nadar a ritmo cómodo"
+   ],
+   "icon": "→",
+   "color": "#73eff7",
+   "say": "Por ejemplo: caminar rápido, bicicleta suave o nadar a ritmo cómodo.",
+   "show": "Por ejemplo: caminar rápido, bicicleta suave o nadar a ritmo cómodo.",
+   "start": 9.739,
+   "end": 13.646,
+   "words": [
+    {
+     "w": "Por",
+     "s": 9.739,
+     "e": 9.907
+    },
+    {
+     "w": "ejemplo:",
+     "s": 9.907,
+     "e": 10.369
+    },
+    {
+     "w": "caminar",
+     "s": 10.369,
+     "e": 10.831
+    },
+    {
+     "w": "rápido,",
+     "s": 10.831,
+     "e": 11.293
+    },
+    {
+     "w": "bicicleta",
+     "s": 11.293,
+     "e": 11.901
+    },
+    {
+     "w": "suave",
+     "s": 11.901,
+     "e": 12.217
+    },
+    {
+     "w": "o",
+     "s": 12.217,
+     "e": 12.385
+    },
+    {
+     "w": "nadar",
+     "s": 12.385,
+     "e": 12.701
+    },
+    {
+     "w": "a",
+     "s": 12.701,
+     "e": 12.869
+    },
+    {
+     "w": "ritmo",
+     "s": 12.869,
+     "e": 13.184
+    },
+    {
+     "w": "cómodo.",
+     "s": 13.184,
+     "e": 13.646
+    }
+   ]
+  },
+  {
+   "vis": "barras",
+   "label": "CORAZÓN Y GLUCOSA",
+   "from": 0.45,
+   "to": 0.8,
+   "color": "#7cf29a",
+   "say": "Con constancia, mejora tu condición física y ayuda a controlar la glucosa.",
+   "show": "Con constancia, mejora tu condición física y ayuda a controlar la glucosa.",
+   "start": 13.926,
+   "end": 18.325,
+   "words": [
+    {
+     "w": "Con",
+     "s": 13.926,
+     "e": 14.108
+    },
+    {
+     "w": "constancia,",
+     "s": 14.108,
+     "e": 14.607
+    },
+    {
+     "w": "mejora",
+     "s": 14.607,
+     "e": 15.105
+    },
+    {
+     "w": "tu",
+     "s": 15.105,
+     "e": 15.287
+    },
+    {
+     "w": "condición",
+     "s": 15.287,
+     "e": 15.785
+    },
+    {
+     "w": "física",
+     "s": 15.785,
+     "e": 16.284
+    },
+    {
+     "w": "y",
+     "s": 16.284,
+     "e": 16.466
+    },
+    {
+     "w": "ayuda",
+     "s": 16.466,
+     "e": 16.964
+    },
+    {
+     "w": "a",
+     "s": 16.964,
+     "e": 17.146
+    },
+    {
+     "w": "controlar",
+     "s": 17.146,
+     "e": 17.645
+    },
+    {
+     "w": "la",
+     "s": 17.645,
+     "e": 17.827
+    },
+    {
+     "w": "glucosa.",
+     "s": 17.827,
+     "e": 18.325
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "Solo la zona 2 quema grasa",
+   "say": "¿La única que quema grasa? No: para bajar de peso cuenta toda la semana.",
+   "show": "¿La única que quema grasa? No: para bajar de peso cuenta toda la semana.",
+   "start": 18.605,
+   "end": 22.534,
+   "words": [
+    {
+     "w": "¿La",
+     "s": 18.605,
+     "e": 18.772
+    },
+    {
+     "w": "única",
+     "s": 18.772,
+     "e": 19.228
+    },
+    {
+     "w": "que",
+     "s": 19.228,
+     "e": 19.395
+    },
+    {
+     "w": "quema",
+     "s": 19.395,
+     "e": 19.707
+    },
+    {
+     "w": "grasa?",
+     "s": 19.707,
+     "e": 20.019
+    },
+    {
+     "w": "No:",
+     "s": 20.019,
+     "e": 20.185
+    },
+    {
+     "w": "para",
+     "s": 20.185,
+     "e": 20.497
+    },
+    {
+     "w": "bajar",
+     "s": 20.497,
+     "e": 20.809
+    },
+    {
+     "w": "de",
+     "s": 20.809,
+     "e": 20.976
+    },
+    {
+     "w": "peso",
+     "s": 20.976,
+     "e": 21.287
+    },
+    {
+     "w": "cuenta",
+     "s": 21.287,
+     "e": 21.599
+    },
+    {
+     "w": "toda",
+     "s": 21.599,
+     "e": 21.911
+    },
+    {
+     "w": "la",
+     "s": 21.911,
+     "e": 22.078
+    },
+    {
+     "w": "semana.",
+     "s": 22.078,
+     "e": 22.534
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#ffc46b",
+   "say": "¿Mejor que el ejercicio intenso? Zona gris: importa más la constancia.",
+   "show": "¿Mejor que el ejercicio intenso? Zona gris: importa más la constancia.",
+   "start": 22.814,
+   "end": 26.722,
+   "words": [
+    {
+     "w": "¿Mejor",
+     "s": 22.814,
+     "e": 23.17
+    },
+    {
+     "w": "que",
+     "s": 23.17,
+     "e": 23.36
+    },
+    {
+     "w": "el",
+     "s": 23.36,
+     "e": 23.55
+    },
+    {
+     "w": "ejercicio",
+     "s": 23.55,
+     "e": 24.235
+    },
+    {
+     "w": "intenso?",
+     "s": 24.235,
+     "e": 24.756
+    },
+    {
+     "w": "Zona",
+     "s": 24.756,
+     "e": 25.111
+    },
+    {
+     "w": "gris:",
+     "s": 25.111,
+     "e": 25.301
+    },
+    {
+     "w": "importa",
+     "s": 25.301,
+     "e": 25.822
+    },
+    {
+     "w": "más",
+     "s": 25.822,
+     "e": 26.012
+    },
+    {
+     "w": "la",
+     "s": 26.012,
+     "e": 26.202
+    },
+    {
+     "w": "constancia.",
+     "s": 26.202,
+     "e": 26.722
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA ANTES SI",
+   "items": [
+    "Enfermedad del corazón",
+    "Dolor de pecho o mareo",
+    "Pastillas que bajan el pulso"
+   ],
+   "icon": "!",
+   "color": "#ff6b57",
+   "say": "Con enfermedad del corazón, dolor de pecho o mareo, consulta antes. Con pastillas que bajan el pulso, usa la prueba de hablar.",
+   "show": "Con enfermedad del corazón, dolor de pecho o mareo, consulta antes. Con pastillas que bajan el pulso, usa la prueba de hablar.",
+   "start": 27.002,
+   "end": 34.004,
+   "words": [
+    {
+     "w": "Con",
+     "s": 27.002,
+     "e": 27.188
+    },
+    {
+     "w": "enfermedad",
+     "s": 27.188,
+     "e": 27.859
+    },
+    {
+     "w": "del",
+     "s": 27.859,
+     "e": 28.045
+    },
+    {
+     "w": "corazón,",
+     "s": 28.045,
+     "e": 28.555
+    },
+    {
+     "w": "dolor",
+     "s": 28.555,
+     "e": 28.902
+    },
+    {
+     "w": "de",
+     "s": 28.902,
+     "e": 29.088
+    },
+    {
+     "w": "pecho",
+     "s": 29.088,
+     "e": 29.436
+    },
+    {
+     "w": "o",
+     "s": 29.436,
+     "e": 29.622
+    },
+    {
+     "w": "mareo,",
+     "s": 29.622,
+     "e": 29.969
+    },
+    {
+     "w": "consulta",
+     "s": 29.969,
+     "e": 30.479
+    },
+    {
+     "w": "antes.",
+     "s": 30.479,
+     "e": 30.826
+    },
+    {
+     "w": "Con",
+     "s": 30.826,
+     "e": 31.012
+    },
+    {
+     "w": "pastillas",
+     "s": 31.012,
+     "e": 31.522
+    },
+    {
+     "w": "que",
+     "s": 31.522,
+     "e": 31.708
+    },
+    {
+     "w": "bajan",
+     "s": 31.708,
+     "e": 32.055
+    },
+    {
+     "w": "el",
+     "s": 32.055,
+     "e": 32.241
+    },
+    {
+     "w": "pulso,",
+     "s": 32.241,
+     "e": 32.589
+    },
+    {
+     "w": "usa",
+     "s": 32.589,
+     "e": 32.936
+    },
+    {
+     "w": "la",
+     "s": 32.936,
+     "e": 33.122
+    },
+    {
+     "w": "prueba",
+     "s": 33.122,
+     "e": 33.47
+    },
+    {
+     "w": "de",
+     "s": 33.47,
+     "e": 33.656
+    },
+    {
+     "w": "hablar.",
+     "s": 33.656,
+     "e": 34.004
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "CAMINAR O CORRER",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para caminar o correr.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para caminar o correr.",
+   "start": 34.284,
+   "end": 38.789,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 34.284,
+     "e": 34.736
+    },
+    {
+     "w": "tu",
+     "s": 34.736,
+     "e": 34.901
+    },
+    {
+     "w": "ventana",
+     "s": 34.901,
+     "e": 35.353
+    },
+    {
+     "w": "de",
+     "s": 35.353,
+     "e": 35.518
+    },
+    {
+     "w": "ayuno",
+     "s": 35.518,
+     "e": 35.97
+    },
+    {
+     "w": "en",
+     "s": 35.97,
+     "e": 36.135
+    },
+    {
+     "w": "el",
+     "s": 36.135,
+     "e": 36.3
+    },
+    {
+     "w": "link",
+     "s": 36.3,
+     "e": 36.465
+    },
+    {
+     "w": "de",
+     "s": 36.465,
+     "e": 36.63
+    },
+    {
+     "w": "mi",
+     "s": 36.63,
+     "e": 36.795
+    },
+    {
+     "w": "perfil.",
+     "s": 36.795,
+     "e": 37.103
+    },
+    {
+     "w": "Sígueme",
+     "s": 37.103,
+     "e": 37.555
+    },
+    {
+     "w": "para",
+     "s": 37.555,
+     "e": 37.864
+    },
+    {
+     "w": "caminar",
+     "s": 37.864,
+     "e": 38.316
+    },
+    {
+     "w": "o",
+     "s": 38.316,
+     "e": 38.481
+    },
+    {
+     "w": "correr.",
+     "s": 38.481,
+     "e": 38.789
+    }
+   ]
+  }
+ ],
+ "total": 40.189,
+ "scene3d": "cell"
+}

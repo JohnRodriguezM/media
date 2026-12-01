@@ -1,0 +1,652 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO · MENOPAUSIA",
+   "big": "50",
+   "sub": "AÑOS, EDAD PROMEDIO",
+   "size": 340,
+   "pause": 0.2,
+   "say": "Cerca de los cincuenta llega la menopausia.",
+   "show": "Cerca de los 50 llega la menopausia.",
+   "start": 0.45,
+   "end": 2.824,
+   "words": [
+    {
+     "w": "Cerca",
+     "s": 0.45,
+     "e": 0.789
+    },
+    {
+     "w": "de",
+     "s": 0.789,
+     "e": 0.971
+    },
+    {
+     "w": "los",
+     "s": 0.971,
+     "e": 1.152
+    },
+    {
+     "w": "50",
+     "s": 1.152,
+     "e": 1.649
+    },
+    {
+     "w": "llega",
+     "s": 1.649,
+     "e": 1.988
+    },
+    {
+     "w": "la",
+     "s": 1.988,
+     "e": 2.169
+    },
+    {
+     "w": "menopausia.",
+     "s": 2.169,
+     "e": 2.824
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "BAJAN LOS ESTRÓGENOS",
+   "say": "Bajan los estrógenos, y tu cuerpo cambia.",
+   "show": "Bajan los estrógenos, y tu cuerpo cambia.",
+   "start": 3.024,
+   "end": 5.439,
+   "words": [
+    {
+     "w": "Bajan",
+     "s": 3.024,
+     "e": 3.394
+    },
+    {
+     "w": "los",
+     "s": 3.394,
+     "e": 3.591
+    },
+    {
+     "w": "estrógenos,",
+     "s": 3.591,
+     "e": 4.305
+    },
+    {
+     "w": "y",
+     "s": 4.305,
+     "e": 4.502
+    },
+    {
+     "w": "tu",
+     "s": 4.502,
+     "e": 4.7
+    },
+    {
+     "w": "cuerpo",
+     "s": 4.7,
+     "e": 5.069
+    },
+    {
+     "w": "cambia.",
+     "s": 5.069,
+     "e": 5.439
+    }
+   ]
+  },
+  {
+   "vis": "barras",
+   "label": "GRASA EN EL ABDOMEN",
+   "from": 0.4,
+   "to": 0.75,
+   "color": "#ff7a59",
+   "say": "La grasa tiende a acumularse más en el abdomen.",
+   "show": "La grasa tiende a acumularse más en el abdomen.",
+   "start": 5.719,
+   "end": 8.465,
+   "words": [
+    {
+     "w": "La",
+     "s": 5.719,
+     "e": 5.891
+    },
+    {
+     "w": "grasa",
+     "s": 5.891,
+     "e": 6.213
+    },
+    {
+     "w": "tiende",
+     "s": 6.213,
+     "e": 6.534
+    },
+    {
+     "w": "a",
+     "s": 6.534,
+     "e": 6.706
+    },
+    {
+     "w": "acumularse",
+     "s": 6.706,
+     "e": 7.477
+    },
+    {
+     "w": "más",
+     "s": 7.477,
+     "e": 7.649
+    },
+    {
+     "w": "en",
+     "s": 7.649,
+     "e": 7.821
+    },
+    {
+     "w": "el",
+     "s": 7.821,
+     "e": 7.993
+    },
+    {
+     "w": "abdomen.",
+     "s": 7.993,
+     "e": 8.465
+    }
+   ]
+  },
+  {
+   "vis": "nivel",
+   "label": "HUESO Y MÚSCULO",
+   "from": 0.9,
+   "to": 0.6,
+   "say": "Y el hueso y el músculo se pierden con más facilidad.",
+   "show": "Y el hueso y el músculo se pierden con más facilidad.",
+   "start": 8.745,
+   "end": 11.778,
+   "words": [
+    {
+     "w": "Y",
+     "s": 8.745,
+     "e": 8.922
+    },
+    {
+     "w": "el",
+     "s": 8.922,
+     "e": 9.1
+    },
+    {
+     "w": "hueso",
+     "s": 9.1,
+     "e": 9.432
+    },
+    {
+     "w": "y",
+     "s": 9.432,
+     "e": 9.609
+    },
+    {
+     "w": "el",
+     "s": 9.609,
+     "e": 9.787
+    },
+    {
+     "w": "músculo",
+     "s": 9.787,
+     "e": 10.273
+    },
+    {
+     "w": "se",
+     "s": 10.273,
+     "e": 10.45
+    },
+    {
+     "w": "pierden",
+     "s": 10.45,
+     "e": 10.782
+    },
+    {
+     "w": "con",
+     "s": 10.782,
+     "e": 10.96
+    },
+    {
+     "w": "más",
+     "s": 10.96,
+     "e": 11.137
+    },
+    {
+     "w": "facilidad.",
+     "s": 11.137,
+     "e": 11.778
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#ffc46b",
+   "say": "¿Y el ayuno? Hay pocos estudios en la menopausia: es zona gris.",
+   "show": "¿Y el ayuno? Hay pocos estudios en la menopausia: es zona gris.",
+   "start": 12.058,
+   "end": 15.517,
+   "words": [
+    {
+     "w": "¿Y",
+     "s": 12.058,
+     "e": 12.232
+    },
+    {
+     "w": "el",
+     "s": 12.232,
+     "e": 12.407
+    },
+    {
+     "w": "ayuno?",
+     "s": 12.407,
+     "e": 12.885
+    },
+    {
+     "w": "Hay",
+     "s": 12.885,
+     "e": 13.059
+    },
+    {
+     "w": "pocos",
+     "s": 13.059,
+     "e": 13.386
+    },
+    {
+     "w": "estudios",
+     "s": 13.386,
+     "e": 13.863
+    },
+    {
+     "w": "en",
+     "s": 13.863,
+     "e": 14.038
+    },
+    {
+     "w": "la",
+     "s": 14.038,
+     "e": 14.212
+    },
+    {
+     "w": "menopausia:",
+     "s": 14.212,
+     "e": 14.842
+    },
+    {
+     "w": "es",
+     "s": 14.842,
+     "e": 15.017
+    },
+    {
+     "w": "zona",
+     "s": 15.017,
+     "e": 15.343
+    },
+    {
+     "w": "gris.",
+     "s": 15.343,
+     "e": 15.517
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "El ayuno quita los sofocos",
+   "say": "Y no hay pruebas de que quite los sofocos.",
+   "show": "Y no hay pruebas de que quite los sofocos.",
+   "start": 15.797,
+   "end": 18.087,
+   "words": [
+    {
+     "w": "Y",
+     "s": 15.797,
+     "e": 15.981
+    },
+    {
+     "w": "no",
+     "s": 15.981,
+     "e": 16.164
+    },
+    {
+     "w": "hay",
+     "s": 16.164,
+     "e": 16.348
+    },
+    {
+     "w": "pruebas",
+     "s": 16.348,
+     "e": 16.691
+    },
+    {
+     "w": "de",
+     "s": 16.691,
+     "e": 16.874
+    },
+    {
+     "w": "que",
+     "s": 16.874,
+     "e": 17.058
+    },
+    {
+     "w": "quite",
+     "s": 17.058,
+     "e": 17.401
+    },
+    {
+     "w": "los",
+     "s": 17.401,
+     "e": 17.584
+    },
+    {
+     "w": "sofocos.",
+     "s": 17.584,
+     "e": 18.087
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "SI DECIDES AYUNAR",
+   "items": [
+    "Proteína en cada comida",
+    "Fuerza 2 días/semana",
+    "Empieza con 12 horas"
+   ],
+   "icon": "→",
+   "color": "#73eff7",
+   "say": "Si decides ayunar: proteína en cada comida, fuerza dos días por semana, y empieza con doce horas.",
+   "show": "Si decides ayunar: proteína en cada comida, fuerza 2 días por semana, y empieza con 12 horas.",
+   "start": 18.367,
+   "end": 23.789,
+   "words": [
+    {
+     "w": "Si",
+     "s": 18.367,
+     "e": 18.533
+    },
+    {
+     "w": "decides",
+     "s": 18.533,
+     "e": 18.988
+    },
+    {
+     "w": "ayunar:",
+     "s": 18.988,
+     "e": 19.442
+    },
+    {
+     "w": "proteína",
+     "s": 19.442,
+     "e": 19.897
+    },
+    {
+     "w": "en",
+     "s": 19.897,
+     "e": 20.063
+    },
+    {
+     "w": "cada",
+     "s": 20.063,
+     "e": 20.374
+    },
+    {
+     "w": "comida,",
+     "s": 20.374,
+     "e": 20.829
+    },
+    {
+     "w": "fuerza",
+     "s": 20.829,
+     "e": 21.139
+    },
+    {
+     "w": "2",
+     "s": 21.139,
+     "e": 21.45
+    },
+    {
+     "w": "días",
+     "s": 21.45,
+     "e": 21.616
+    },
+    {
+     "w": "por",
+     "s": 21.616,
+     "e": 21.782
+    },
+    {
+     "w": "semana,",
+     "s": 21.782,
+     "e": 22.237
+    },
+    {
+     "w": "y",
+     "s": 22.237,
+     "e": 22.403
+    },
+    {
+     "w": "empieza",
+     "s": 22.403,
+     "e": 22.858
+    },
+    {
+     "w": "con",
+     "s": 22.858,
+     "e": 23.024
+    },
+    {
+     "w": "12",
+     "s": 23.024,
+     "e": 23.478
+    },
+    {
+     "w": "horas.",
+     "s": 23.478,
+     "e": 23.789
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA ANTES SI",
+   "items": [
+    "Diabetes con medicamentos",
+    "Osteoporosis o bajo peso",
+    "Trastorno alimentario"
+   ],
+   "icon": "!",
+   "color": "#ff6b57",
+   "say": "Consulta antes si tomas medicamentos para la diabetes, tienes osteoporosis, bajo peso, o un trastorno alimentario.",
+   "show": "Consulta antes si tomas medicamentos para la diabetes, tienes osteoporosis, bajo peso, o un trastorno alimentario.",
+   "start": 24.069,
+   "end": 30.516,
+   "words": [
+    {
+     "w": "Consulta",
+     "s": 24.069,
+     "e": 24.548
+    },
+    {
+     "w": "antes",
+     "s": 24.548,
+     "e": 24.875
+    },
+    {
+     "w": "si",
+     "s": 24.875,
+     "e": 25.05
+    },
+    {
+     "w": "tomas",
+     "s": 25.05,
+     "e": 25.376
+    },
+    {
+     "w": "medicamentos",
+     "s": 25.376,
+     "e": 26.16
+    },
+    {
+     "w": "para",
+     "s": 26.16,
+     "e": 26.486
+    },
+    {
+     "w": "la",
+     "s": 26.486,
+     "e": 26.661
+    },
+    {
+     "w": "diabetes,",
+     "s": 26.661,
+     "e": 27.14
+    },
+    {
+     "w": "tienes",
+     "s": 27.14,
+     "e": 27.467
+    },
+    {
+     "w": "osteoporosis,",
+     "s": 27.467,
+     "e": 28.25
+    },
+    {
+     "w": "bajo",
+     "s": 28.25,
+     "e": 28.577
+    },
+    {
+     "w": "peso,",
+     "s": 28.577,
+     "e": 28.904
+    },
+    {
+     "w": "o",
+     "s": 28.904,
+     "e": 29.079
+    },
+    {
+     "w": "un",
+     "s": 29.079,
+     "e": 29.254
+    },
+    {
+     "w": "trastorno",
+     "s": 29.254,
+     "e": 29.733
+    },
+    {
+     "w": "alimentario.",
+     "s": 29.733,
+     "e": 30.516
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "5 ERRORES DEL AYUNO",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para los cinco errores del ayuno.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para los 5 errores del ayuno.",
+   "start": 30.796,
+   "end": 35.77,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 30.796,
+     "e": 31.234
+    },
+    {
+     "w": "tu",
+     "s": 31.234,
+     "e": 31.395
+    },
+    {
+     "w": "ventana",
+     "s": 31.395,
+     "e": 31.834
+    },
+    {
+     "w": "de",
+     "s": 31.834,
+     "e": 31.994
+    },
+    {
+     "w": "ayuno",
+     "s": 31.994,
+     "e": 32.433
+    },
+    {
+     "w": "en",
+     "s": 32.433,
+     "e": 32.593
+    },
+    {
+     "w": "el",
+     "s": 32.593,
+     "e": 32.753
+    },
+    {
+     "w": "link",
+     "s": 32.753,
+     "e": 32.914
+    },
+    {
+     "w": "de",
+     "s": 32.914,
+     "e": 33.074
+    },
+    {
+     "w": "mi",
+     "s": 33.074,
+     "e": 33.234
+    },
+    {
+     "w": "perfil.",
+     "s": 33.234,
+     "e": 33.534
+    },
+    {
+     "w": "Sígueme",
+     "s": 33.534,
+     "e": 33.973
+    },
+    {
+     "w": "para",
+     "s": 33.973,
+     "e": 34.272
+    },
+    {
+     "w": "los",
+     "s": 34.272,
+     "e": 34.433
+    },
+    {
+     "w": "5",
+     "s": 34.433,
+     "e": 34.732
+    },
+    {
+     "w": "errores",
+     "s": 34.732,
+     "e": 35.171
+    },
+    {
+     "w": "del",
+     "s": 35.171,
+     "e": 35.331
+    },
+    {
+     "w": "ayuno.",
+     "s": 35.331,
+     "e": 35.77
+    }
+   ]
+  }
+ ],
+ "total": 37.17025,
+ "scene3d": "cell"
+}

@@ -1,0 +1,89 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO · MENOPAUSIA",
+   "big": "50",
+   "sub": "AÑOS, EDAD PROMEDIO",
+   "size": 340,
+   "pause": 0.2,
+   "say": "Cerca de los cincuenta llega la menopausia.",
+   "show": "Cerca de los 50 llega la menopausia."
+  },
+  {
+   "vis": "texto",
+   "label": "BAJAN LOS ESTRÓGENOS",
+   "say": "Bajan los estrógenos, y tu cuerpo cambia.",
+   "show": "Bajan los estrógenos, y tu cuerpo cambia."
+  },
+  {
+   "vis": "barras",
+   "label": "GRASA EN EL ABDOMEN",
+   "from": 0.4,
+   "to": 0.75,
+   "color": "#ff7a59",
+   "say": "La grasa tiende a acumularse más en el abdomen.",
+   "show": "La grasa tiende a acumularse más en el abdomen."
+  },
+  {
+   "vis": "nivel",
+   "label": "HUESO Y MÚSCULO",
+   "from": 0.9,
+   "to": 0.6,
+   "say": "Y el hueso y el músculo se pierden con más facilidad.",
+   "show": "Y el hueso y el músculo se pierden con más facilidad."
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#ffc46b",
+   "say": "¿Y el ayuno? Hay pocos estudios en la menopausia: es zona gris.",
+   "show": "¿Y el ayuno? Hay pocos estudios en la menopausia: es zona gris."
+  },
+  {
+   "vis": "mito",
+   "text": "El ayuno quita los sofocos",
+   "say": "Y no hay pruebas de que quite los sofocos.",
+   "show": "Y no hay pruebas de que quite los sofocos."
+  },
+  {
+   "vis": "lista",
+   "title": "SI DECIDES AYUNAR",
+   "items": [
+    "Proteína en cada comida",
+    "Fuerza 2 días/semana",
+    "Empieza con 12 horas"
+   ],
+   "icon": "→",
+   "color": "#73eff7",
+   "say": "Si decides ayunar: proteína en cada comida, fuerza dos días por semana, y empieza con doce horas.",
+   "show": "Si decides ayunar: proteína en cada comida, fuerza 2 días por semana, y empieza con 12 horas."
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA ANTES SI",
+   "items": [
+    "Diabetes con medicamentos",
+    "Osteoporosis o bajo peso",
+    "Trastorno alimentario"
+   ],
+   "icon": "!",
+   "color": "#ff6b57",
+   "say": "Consulta antes si tomas medicamentos para la diabetes, tienes osteoporosis, bajo peso, o un trastorno alimentario.",
+   "show": "Consulta antes si tomas medicamentos para la diabetes, tienes osteoporosis, bajo peso, o un trastorno alimentario."
+  },
+  {
+   "vis": "cierre",
+   "next": "5 ERRORES DEL AYUNO",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para los cinco errores del ayuno.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para los 5 errores del ayuno."
+  }
+ ],
+ "description": "Ayuno y menopausia: lo que sí sabemos 👇\n\n→ La menopausia suele llegar cerca de los 50 años: bajan los estrógenos y el cuerpo cambia.\n→ La grasa tiende a acumularse más en el abdomen.\n⚠️ El hueso y el músculo se pierden con más facilidad.\n⚠️ ¿El ayuno ayuda en la menopausia? Hay pocos estudios en este grupo: es zona gris.\n❌ \"El ayuno quita los sofocos\": no hay pruebas de eso.\n→ Si decides ayunar: proteína en cada comida de tu ventana, ejercicios de fuerza 2 días por semana y empieza con 12 horas.\n⚠️ Consulta a tu médico antes si tomas medicamentos para la diabetes, tienes osteoporosis o bajo peso, o has tenido un trastorno alimentario.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Notaste cambios en tu cuerpo con la menopausia? Te leo en comentarios.\n\nPróximo video: 5 ERRORES DEL AYUNO\n\n#ayuno #ayunointermitente #menopausia #mujeres #salud #metabolismo #nutricion #medicina #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "Ayuno y menopausia: lo que sí sabemos 👇\n\n→ La menopausia suele llegar cerca de los 50 años: bajan los estrógenos y el cuerpo cambia.\n→ La grasa tiende a acumularse más en el abdomen.\n⚠️ El hueso y el músculo se pierden con más facilidad.\n⚠️ ¿El ayuno ayuda en la menopausia? Hay pocos estudios en este grupo: es zona gris.\n❌ \"El ayuno quita los sofocos\": no hay pruebas de eso.\n→ Si decides ayunar: proteína en cada comida de tu ventana, ejercicios de fuerza 2 días por semana y empieza con 12 horas.\n⚠️ Consulta a tu médico antes si tomas medicamentos para la diabetes, tienes osteoporosis o bajo peso, o has tenido un trastorno alimentario.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Notaste cambios en tu cuerpo con la menopausia? Te leo en comentarios.\n\nPróximo video: 5 ERRORES DEL AYUNO\n\n#ayuno #ayunointermitente #menopausia #salud #dosisdeciencia"
+}
