@@ -1,0 +1,649 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "INTESTINO-CEREBRO",
+   "big": "10",
+   "sub": "EL NERVIO CRANEAL N.º 10",
+   "size": 340,
+   "pause": 0.2,
+   "say": "El nervio craneal diez une cerebro e intestino.",
+   "show": "El nervio craneal 10 une cerebro e intestino.",
+   "start": 0.45,
+   "end": 3.163,
+   "words": [
+    {
+     "w": "El",
+     "s": 0.45,
+     "e": 0.613
+    },
+    {
+     "w": "nervio",
+     "s": 0.613,
+     "e": 0.916
+    },
+    {
+     "w": "craneal",
+     "s": 0.916,
+     "e": 1.22
+    },
+    {
+     "w": "10",
+     "s": 1.22,
+     "e": 1.665
+    },
+    {
+     "w": "une",
+     "s": 1.665,
+     "e": 1.969
+    },
+    {
+     "w": "cerebro",
+     "s": 1.969,
+     "e": 2.414
+    },
+    {
+     "w": "e",
+     "s": 2.414,
+     "e": 2.577
+    },
+    {
+     "w": "intestino.",
+     "s": 2.577,
+     "e": 3.163
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "EL NERVIO VAGO",
+   "say": "Se llama nervio vago: recorre buena parte del cuerpo.",
+   "show": "Se llama nervio vago: recorre buena parte del cuerpo.",
+   "start": 3.363,
+   "end": 6.378,
+   "words": [
+    {
+     "w": "Se",
+     "s": 3.363,
+     "e": 3.552
+    },
+    {
+     "w": "llama",
+     "s": 3.552,
+     "e": 3.906
+    },
+    {
+     "w": "nervio",
+     "s": 3.906,
+     "e": 4.259
+    },
+    {
+     "w": "vago:",
+     "s": 4.259,
+     "e": 4.612
+    },
+    {
+     "w": "recorre",
+     "s": 4.612,
+     "e": 5.129
+    },
+    {
+     "w": "buena",
+     "s": 5.129,
+     "e": 5.483
+    },
+    {
+     "w": "parte",
+     "s": 5.483,
+     "e": 5.836
+    },
+    {
+     "w": "del",
+     "s": 5.836,
+     "e": 6.025
+    },
+    {
+     "w": "cuerpo.",
+     "s": 6.025,
+     "e": 6.378
+    }
+   ]
+  },
+  {
+   "vis": "dato",
+   "label": "FIBRAS QUE INFORMAN",
+   "value": "80%",
+   "unit": "VAN AL CEREBRO",
+   "say": "Cerca de ochenta por ciento de sus fibras llevan información del cuerpo al cerebro.",
+   "show": "Cerca de 80% de sus fibras llevan información del cuerpo al cerebro.",
+   "start": 6.658,
+   "end": 11.246,
+   "words": [
+    {
+     "w": "Cerca",
+     "s": 6.658,
+     "e": 7.056
+    },
+    {
+     "w": "de",
+     "s": 7.056,
+     "e": 7.269
+    },
+    {
+     "w": "80%",
+     "s": 7.269,
+     "e": 7.851
+    },
+    {
+     "w": "de",
+     "s": 7.851,
+     "e": 8.064
+    },
+    {
+     "w": "sus",
+     "s": 8.064,
+     "e": 8.277
+    },
+    {
+     "w": "fibras",
+     "s": 8.277,
+     "e": 8.675
+    },
+    {
+     "w": "llevan",
+     "s": 8.675,
+     "e": 9.072
+    },
+    {
+     "w": "información",
+     "s": 9.072,
+     "e": 9.84
+    },
+    {
+     "w": "del",
+     "s": 9.84,
+     "e": 10.053
+    },
+    {
+     "w": "cuerpo",
+     "s": 10.053,
+     "e": 10.451
+    },
+    {
+     "w": "al",
+     "s": 10.451,
+     "e": 10.663
+    },
+    {
+     "w": "cerebro.",
+     "s": 10.663,
+     "e": 11.246
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "AYUDA A REGULAR",
+   "items": [
+    "El pulso",
+    "La digestión",
+    "La llenura"
+   ],
+   "icon": "✓",
+   "color": "#73eff7",
+   "say": "Ayuda a regular el pulso, la digestión y la sensación de llenura.",
+   "show": "Ayuda a regular el pulso, la digestión y la sensación de llenura.",
+   "start": 11.526,
+   "end": 15.156,
+   "words": [
+    {
+     "w": "Ayuda",
+     "s": 11.526,
+     "e": 11.987
+    },
+    {
+     "w": "a",
+     "s": 11.987,
+     "e": 12.156
+    },
+    {
+     "w": "regular",
+     "s": 12.156,
+     "e": 12.617
+    },
+    {
+     "w": "el",
+     "s": 12.617,
+     "e": 12.785
+    },
+    {
+     "w": "pulso,",
+     "s": 12.785,
+     "e": 13.1
+    },
+    {
+     "w": "la",
+     "s": 13.1,
+     "e": 13.268
+    },
+    {
+     "w": "digestión",
+     "s": 13.268,
+     "e": 13.729
+    },
+    {
+     "w": "y",
+     "s": 13.729,
+     "e": 13.898
+    },
+    {
+     "w": "la",
+     "s": 13.898,
+     "e": 14.066
+    },
+    {
+     "w": "sensación",
+     "s": 14.066,
+     "e": 14.527
+    },
+    {
+     "w": "de",
+     "s": 14.527,
+     "e": 14.695
+    },
+    {
+     "w": "llenura.",
+     "s": 14.695,
+     "e": 15.156
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "Un truco viral lo resetea",
+   "say": "Mito: que un truco viral lo resetee. No hay pruebas de eso.",
+   "show": "Mito: que un truco viral lo resetee. No hay pruebas de eso.",
+   "start": 15.436,
+   "end": 18.619,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 15.436,
+     "e": 15.765
+    },
+    {
+     "w": "que",
+     "s": 15.765,
+     "e": 15.941
+    },
+    {
+     "w": "un",
+     "s": 15.941,
+     "e": 16.117
+    },
+    {
+     "w": "truco",
+     "s": 16.117,
+     "e": 16.446
+    },
+    {
+     "w": "viral",
+     "s": 16.446,
+     "e": 16.775
+    },
+    {
+     "w": "lo",
+     "s": 16.775,
+     "e": 16.951
+    },
+    {
+     "w": "resetee.",
+     "s": 16.951,
+     "e": 17.433
+    },
+    {
+     "w": "No",
+     "s": 17.433,
+     "e": 17.609
+    },
+    {
+     "w": "hay",
+     "s": 17.609,
+     "e": 17.785
+    },
+    {
+     "w": "pruebas",
+     "s": 17.785,
+     "e": 18.114
+    },
+    {
+     "w": "de",
+     "s": 18.114,
+     "e": 18.29
+    },
+    {
+     "w": "eso.",
+     "s": 18.29,
+     "e": 18.619
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#ffc46b",
+   "say": "¿Respirar lento? Puede ayudarte a calmarte, pero su efecto en el intestino es zona gris.",
+   "show": "¿Respirar lento? Puede ayudarte a calmarte, pero su efecto en el intestino es zona gris.",
+   "start": 18.899,
+   "end": 23.554,
+   "words": [
+    {
+     "w": "¿Respirar",
+     "s": 18.899,
+     "e": 19.34
+    },
+    {
+     "w": "lento?",
+     "s": 19.34,
+     "e": 19.641
+    },
+    {
+     "w": "Puede",
+     "s": 19.641,
+     "e": 19.942
+    },
+    {
+     "w": "ayudarte",
+     "s": 19.942,
+     "e": 20.523
+    },
+    {
+     "w": "a",
+     "s": 20.523,
+     "e": 20.684
+    },
+    {
+     "w": "calmarte,",
+     "s": 20.684,
+     "e": 21.125
+    },
+    {
+     "w": "pero",
+     "s": 21.125,
+     "e": 21.426
+    },
+    {
+     "w": "su",
+     "s": 21.426,
+     "e": 21.587
+    },
+    {
+     "w": "efecto",
+     "s": 21.587,
+     "e": 22.028
+    },
+    {
+     "w": "en",
+     "s": 22.028,
+     "e": 22.189
+    },
+    {
+     "w": "el",
+     "s": 22.189,
+     "e": 22.35
+    },
+    {
+     "w": "intestino",
+     "s": 22.35,
+     "e": 22.931
+    },
+    {
+     "w": "es",
+     "s": 22.931,
+     "e": 23.092
+    },
+    {
+     "w": "zona",
+     "s": 23.092,
+     "e": 23.393
+    },
+    {
+     "w": "gris.",
+     "s": 23.393,
+     "e": 23.554
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA SI",
+   "items": [
+    "Te desmayas",
+    "Pulso muy lento",
+    "Malestar que no pasa"
+   ],
+   "icon": "!",
+   "color": "#ff6b57",
+   "say": "Si te desmayas, tienes el pulso muy lento o un malestar digestivo que no pasa, consulta a tu médico.",
+   "show": "Si te desmayas, tienes el pulso muy lento o un malestar digestivo que no pasa, consulta a tu médico.",
+   "start": 23.834,
+   "end": 29.342,
+   "words": [
+    {
+     "w": "Si",
+     "s": 23.834,
+     "e": 24.006
+    },
+    {
+     "w": "te",
+     "s": 24.006,
+     "e": 24.178
+    },
+    {
+     "w": "desmayas,",
+     "s": 24.178,
+     "e": 24.648
+    },
+    {
+     "w": "tienes",
+     "s": 24.648,
+     "e": 24.97
+    },
+    {
+     "w": "el",
+     "s": 24.97,
+     "e": 25.142
+    },
+    {
+     "w": "pulso",
+     "s": 25.142,
+     "e": 25.463
+    },
+    {
+     "w": "muy",
+     "s": 25.463,
+     "e": 25.635
+    },
+    {
+     "w": "lento",
+     "s": 25.635,
+     "e": 25.956
+    },
+    {
+     "w": "o",
+     "s": 25.956,
+     "e": 26.128
+    },
+    {
+     "w": "un",
+     "s": 26.128,
+     "e": 26.3
+    },
+    {
+     "w": "malestar",
+     "s": 26.3,
+     "e": 26.771
+    },
+    {
+     "w": "digestivo",
+     "s": 26.771,
+     "e": 27.391
+    },
+    {
+     "w": "que",
+     "s": 27.391,
+     "e": 27.563
+    },
+    {
+     "w": "no",
+     "s": 27.563,
+     "e": 27.735
+    },
+    {
+     "w": "pasa,",
+     "s": 27.735,
+     "e": 28.056
+    },
+    {
+     "w": "consulta",
+     "s": 28.056,
+     "e": 28.527
+    },
+    {
+     "w": "a",
+     "s": 28.527,
+     "e": 28.699
+    },
+    {
+     "w": "tu",
+     "s": 28.699,
+     "e": 28.871
+    },
+    {
+     "w": "médico.",
+     "s": 28.871,
+     "e": 29.342
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "LA FIBRA",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para lo que la fibra hace por tu intestino.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para lo que la fibra hace por tu intestino.",
+   "start": 29.622,
+   "end": 35.13,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 29.622,
+     "e": 30.065
+    },
+    {
+     "w": "tu",
+     "s": 30.065,
+     "e": 30.227
+    },
+    {
+     "w": "ventana",
+     "s": 30.227,
+     "e": 30.67
+    },
+    {
+     "w": "de",
+     "s": 30.67,
+     "e": 30.832
+    },
+    {
+     "w": "ayuno",
+     "s": 30.832,
+     "e": 31.275
+    },
+    {
+     "w": "en",
+     "s": 31.275,
+     "e": 31.437
+    },
+    {
+     "w": "el",
+     "s": 31.437,
+     "e": 31.598
+    },
+    {
+     "w": "link",
+     "s": 31.598,
+     "e": 31.76
+    },
+    {
+     "w": "de",
+     "s": 31.76,
+     "e": 31.922
+    },
+    {
+     "w": "mi",
+     "s": 31.922,
+     "e": 32.084
+    },
+    {
+     "w": "perfil.",
+     "s": 32.084,
+     "e": 32.386
+    },
+    {
+     "w": "Sígueme",
+     "s": 32.386,
+     "e": 32.829
+    },
+    {
+     "w": "para",
+     "s": 32.829,
+     "e": 33.132
+    },
+    {
+     "w": "lo",
+     "s": 33.132,
+     "e": 33.294
+    },
+    {
+     "w": "que",
+     "s": 33.294,
+     "e": 33.456
+    },
+    {
+     "w": "la",
+     "s": 33.456,
+     "e": 33.617
+    },
+    {
+     "w": "fibra",
+     "s": 33.617,
+     "e": 33.92
+    },
+    {
+     "w": "hace",
+     "s": 33.92,
+     "e": 34.222
+    },
+    {
+     "w": "por",
+     "s": 34.222,
+     "e": 34.384
+    },
+    {
+     "w": "tu",
+     "s": 34.384,
+     "e": 34.546
+    },
+    {
+     "w": "intestino.",
+     "s": 34.546,
+     "e": 35.13
+    }
+   ]
+  }
+ ],
+ "total": 36.52979166666667,
+ "scene3d": "cell"
+}

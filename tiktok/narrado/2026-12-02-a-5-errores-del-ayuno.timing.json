@@ -1,0 +1,650 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO · ERRORES",
+   "big": "5",
+   "sub": "ERRORES QUE LO ARRUINAN",
+   "size": 360,
+   "pause": 0.2,
+   "say": "Cinco errores que arruinan tu ayuno.",
+   "show": "5 errores que arruinan tu ayuno.",
+   "start": 0.45,
+   "end": 2.526,
+   "words": [
+    {
+     "w": "5",
+     "s": 0.45,
+     "e": 0.771
+    },
+    {
+     "w": "errores",
+     "s": 0.771,
+     "e": 1.242
+    },
+    {
+     "w": "que",
+     "s": 1.242,
+     "e": 1.413
+    },
+    {
+     "w": "arruinan",
+     "s": 1.413,
+     "e": 1.884
+    },
+    {
+     "w": "tu",
+     "s": 1.884,
+     "e": 2.056
+    },
+    {
+     "w": "ayuno.",
+     "s": 2.056,
+     "e": 2.526
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "1 · EL ATRACÓN",
+   "say": "Uno: romperlo con un atracón, para compensar lo que no comiste.",
+   "show": "1: romperlo con un atracón, para compensar lo que no comiste.",
+   "start": 2.726,
+   "end": 6.165,
+   "words": [
+    {
+     "w": "1:",
+     "s": 2.726,
+     "e": 3.052
+    },
+    {
+     "w": "romperlo",
+     "s": 3.052,
+     "e": 3.531
+    },
+    {
+     "w": "con",
+     "s": 3.531,
+     "e": 3.705
+    },
+    {
+     "w": "un",
+     "s": 3.705,
+     "e": 3.88
+    },
+    {
+     "w": "atracón,",
+     "s": 3.88,
+     "e": 4.358
+    },
+    {
+     "w": "para",
+     "s": 4.358,
+     "e": 4.684
+    },
+    {
+     "w": "compensar",
+     "s": 4.684,
+     "e": 5.163
+    },
+    {
+     "w": "lo",
+     "s": 5.163,
+     "e": 5.337
+    },
+    {
+     "w": "que",
+     "s": 5.337,
+     "e": 5.512
+    },
+    {
+     "w": "no",
+     "s": 5.512,
+     "e": 5.686
+    },
+    {
+     "w": "comiste.",
+     "s": 5.686,
+     "e": 6.165
+    }
+   ]
+  },
+  {
+   "vis": "barras",
+   "label": "2 · POCA AGUA",
+   "from": 0.75,
+   "to": 0.3,
+   "color": "#4fb3ff",
+   "say": "Dos: tomar poca agua. Puede darte dolor de cabeza o mareo.",
+   "show": "2: tomar poca agua. Puede darte dolor de cabeza o mareo.",
+   "start": 6.445,
+   "end": 9.747,
+   "words": [
+    {
+     "w": "2:",
+     "s": 6.445,
+     "e": 6.758
+    },
+    {
+     "w": "tomar",
+     "s": 6.758,
+     "e": 7.072
+    },
+    {
+     "w": "poca",
+     "s": 7.072,
+     "e": 7.385
+    },
+    {
+     "w": "agua.",
+     "s": 7.385,
+     "e": 7.699
+    },
+    {
+     "w": "Puede",
+     "s": 7.699,
+     "e": 8.012
+    },
+    {
+     "w": "darte",
+     "s": 8.012,
+     "e": 8.326
+    },
+    {
+     "w": "dolor",
+     "s": 8.326,
+     "e": 8.639
+    },
+    {
+     "w": "de",
+     "s": 8.639,
+     "e": 8.807
+    },
+    {
+     "w": "cabeza",
+     "s": 8.807,
+     "e": 9.266
+    },
+    {
+     "w": "o",
+     "s": 9.266,
+     "e": 9.434
+    },
+    {
+     "w": "mareo.",
+     "s": 9.434,
+     "e": 9.747
+    }
+   ]
+  },
+  {
+   "vis": "nivel",
+   "label": "3 · POCA PROTEÍNA",
+   "from": 0.85,
+   "to": 0.4,
+   "say": "Tres: comer poca proteína en tu ventana. Con los años, eso facilita perder músculo.",
+   "show": "3: comer poca proteína en tu ventana. Con los años, eso facilita perder músculo.",
+   "start": 10.027,
+   "end": 14.938,
+   "words": [
+    {
+     "w": "3:",
+     "s": 10.027,
+     "e": 10.367
+    },
+    {
+     "w": "comer",
+     "s": 10.367,
+     "e": 10.706
+    },
+    {
+     "w": "poca",
+     "s": 10.706,
+     "e": 11.046
+    },
+    {
+     "w": "proteína",
+     "s": 11.046,
+     "e": 11.543
+    },
+    {
+     "w": "en",
+     "s": 11.543,
+     "e": 11.725
+    },
+    {
+     "w": "tu",
+     "s": 11.725,
+     "e": 11.906
+    },
+    {
+     "w": "ventana.",
+     "s": 11.906,
+     "e": 12.403
+    },
+    {
+     "w": "Con",
+     "s": 12.403,
+     "e": 12.585
+    },
+    {
+     "w": "los",
+     "s": 12.585,
+     "e": 12.767
+    },
+    {
+     "w": "años,",
+     "s": 12.767,
+     "e": 13.106
+    },
+    {
+     "w": "eso",
+     "s": 13.106,
+     "e": 13.445
+    },
+    {
+     "w": "facilita",
+     "s": 13.445,
+     "e": 14.101
+    },
+    {
+     "w": "perder",
+     "s": 14.101,
+     "e": 14.44
+    },
+    {
+     "w": "músculo.",
+     "s": 14.44,
+     "e": 14.938
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "DE GOLPE",
+    "text": "16 h el día 1"
+   },
+   "b": {
+    "title": "GRADUAL",
+    "text": "12 h y subes"
+   },
+   "say": "Cuatro: empezar con dieciséis horas de golpe. Mejor empieza con doce, y sube poco a poco.",
+   "show": "4: empezar con 16 horas de golpe. Mejor empieza con 12, y sube poco a poco.",
+   "start": 15.218,
+   "end": 20.17,
+   "words": [
+    {
+     "w": "4:",
+     "s": 15.218,
+     "e": 15.536
+    },
+    {
+     "w": "empezar",
+     "s": 15.536,
+     "e": 16.003
+    },
+    {
+     "w": "con",
+     "s": 16.003,
+     "e": 16.174
+    },
+    {
+     "w": "16",
+     "s": 16.174,
+     "e": 16.641
+    },
+    {
+     "w": "horas",
+     "s": 16.641,
+     "e": 16.96
+    },
+    {
+     "w": "de",
+     "s": 16.96,
+     "e": 17.13
+    },
+    {
+     "w": "golpe.",
+     "s": 17.13,
+     "e": 17.449
+    },
+    {
+     "w": "Mejor",
+     "s": 17.449,
+     "e": 17.768
+    },
+    {
+     "w": "empieza",
+     "s": 17.768,
+     "e": 18.235
+    },
+    {
+     "w": "con",
+     "s": 18.235,
+     "e": 18.406
+    },
+    {
+     "w": "12,",
+     "s": 18.406,
+     "e": 18.873
+    },
+    {
+     "w": "y",
+     "s": 18.873,
+     "e": 19.043
+    },
+    {
+     "w": "sube",
+     "s": 19.043,
+     "e": 19.362
+    },
+    {
+     "w": "poco",
+     "s": 19.362,
+     "e": 19.681
+    },
+    {
+     "w": "a",
+     "s": 19.681,
+     "e": 19.852
+    },
+    {
+     "w": "poco.",
+     "s": 19.852,
+     "e": 20.17
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "El café con azúcar no cuenta",
+   "say": "Cinco: creer que el café con azúcar o leche no cuenta. Sí rompe el ayuno.",
+   "show": "5: creer que el café con azúcar o leche no cuenta. Sí rompe el ayuno.",
+   "start": 20.45,
+   "end": 24.657,
+   "words": [
+    {
+     "w": "5:",
+     "s": 20.45,
+     "e": 20.795
+    },
+    {
+     "w": "creer",
+     "s": 20.795,
+     "e": 20.979
+    },
+    {
+     "w": "que",
+     "s": 20.979,
+     "e": 21.163
+    },
+    {
+     "w": "el",
+     "s": 21.163,
+     "e": 21.348
+    },
+    {
+     "w": "café",
+     "s": 21.348,
+     "e": 21.692
+    },
+    {
+     "w": "con",
+     "s": 21.692,
+     "e": 21.877
+    },
+    {
+     "w": "azúcar",
+     "s": 21.877,
+     "e": 22.381
+    },
+    {
+     "w": "o",
+     "s": 22.381,
+     "e": 22.566
+    },
+    {
+     "w": "leche",
+     "s": 22.566,
+     "e": 22.91
+    },
+    {
+     "w": "no",
+     "s": 22.91,
+     "e": 23.094
+    },
+    {
+     "w": "cuenta.",
+     "s": 23.094,
+     "e": 23.439
+    },
+    {
+     "w": "Sí",
+     "s": 23.439,
+     "e": 23.623
+    },
+    {
+     "w": "rompe",
+     "s": 23.623,
+     "e": 23.968
+    },
+    {
+     "w": "el",
+     "s": 23.968,
+     "e": 24.152
+    },
+    {
+     "w": "ayuno.",
+     "s": 24.152,
+     "e": 24.657
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA ANTES SI",
+   "items": [
+    "Diabetes con medicamentos",
+    "Embarazo o lactancia",
+    "Trastorno alimentario"
+   ],
+   "icon": "!",
+   "color": "#ff6b57",
+   "say": "Consulta antes si tomas medicamentos para la diabetes, estás embarazada o lactando, o tuviste un trastorno alimentario.",
+   "show": "Consulta antes si tomas medicamentos para la diabetes, estás embarazada o lactando, o tuviste un trastorno alimentario.",
+   "start": 24.937,
+   "end": 31.889,
+   "words": [
+    {
+     "w": "Consulta",
+     "s": 24.937,
+     "e": 25.418
+    },
+    {
+     "w": "antes",
+     "s": 25.418,
+     "e": 25.746
+    },
+    {
+     "w": "si",
+     "s": 25.746,
+     "e": 25.921
+    },
+    {
+     "w": "tomas",
+     "s": 25.921,
+     "e": 26.25
+    },
+    {
+     "w": "medicamentos",
+     "s": 26.25,
+     "e": 27.036
+    },
+    {
+     "w": "para",
+     "s": 27.036,
+     "e": 27.364
+    },
+    {
+     "w": "la",
+     "s": 27.364,
+     "e": 27.539
+    },
+    {
+     "w": "diabetes,",
+     "s": 27.539,
+     "e": 28.02
+    },
+    {
+     "w": "estás",
+     "s": 28.02,
+     "e": 28.348
+    },
+    {
+     "w": "embarazada",
+     "s": 28.348,
+     "e": 29.134
+    },
+    {
+     "w": "o",
+     "s": 29.134,
+     "e": 29.31
+    },
+    {
+     "w": "lactando,",
+     "s": 29.31,
+     "e": 29.791
+    },
+    {
+     "w": "o",
+     "s": 29.791,
+     "e": 29.966
+    },
+    {
+     "w": "tuviste",
+     "s": 29.966,
+     "e": 30.447
+    },
+    {
+     "w": "un",
+     "s": 30.447,
+     "e": 30.623
+    },
+    {
+     "w": "trastorno",
+     "s": 30.623,
+     "e": 31.103
+    },
+    {
+     "w": "alimentario.",
+     "s": 31.103,
+     "e": 31.889
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "EL HAMBRE EN OLEADAS",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para entender el hambre en oleadas.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para entender el hambre en oleadas.",
+   "start": 32.169,
+   "end": 37.206,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 32.169,
+     "e": 32.614
+    },
+    {
+     "w": "tu",
+     "s": 32.614,
+     "e": 32.776
+    },
+    {
+     "w": "ventana",
+     "s": 32.776,
+     "e": 33.22
+    },
+    {
+     "w": "de",
+     "s": 33.22,
+     "e": 33.383
+    },
+    {
+     "w": "ayuno",
+     "s": 33.383,
+     "e": 33.827
+    },
+    {
+     "w": "en",
+     "s": 33.827,
+     "e": 33.989
+    },
+    {
+     "w": "el",
+     "s": 33.989,
+     "e": 34.152
+    },
+    {
+     "w": "link",
+     "s": 34.152,
+     "e": 34.314
+    },
+    {
+     "w": "de",
+     "s": 34.314,
+     "e": 34.476
+    },
+    {
+     "w": "mi",
+     "s": 34.476,
+     "e": 34.638
+    },
+    {
+     "w": "perfil.",
+     "s": 34.638,
+     "e": 34.942
+    },
+    {
+     "w": "Sígueme",
+     "s": 34.942,
+     "e": 35.386
+    },
+    {
+     "w": "para",
+     "s": 35.386,
+     "e": 35.689
+    },
+    {
+     "w": "entender",
+     "s": 35.689,
+     "e": 36.134
+    },
+    {
+     "w": "el",
+     "s": 36.134,
+     "e": 36.296
+    },
+    {
+     "w": "hambre",
+     "s": 36.296,
+     "e": 36.599
+    },
+    {
+     "w": "en",
+     "s": 36.599,
+     "e": 36.762
+    },
+    {
+     "w": "oleadas.",
+     "s": 36.762,
+     "e": 37.206
+    }
+   ]
+  }
+ ],
+ "total": 38.605958333333334,
+ "scene3d": "cell"
+}

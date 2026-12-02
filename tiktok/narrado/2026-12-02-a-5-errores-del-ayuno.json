@@ -1,0 +1,81 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO · ERRORES",
+   "big": "5",
+   "sub": "ERRORES QUE LO ARRUINAN",
+   "size": 360,
+   "pause": 0.2,
+   "say": "Cinco errores que arruinan tu ayuno.",
+   "show": "5 errores que arruinan tu ayuno."
+  },
+  {
+   "vis": "texto",
+   "label": "1 · EL ATRACÓN",
+   "say": "Uno: romperlo con un atracón, para compensar lo que no comiste.",
+   "show": "1: romperlo con un atracón, para compensar lo que no comiste."
+  },
+  {
+   "vis": "barras",
+   "label": "2 · POCA AGUA",
+   "from": 0.75,
+   "to": 0.3,
+   "color": "#4fb3ff",
+   "say": "Dos: tomar poca agua. Puede darte dolor de cabeza o mareo.",
+   "show": "2: tomar poca agua. Puede darte dolor de cabeza o mareo."
+  },
+  {
+   "vis": "nivel",
+   "label": "3 · POCA PROTEÍNA",
+   "from": 0.85,
+   "to": 0.4,
+   "say": "Tres: comer poca proteína en tu ventana. Con los años, eso facilita perder músculo.",
+   "show": "3: comer poca proteína en tu ventana. Con los años, eso facilita perder músculo."
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "DE GOLPE",
+    "text": "16 h el día 1"
+   },
+   "b": {
+    "title": "GRADUAL",
+    "text": "12 h y subes"
+   },
+   "say": "Cuatro: empezar con dieciséis horas de golpe. Mejor empieza con doce, y sube poco a poco.",
+   "show": "4: empezar con 16 horas de golpe. Mejor empieza con 12, y sube poco a poco."
+  },
+  {
+   "vis": "mito",
+   "text": "El café con azúcar no cuenta",
+   "say": "Cinco: creer que el café con azúcar o leche no cuenta. Sí rompe el ayuno.",
+   "show": "5: creer que el café con azúcar o leche no cuenta. Sí rompe el ayuno."
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA ANTES SI",
+   "items": [
+    "Diabetes con medicamentos",
+    "Embarazo o lactancia",
+    "Trastorno alimentario"
+   ],
+   "icon": "!",
+   "color": "#ff6b57",
+   "say": "Consulta antes si tomas medicamentos para la diabetes, estás embarazada o lactando, o tuviste un trastorno alimentario.",
+   "show": "Consulta antes si tomas medicamentos para la diabetes, estás embarazada o lactando, o tuviste un trastorno alimentario."
+  },
+  {
+   "vis": "cierre",
+   "next": "EL HAMBRE EN OLEADAS",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para entender el hambre en oleadas.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para entender el hambre en oleadas."
+  }
+ ],
+ "description": "5 errores que arruinan tu ayuno 👇\n\n❌ 1. Romperlo con un atracón para \"compensar\" lo que no comiste.\n⚠️ 2. Tomar poca agua: puede darte dolor de cabeza o mareo.\n⚠️ 3. Comer poca proteína en tu ventana: con los años eso facilita perder músculo.\n❌ 4. Empezar con 16 horas de golpe. → Mejor empieza con 12 y sube poco a poco si te va bien.\n❌ 5. Creer que el café con azúcar o leche \"no cuenta\": sí rompe el ayuno.\n⚠️ Consulta a tu médico antes si tomas medicamentos para la diabetes, estás embarazada o lactando, o tuviste un trastorno alimentario.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Cuál de estos errores has cometido? Te leo en comentarios.\n\nPróximo video: EL HAMBRE EN OLEADAS\n\n#ayuno #ayunointermitente #errores #salud #metabolismo #nutricion #medicina #habitossaludables #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "5 errores que arruinan tu ayuno 👇\n\n❌ 1. Romperlo con un atracón para \"compensar\" lo que no comiste.\n⚠️ 2. Tomar poca agua: puede darte dolor de cabeza o mareo.\n⚠️ 3. Comer poca proteína en tu ventana: con los años eso facilita perder músculo.\n❌ 4. Empezar con 16 horas de golpe. → Mejor empieza con 12 y sube poco a poco si te va bien.\n❌ 5. Creer que el café con azúcar o leche \"no cuenta\": sí rompe el ayuno.\n⚠️ Consulta a tu médico antes si tomas medicamentos para la diabetes, estás embarazada o lactando, o tuviste un trastorno alimentario.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Cuál de estos errores has cometido? Te leo en comentarios.\n\nPróximo video: EL HAMBRE EN OLEADAS\n\n#ayuno #ayunointermitente #salud #nutricion #dosisdeciencia"
+}

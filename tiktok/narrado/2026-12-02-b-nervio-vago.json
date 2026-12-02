@@ -1,0 +1,80 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "INTESTINO-CEREBRO",
+   "big": "10",
+   "sub": "EL NERVIO CRANEAL N.º 10",
+   "size": 340,
+   "pause": 0.2,
+   "say": "El nervio craneal diez une cerebro e intestino.",
+   "show": "El nervio craneal 10 une cerebro e intestino."
+  },
+  {
+   "vis": "texto",
+   "label": "EL NERVIO VAGO",
+   "say": "Se llama nervio vago: recorre buena parte del cuerpo.",
+   "show": "Se llama nervio vago: recorre buena parte del cuerpo."
+  },
+  {
+   "vis": "dato",
+   "label": "FIBRAS QUE INFORMAN",
+   "value": "80%",
+   "unit": "VAN AL CEREBRO",
+   "say": "Cerca de ochenta por ciento de sus fibras llevan información del cuerpo al cerebro.",
+   "show": "Cerca de 80% de sus fibras llevan información del cuerpo al cerebro."
+  },
+  {
+   "vis": "lista",
+   "title": "AYUDA A REGULAR",
+   "items": [
+    "El pulso",
+    "La digestión",
+    "La llenura"
+   ],
+   "icon": "✓",
+   "color": "#73eff7",
+   "say": "Ayuda a regular el pulso, la digestión y la sensación de llenura.",
+   "show": "Ayuda a regular el pulso, la digestión y la sensación de llenura."
+  },
+  {
+   "vis": "mito",
+   "text": "Un truco viral lo resetea",
+   "say": "Mito: que un truco viral lo resetee. No hay pruebas de eso.",
+   "show": "Mito: que un truco viral lo resetee. No hay pruebas de eso."
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#ffc46b",
+   "say": "¿Respirar lento? Puede ayudarte a calmarte, pero su efecto en el intestino es zona gris.",
+   "show": "¿Respirar lento? Puede ayudarte a calmarte, pero su efecto en el intestino es zona gris."
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA SI",
+   "items": [
+    "Te desmayas",
+    "Pulso muy lento",
+    "Malestar que no pasa"
+   ],
+   "icon": "!",
+   "color": "#ff6b57",
+   "say": "Si te desmayas, tienes el pulso muy lento o un malestar digestivo que no pasa, consulta a tu médico.",
+   "show": "Si te desmayas, tienes el pulso muy lento o un malestar digestivo que no pasa, consulta a tu médico."
+  },
+  {
+   "vis": "cierre",
+   "next": "LA FIBRA",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para lo que la fibra hace por tu intestino.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para lo que la fibra hace por tu intestino."
+  }
+ ],
+ "description": "El nervio vago: el cable entre tu intestino y tu cerebro 👇\n\n→ Es el nervio craneal número 10 y recorre buena parte del cuerpo (por eso \"vago\": que viaja).\n→ Cerca del 80% de sus fibras llevan información del cuerpo al cerebro, no al revés.\n→ Ayuda a regular el pulso, la digestión y la sensación de llenura.\n❌ Mito: \"un truco viral resetea tu nervio vago\". No hay pruebas de eso.\n⚠️ Respirar lento puede ayudarte a calmarte, pero su efecto en el intestino es zona gris.\n⚠️ Si te desmayas, tienes el pulso muy lento o un malestar digestivo que no pasa, consulta a tu médico.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Habías oído hablar del nervio vago? Te leo en comentarios.\n\nPróximo video: LA FIBRA\n\n#nerviovago #intestino #microbiota #ejeintestinocerebro #salud #cerebro #medicina #cienciaentiktok #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "El nervio vago: el cable entre tu intestino y tu cerebro 👇\n\n→ Es el nervio craneal número 10 y recorre buena parte del cuerpo (por eso \"vago\": que viaja).\n→ Cerca del 80% de sus fibras llevan información del cuerpo al cerebro, no al revés.\n→ Ayuda a regular el pulso, la digestión y la sensación de llenura.\n❌ Mito: \"un truco viral resetea tu nervio vago\". No hay pruebas de eso.\n⚠️ Respirar lento puede ayudarte a calmarte, pero su efecto en el intestino es zona gris.\n⚠️ Si te desmayas, tienes el pulso muy lento o un malestar digestivo que no pasa, consulta a tu médico.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Habías oído hablar del nervio vago? Te leo en comentarios.\n\nPróximo video: LA FIBRA\n\n#nerviovago #intestino #ejeintestinocerebro #salud #dosisdeciencia"
+}
