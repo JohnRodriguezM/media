@@ -1,0 +1,87 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "molecule",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "METABOLISMO",
+   "big": "90",
+   "sub": "CM DE CINTURA · 80 EN MUJERES",
+   "size": 330,
+   "pause": 0.2,
+   "say": "Noventa centímetros de cintura: ojo con esto.",
+   "show": "90 centímetros de cintura: ojo con esto."
+  },
+  {
+   "vis": "texto",
+   "label": "EN MUJERES: 80 CM",
+   "say": "En mujeres, ochenta. Pasarlo sugiere exceso de grasa visceral.",
+   "show": "En mujeres, 80. Pasarlo sugiere exceso de grasa visceral."
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "SUBCUTÁNEA",
+    "text": "Bajo la piel"
+   },
+   "b": {
+    "title": "VISCERAL",
+    "text": "Entre órganos"
+   },
+   "say": "No es la que pellizcas: la visceral envuelve los órganos dentro del abdomen.",
+   "show": "No es la que pellizcas: la visceral envuelve los órganos dentro del abdomen."
+  },
+  {
+   "vis": "lista",
+   "title": "SE ASOCIA A",
+   "items": [
+    "Resistencia a la insulina",
+    "Diabetes tipo 2",
+    "Hígado graso",
+    "Enfermedad del corazón"
+   ],
+   "icon": "→",
+   "color": "#ffc46b",
+   "say": "Se asocia a resistencia a la insulina, diabetes tipo dos, hígado graso y enfermedad cardíaca.",
+   "show": "Se asocia a resistencia a la insulina, diabetes tipo 2, hígado graso y enfermedad cardíaca."
+  },
+  {
+   "vis": "mito",
+   "text": "Los abdominales queman la barriga",
+   "say": "Mito: los abdominales no queman la grasa de la barriga.",
+   "show": "Mito: los abdominales no queman la grasa de la barriga."
+  },
+  {
+   "vis": "barras",
+   "label": "GRASA VISCERAL",
+   "from": 0.85,
+   "to": 0.5,
+   "color": "#73eff7",
+   "say": "La buena noticia: el ejercicio regular la reduce, aunque la báscula casi no cambie.",
+   "show": "La buena noticia: el ejercicio regular la reduce, aunque la báscula casi no cambie."
+  },
+  {
+   "vis": "texto",
+   "label": "BAJAR DE PESO AYUDA",
+   "say": "Y al bajar de peso, suele reducirse.",
+   "show": "Y al bajar de peso, suele reducirse."
+  },
+  {
+   "vis": "sello",
+   "text": "PREGUNTA A TU MÉDICO",
+   "color": "#73eff7",
+   "say": "Si pasas el límite, pide a tu médico revisar glucosa, triglicéridos y presión.",
+   "show": "Si pasas el límite, pide a tu médico revisar glucosa, triglicéridos y presión."
+  },
+  {
+   "vis": "cierre",
+   "next": "LA LEPTINA",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para entender la leptina.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para entender la leptina."
+  }
+ ],
+ "description": "90 cm de cintura (80 en mujeres): ojo con la grasa visceral 👇\n\n→ Pasar ese límite sugiere exceso de grasa visceral.\n→ No es la que pellizcas: la visceral envuelve los órganos dentro del abdomen.\n⚠️ Es muy activa y se asocia a resistencia a la insulina, diabetes tipo 2, hígado graso y enfermedad del corazón.\n❌ Mito: \"los abdominales queman la grasa de la barriga\". No se quema grasa de un solo lugar.\n→ El ejercicio regular la reduce, aunque la báscula casi no cambie. Y al bajar de peso suele reducirse.\n⚠️ Si pasas el límite, pide a tu médico revisar glucosa, triglicéridos y presión.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Ya mediste tu cintura? Cuéntame en comentarios si te sorprendió.\n\nPróximo video: LA LEPTINA\n\n#grasavisceral #cintura #metabolismo #resistenciaalainsulina #higadograso #salud #medicina #ejercicio #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "90 cm de cintura (80 en mujeres): ojo con la grasa visceral 👇\n\n→ Pasar ese límite sugiere exceso de grasa visceral.\n→ No es la que pellizcas: la visceral envuelve los órganos dentro del abdomen.\n⚠️ Es muy activa y se asocia a resistencia a la insulina, diabetes tipo 2, hígado graso y enfermedad del corazón.\n❌ Mito: \"los abdominales queman la grasa de la barriga\". No se quema grasa de un solo lugar.\n→ El ejercicio regular la reduce, aunque la báscula casi no cambie. Y al bajar de peso suele reducirse.\n⚠️ Si pasas el límite, pide a tu médico revisar glucosa, triglicéridos y presión.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Ya mediste tu cintura? Cuéntame en comentarios si te sorprendió.\n\nPróximo video: LA LEPTINA\n\n#grasavisceral #metabolismo #salud #ejercicio #dosisdeciencia"
+}

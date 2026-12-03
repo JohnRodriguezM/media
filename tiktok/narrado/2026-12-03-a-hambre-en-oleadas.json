@@ -1,0 +1,88 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO · HAMBRE",
+   "big": "3",
+   "sub": "OLEADAS DE HAMBRE AL DÍA",
+   "size": 360,
+   "pause": 0.2,
+   "say": "Tu hambre llega en tres oleadas.",
+   "show": "Tu hambre llega en 3 oleadas."
+  },
+  {
+   "vis": "texto",
+   "label": "GRELINA: HORMONA DEL HAMBRE",
+   "say": "Si comes tres veces al día, la grelina, hormona del hambre, sube cerca de esas horas.",
+   "show": "Si comes 3 veces al día, la grelina, hormona del hambre, sube cerca de esas horas."
+  },
+  {
+   "vis": "linea",
+   "h": 13,
+   "label": "TUS HORAS DE COMER",
+   "label2": "EL CUERPO SE ANTICIPA",
+   "say": "Es un reloj aprendido: tu cuerpo se anticipa.",
+   "show": "Es un reloj aprendido: tu cuerpo se anticipa."
+  },
+  {
+   "vis": "barras",
+   "label": "GRELINA",
+   "from": 0.85,
+   "to": 0.35,
+   "color": "#ffc46b",
+   "say": "Si no comes, la oleada suele bajar sola después de un rato.",
+   "show": "Si no comes, la oleada suele bajar sola después de un rato."
+  },
+  {
+   "vis": "mito",
+   "text": "El hambre crece sin parar",
+   "say": "Mito: el hambre no crece sin parar. Sube y baja.",
+   "show": "Mito: el hambre no crece sin parar. Sube y baja."
+  },
+  {
+   "vis": "lista",
+   "title": "PUEDE AYUDAR",
+   "items": [
+    "Agua o infusión sin azúcar",
+    "Estar ocupado",
+    "Proteína en tu ventana"
+   ],
+   "icon": "→",
+   "color": "#73eff7",
+   "say": "Puede ayudar: agua o infusión sin azúcar, estar ocupado y suficiente proteína en tu ventana.",
+   "show": "Puede ayudar: agua o infusión sin azúcar, estar ocupado y suficiente proteína en tu ventana."
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "OLEADA",
+    "text": "Sube y pasa"
+   },
+   "b": {
+    "title": "ALERTA",
+    "text": "Mareo, temblor"
+   },
+   "say": "Pero mareo, temblor, sudor frío o debilidad no son una oleada: rompe el ayuno.",
+   "show": "Pero mareo, temblor, sudor frío o debilidad no son una oleada: rompe el ayuno."
+  },
+  {
+   "vis": "sello",
+   "text": "CONSULTA ANTES",
+   "color": "#ff7a59",
+   "say": "Con medicamentos para la diabetes, embarazo o trastorno alimentario, consulta antes.",
+   "show": "Con medicamentos para la diabetes, embarazo o trastorno alimentario, consulta antes."
+  },
+  {
+   "vis": "cierre",
+   "next": "HORA 18",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para la hora dieciocho.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para la hora 18."
+  }
+ ],
+ "description": "Tu hambre llega en oleadas, no crece sin parar 👇\n\n→ La grelina es la hormona del hambre. Si comes 3 veces al día, sube cerca de esas horas: tu cuerpo aprende tus horarios y se anticipa.\n→ Si no comes, la oleada suele bajar sola después de un rato.\n❌ Mito: \"el hambre crece sin parar hasta que comes\". Sube y baja.\n→ Puede ayudar: agua o infusión sin azúcar, estar ocupado y suficiente proteína en tu ventana.\n⚠️ Mareo, temblor, sudor frío o debilidad NO son una oleada: rompe el ayuno.\n⚠️ Si tomas medicamentos para la diabetes, estás embarazada o tuviste un trastorno alimentario, consulta a tu médico antes de ayunar.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿A qué hora te llega tu oleada de hambre más fuerte? Te leo en comentarios.\n\nPróximo video: HORA 18\n\n#ayuno #ayunointermitente #hambre #grelina #salud #metabolismo #nutricion #medicina #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "Tu hambre llega en oleadas, no crece sin parar 👇\n\n→ La grelina es la hormona del hambre. Si comes 3 veces al día, sube cerca de esas horas: tu cuerpo aprende tus horarios y se anticipa.\n→ Si no comes, la oleada suele bajar sola después de un rato.\n❌ Mito: \"el hambre crece sin parar hasta que comes\". Sube y baja.\n→ Puede ayudar: agua o infusión sin azúcar, estar ocupado y suficiente proteína en tu ventana.\n⚠️ Mareo, temblor, sudor frío o debilidad NO son una oleada: rompe el ayuno.\n⚠️ Si tomas medicamentos para la diabetes, estás embarazada o tuviste un trastorno alimentario, consulta a tu médico antes de ayunar.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿A qué hora te llega tu oleada de hambre más fuerte? Te leo en comentarios.\n\nPróximo video: HORA 18\n\n#ayuno #ayunointermitente #hambre #salud #dosisdeciencia"
+}

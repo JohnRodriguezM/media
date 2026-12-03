@@ -1,0 +1,640 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "METABOLISMO",
+   "big": "90",
+   "sub": "CM DE CINTURA · 80 EN MUJERES",
+   "size": 330,
+   "pause": 0.2,
+   "say": "Noventa centímetros de cintura: ojo con esto.",
+   "show": "90 centímetros de cintura: ojo con esto.",
+   "start": 0.45,
+   "end": 3.163,
+   "words": [
+    {
+     "w": "90",
+     "s": 0.45,
+     "e": 0.951
+    },
+    {
+     "w": "centímetros",
+     "s": 0.951,
+     "e": 1.612
+    },
+    {
+     "w": "de",
+     "s": 1.612,
+     "e": 1.795
+    },
+    {
+     "w": "cintura:",
+     "s": 1.795,
+     "e": 2.296
+    },
+    {
+     "w": "ojo",
+     "s": 2.296,
+     "e": 2.638
+    },
+    {
+     "w": "con",
+     "s": 2.638,
+     "e": 2.821
+    },
+    {
+     "w": "esto.",
+     "s": 2.821,
+     "e": 3.163
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "EN MUJERES: 80 CM",
+   "say": "En mujeres, ochenta. Pasarlo sugiere exceso de grasa visceral.",
+   "show": "En mujeres, 80. Pasarlo sugiere exceso de grasa visceral.",
+   "start": 3.363,
+   "end": 7.118,
+   "words": [
+    {
+     "w": "En",
+     "s": 3.363,
+     "e": 3.548
+    },
+    {
+     "w": "mujeres,",
+     "s": 3.548,
+     "e": 4.055
+    },
+    {
+     "w": "80.",
+     "s": 4.055,
+     "e": 4.561
+    },
+    {
+     "w": "Pasarlo",
+     "s": 4.561,
+     "e": 5.068
+    },
+    {
+     "w": "sugiere",
+     "s": 5.068,
+     "e": 5.574
+    },
+    {
+     "w": "exceso",
+     "s": 5.574,
+     "e": 6.081
+    },
+    {
+     "w": "de",
+     "s": 6.081,
+     "e": 6.265
+    },
+    {
+     "w": "grasa",
+     "s": 6.265,
+     "e": 6.611
+    },
+    {
+     "w": "visceral.",
+     "s": 6.611,
+     "e": 7.118
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "SUBCUTÁNEA",
+    "text": "Bajo la piel"
+   },
+   "b": {
+    "title": "VISCERAL",
+    "text": "Entre órganos"
+   },
+   "say": "No es la que pellizcas: la visceral envuelve los órganos dentro del abdomen.",
+   "show": "No es la que pellizcas: la visceral envuelve los órganos dentro del abdomen.",
+   "start": 7.398,
+   "end": 11.497,
+   "words": [
+    {
+     "w": "No",
+     "s": 7.398,
+     "e": 7.579
+    },
+    {
+     "w": "es",
+     "s": 7.579,
+     "e": 7.761
+    },
+    {
+     "w": "la",
+     "s": 7.761,
+     "e": 7.943
+    },
+    {
+     "w": "que",
+     "s": 7.943,
+     "e": 8.124
+    },
+    {
+     "w": "pellizcas:",
+     "s": 8.124,
+     "e": 8.622
+    },
+    {
+     "w": "la",
+     "s": 8.622,
+     "e": 8.804
+    },
+    {
+     "w": "visceral",
+     "s": 8.804,
+     "e": 9.301
+    },
+    {
+     "w": "envuelve",
+     "s": 9.301,
+     "e": 9.799
+    },
+    {
+     "w": "los",
+     "s": 9.799,
+     "e": 9.981
+    },
+    {
+     "w": "órganos",
+     "s": 9.981,
+     "e": 10.478
+    },
+    {
+     "w": "dentro",
+     "s": 10.478,
+     "e": 10.818
+    },
+    {
+     "w": "del",
+     "s": 10.818,
+     "e": 11.0
+    },
+    {
+     "w": "abdomen.",
+     "s": 11.0,
+     "e": 11.497
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "SE ASOCIA A",
+   "items": [
+    "Resistencia a la insulina",
+    "Diabetes tipo 2",
+    "Hígado graso",
+    "Enfermedad del corazón"
+   ],
+   "icon": "→",
+   "color": "#ffc46b",
+   "say": "Se asocia a resistencia a la insulina, diabetes tipo dos, hígado graso y enfermedad cardíaca.",
+   "show": "Se asocia a resistencia a la insulina, diabetes tipo 2, hígado graso y enfermedad cardíaca.",
+   "start": 11.777,
+   "end": 17.179,
+   "words": [
+    {
+     "w": "Se",
+     "s": 11.777,
+     "e": 11.944
+    },
+    {
+     "w": "asocia",
+     "s": 11.944,
+     "e": 12.401
+    },
+    {
+     "w": "a",
+     "s": 12.401,
+     "e": 12.568
+    },
+    {
+     "w": "resistencia",
+     "s": 12.568,
+     "e": 13.169
+    },
+    {
+     "w": "a",
+     "s": 13.169,
+     "e": 13.336
+    },
+    {
+     "w": "la",
+     "s": 13.336,
+     "e": 13.503
+    },
+    {
+     "w": "insulina,",
+     "s": 13.503,
+     "e": 14.105
+    },
+    {
+     "w": "diabetes",
+     "s": 14.105,
+     "e": 14.561
+    },
+    {
+     "w": "tipo",
+     "s": 14.561,
+     "e": 14.873
+    },
+    {
+     "w": "2,",
+     "s": 14.873,
+     "e": 15.185
+    },
+    {
+     "w": "hígado",
+     "s": 15.185,
+     "e": 15.642
+    },
+    {
+     "w": "graso",
+     "s": 15.642,
+     "e": 15.953
+    },
+    {
+     "w": "y",
+     "s": 15.953,
+     "e": 16.12
+    },
+    {
+     "w": "enfermedad",
+     "s": 16.12,
+     "e": 16.722
+    },
+    {
+     "w": "cardíaca.",
+     "s": 16.722,
+     "e": 17.179
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "Los abdominales queman la barriga",
+   "say": "Mito: los abdominales no queman la grasa de la barriga.",
+   "show": "Mito: los abdominales no queman la grasa de la barriga.",
+   "start": 17.459,
+   "end": 20.492,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 17.459,
+     "e": 17.777
+    },
+    {
+     "w": "los",
+     "s": 17.777,
+     "e": 17.947
+    },
+    {
+     "w": "abdominales",
+     "s": 17.947,
+     "e": 18.709
+    },
+    {
+     "w": "no",
+     "s": 18.709,
+     "e": 18.879
+    },
+    {
+     "w": "queman",
+     "s": 18.879,
+     "e": 19.197
+    },
+    {
+     "w": "la",
+     "s": 19.197,
+     "e": 19.367
+    },
+    {
+     "w": "grasa",
+     "s": 19.367,
+     "e": 19.686
+    },
+    {
+     "w": "de",
+     "s": 19.686,
+     "e": 19.856
+    },
+    {
+     "w": "la",
+     "s": 19.856,
+     "e": 20.026
+    },
+    {
+     "w": "barriga.",
+     "s": 20.026,
+     "e": 20.492
+    }
+   ]
+  },
+  {
+   "vis": "barras",
+   "label": "GRASA VISCERAL",
+   "from": 0.85,
+   "to": 0.5,
+   "color": "#73eff7",
+   "say": "La buena noticia: el ejercicio regular la reduce, aunque la báscula casi no cambie.",
+   "show": "La buena noticia: el ejercicio regular la reduce, aunque la báscula casi no cambie.",
+   "start": 20.772,
+   "end": 25.533,
+   "words": [
+    {
+     "w": "La",
+     "s": 20.772,
+     "e": 20.948
+    },
+    {
+     "w": "buena",
+     "s": 20.948,
+     "e": 21.277
+    },
+    {
+     "w": "noticia:",
+     "s": 21.277,
+     "e": 21.759
+    },
+    {
+     "w": "el",
+     "s": 21.759,
+     "e": 21.935
+    },
+    {
+     "w": "ejercicio",
+     "s": 21.935,
+     "e": 22.571
+    },
+    {
+     "w": "regular",
+     "s": 22.571,
+     "e": 23.053
+    },
+    {
+     "w": "la",
+     "s": 23.053,
+     "e": 23.229
+    },
+    {
+     "w": "reduce,",
+     "s": 23.229,
+     "e": 23.711
+    },
+    {
+     "w": "aunque",
+     "s": 23.711,
+     "e": 24.04
+    },
+    {
+     "w": "la",
+     "s": 24.04,
+     "e": 24.216
+    },
+    {
+     "w": "báscula",
+     "s": 24.216,
+     "e": 24.699
+    },
+    {
+     "w": "casi",
+     "s": 24.699,
+     "e": 25.028
+    },
+    {
+     "w": "no",
+     "s": 25.028,
+     "e": 25.204
+    },
+    {
+     "w": "cambie.",
+     "s": 25.204,
+     "e": 25.533
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "BAJAR DE PESO AYUDA",
+   "say": "Y al bajar de peso, suele reducirse.",
+   "show": "Y al bajar de peso, suele reducirse.",
+   "start": 25.813,
+   "end": 27.929,
+   "words": [
+    {
+     "w": "Y",
+     "s": 25.813,
+     "e": 25.986
+    },
+    {
+     "w": "al",
+     "s": 25.986,
+     "e": 26.159
+    },
+    {
+     "w": "bajar",
+     "s": 26.159,
+     "e": 26.483
+    },
+    {
+     "w": "de",
+     "s": 26.483,
+     "e": 26.656
+    },
+    {
+     "w": "peso,",
+     "s": 26.656,
+     "e": 26.98
+    },
+    {
+     "w": "suele",
+     "s": 26.98,
+     "e": 27.304
+    },
+    {
+     "w": "reducirse.",
+     "s": 27.304,
+     "e": 27.929
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "text": "PREGUNTA A TU MÉDICO",
+   "color": "#73eff7",
+   "say": "Si pasas el límite, pide a tu médico revisar glucosa, triglicéridos y presión.",
+   "show": "Si pasas el límite, pide a tu médico revisar glucosa, triglicéridos y presión.",
+   "start": 28.209,
+   "end": 32.757,
+   "words": [
+    {
+     "w": "Si",
+     "s": 28.209,
+     "e": 28.384
+    },
+    {
+     "w": "pasas",
+     "s": 28.384,
+     "e": 28.71
+    },
+    {
+     "w": "el",
+     "s": 28.71,
+     "e": 28.885
+    },
+    {
+     "w": "límite,",
+     "s": 28.885,
+     "e": 29.363
+    },
+    {
+     "w": "pide",
+     "s": 29.363,
+     "e": 29.689
+    },
+    {
+     "w": "a",
+     "s": 29.689,
+     "e": 29.864
+    },
+    {
+     "w": "tu",
+     "s": 29.864,
+     "e": 30.039
+    },
+    {
+     "w": "médico",
+     "s": 30.039,
+     "e": 30.517
+    },
+    {
+     "w": "revisar",
+     "s": 30.517,
+     "e": 30.995
+    },
+    {
+     "w": "glucosa,",
+     "s": 30.995,
+     "e": 31.474
+    },
+    {
+     "w": "triglicéridos",
+     "s": 31.474,
+     "e": 32.256
+    },
+    {
+     "w": "y",
+     "s": 32.256,
+     "e": 32.43
+    },
+    {
+     "w": "presión.",
+     "s": 32.43,
+     "e": 32.757
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "LA LEPTINA",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para entender la leptina.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para entender la leptina.",
+   "start": 33.037,
+   "end": 37.602,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 33.037,
+     "e": 33.48
+    },
+    {
+     "w": "tu",
+     "s": 33.48,
+     "e": 33.643
+    },
+    {
+     "w": "ventana",
+     "s": 33.643,
+     "e": 34.086
+    },
+    {
+     "w": "de",
+     "s": 34.086,
+     "e": 34.248
+    },
+    {
+     "w": "ayuno",
+     "s": 34.248,
+     "e": 34.692
+    },
+    {
+     "w": "en",
+     "s": 34.692,
+     "e": 34.854
+    },
+    {
+     "w": "el",
+     "s": 34.854,
+     "e": 35.016
+    },
+    {
+     "w": "link",
+     "s": 35.016,
+     "e": 35.178
+    },
+    {
+     "w": "de",
+     "s": 35.178,
+     "e": 35.34
+    },
+    {
+     "w": "mi",
+     "s": 35.34,
+     "e": 35.503
+    },
+    {
+     "w": "perfil.",
+     "s": 35.503,
+     "e": 35.805
+    },
+    {
+     "w": "Sígueme",
+     "s": 35.805,
+     "e": 36.249
+    },
+    {
+     "w": "para",
+     "s": 36.249,
+     "e": 36.552
+    },
+    {
+     "w": "entender",
+     "s": 36.552,
+     "e": 36.996
+    },
+    {
+     "w": "la",
+     "s": 36.996,
+     "e": 37.158
+    },
+    {
+     "w": "leptina.",
+     "s": 37.158,
+     "e": 37.602
+    }
+   ]
+  }
+ ],
+ "total": 39.00208333333333,
+ "scene3d": "molecule"
+}
