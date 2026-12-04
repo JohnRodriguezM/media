@@ -1,0 +1,659 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO · HORA POR HORA",
+   "big": "18h",
+   "sub": "QUÉ PASA EN TU CUERPO",
+   "pause": 0.2,
+   "say": "Llevas dieciocho horas sin comer.",
+   "show": "Llevas 18 horas sin comer.",
+   "start": 0.45,
+   "end": 2.332,
+   "words": [
+    {
+     "w": "Llevas",
+     "s": 0.45,
+     "e": 0.826
+    },
+    {
+     "w": "18",
+     "s": 0.826,
+     "e": 1.378
+    },
+    {
+     "w": "horas",
+     "s": 1.378,
+     "e": 1.754
+    },
+    {
+     "w": "sin",
+     "s": 1.754,
+     "e": 1.955
+    },
+    {
+     "w": "comer.",
+     "s": 1.955,
+     "e": 2.332
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "DE 8 PM A 2 PM",
+   "say": "Por ejemplo: cenas a las ocho y comes a las dos.",
+   "show": "Por ejemplo: cenas a las 8 y comes a las 2.",
+   "start": 2.532,
+   "end": 5.245,
+   "words": [
+    {
+     "w": "Por",
+     "s": 2.532,
+     "e": 2.699
+    },
+    {
+     "w": "ejemplo:",
+     "s": 2.699,
+     "e": 3.157
+    },
+    {
+     "w": "cenas",
+     "s": 3.157,
+     "e": 3.47
+    },
+    {
+     "w": "a",
+     "s": 3.47,
+     "e": 3.637
+    },
+    {
+     "w": "las",
+     "s": 3.637,
+     "e": 3.804
+    },
+    {
+     "w": "8",
+     "s": 3.804,
+     "e": 4.117
+    },
+    {
+     "w": "y",
+     "s": 4.117,
+     "e": 4.285
+    },
+    {
+     "w": "comes",
+     "s": 4.285,
+     "e": 4.597
+    },
+    {
+     "w": "a",
+     "s": 4.597,
+     "e": 4.765
+    },
+    {
+     "w": "las",
+     "s": 4.765,
+     "e": 4.932
+    },
+    {
+     "w": "2.",
+     "s": 4.932,
+     "e": 5.245
+    }
+   ]
+  },
+  {
+   "vis": "nivel",
+   "label": "GLUCÓGENO DEL HÍGADO",
+   "from": 0.8,
+   "to": 0.4,
+   "h": 18,
+   "particles": "glucosa",
+   "say": "Tu hígado ya gastó buena parte de su glucógeno, su reserva de azúcar.",
+   "show": "Tu hígado ya gastó buena parte de su glucógeno, su reserva de azúcar.",
+   "start": 5.525,
+   "end": 9.304,
+   "words": [
+    {
+     "w": "Tu",
+     "s": 5.525,
+     "e": 5.686
+    },
+    {
+     "w": "hígado",
+     "s": 5.686,
+     "e": 6.128
+    },
+    {
+     "w": "ya",
+     "s": 6.128,
+     "e": 6.289
+    },
+    {
+     "w": "gastó",
+     "s": 6.289,
+     "e": 6.591
+    },
+    {
+     "w": "buena",
+     "s": 6.591,
+     "e": 6.892
+    },
+    {
+     "w": "parte",
+     "s": 6.892,
+     "e": 7.194
+    },
+    {
+     "w": "de",
+     "s": 7.194,
+     "e": 7.355
+    },
+    {
+     "w": "su",
+     "s": 7.355,
+     "e": 7.516
+    },
+    {
+     "w": "glucógeno,",
+     "s": 7.516,
+     "e": 8.098
+    },
+    {
+     "w": "su",
+     "s": 8.098,
+     "e": 8.26
+    },
+    {
+     "w": "reserva",
+     "s": 8.26,
+     "e": 8.701
+    },
+    {
+     "w": "de",
+     "s": 8.701,
+     "e": 8.863
+    },
+    {
+     "w": "azúcar.",
+     "s": 8.863,
+     "e": 9.304
+    }
+   ]
+  },
+  {
+   "vis": "dato",
+   "label": "TU GLUCOSA EN SANGRE",
+   "value": "ESTABLE",
+   "size": 170,
+   "unit": "EL HÍGADO LA FABRICA",
+   "say": "Pero tu glucosa sigue estable: el hígado la fabrica.",
+   "show": "Pero tu glucosa sigue estable: el hígado la fabrica.",
+   "start": 9.584,
+   "end": 12.34,
+   "words": [
+    {
+     "w": "Pero",
+     "s": 9.584,
+     "e": 9.876
+    },
+    {
+     "w": "tu",
+     "s": 9.876,
+     "e": 10.031
+    },
+    {
+     "w": "glucosa",
+     "s": 10.031,
+     "e": 10.458
+    },
+    {
+     "w": "sigue",
+     "s": 10.458,
+     "e": 10.749
+    },
+    {
+     "w": "estable:",
+     "s": 10.749,
+     "e": 11.176
+    },
+    {
+     "w": "el",
+     "s": 11.176,
+     "e": 11.331
+    },
+    {
+     "w": "hígado",
+     "s": 11.331,
+     "e": 11.758
+    },
+    {
+     "w": "la",
+     "s": 11.758,
+     "e": 11.914
+    },
+    {
+     "w": "fabrica.",
+     "s": 11.914,
+     "e": 12.34
+    }
+   ]
+  },
+  {
+   "vis": "linea",
+   "h": 18,
+   "label": "MÁS GRASA COMO ENERGÍA",
+   "label2": "CETONAS SUBIENDO",
+   "particles": "cetonas",
+   "say": "Usas más grasa como energía, y las cetonas empiezan a subir.",
+   "show": "Usas más grasa como energía, y las cetonas empiezan a subir.",
+   "start": 12.62,
+   "end": 16.208,
+   "words": [
+    {
+     "w": "Usas",
+     "s": 12.62,
+     "e": 12.961
+    },
+    {
+     "w": "más",
+     "s": 12.961,
+     "e": 13.143
+    },
+    {
+     "w": "grasa",
+     "s": 13.143,
+     "e": 13.484
+    },
+    {
+     "w": "como",
+     "s": 13.484,
+     "e": 13.824
+    },
+    {
+     "w": "energía,",
+     "s": 13.824,
+     "e": 14.323
+    },
+    {
+     "w": "y",
+     "s": 14.323,
+     "e": 14.505
+    },
+    {
+     "w": "las",
+     "s": 14.505,
+     "e": 14.688
+    },
+    {
+     "w": "cetonas",
+     "s": 14.688,
+     "e": 15.187
+    },
+    {
+     "w": "empiezan",
+     "s": 15.187,
+     "e": 15.686
+    },
+    {
+     "w": "a",
+     "s": 15.686,
+     "e": 15.868
+    },
+    {
+     "w": "subir.",
+     "s": 15.868,
+     "e": 16.208
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "18 vs 16",
+   "text": "ZONA GRIS",
+   "color": "#ffc46b",
+   "say": "¿Rinden más que dieciséis? Hay pocos estudios que los comparen: zona gris.",
+   "show": "¿Rinden más que 16? Hay pocos estudios que los comparen: zona gris.",
+   "start": 16.488,
+   "end": 20.418,
+   "words": [
+    {
+     "w": "¿Rinden",
+     "s": 16.488,
+     "e": 16.859
+    },
+    {
+     "w": "más",
+     "s": 16.859,
+     "e": 17.057
+    },
+    {
+     "w": "que",
+     "s": 17.057,
+     "e": 17.255
+    },
+    {
+     "w": "16?",
+     "s": 17.255,
+     "e": 17.798
+    },
+    {
+     "w": "Hay",
+     "s": 17.798,
+     "e": 17.996
+    },
+    {
+     "w": "pocos",
+     "s": 17.996,
+     "e": 18.367
+    },
+    {
+     "w": "estudios",
+     "s": 18.367,
+     "e": 18.91
+    },
+    {
+     "w": "que",
+     "s": 18.91,
+     "e": 19.108
+    },
+    {
+     "w": "los",
+     "s": 19.108,
+     "e": 19.306
+    },
+    {
+     "w": "comparen:",
+     "s": 19.306,
+     "e": 19.849
+    },
+    {
+     "w": "zona",
+     "s": 19.849,
+     "e": 20.219
+    },
+    {
+     "w": "gris.",
+     "s": 20.219,
+     "e": 20.418
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "Más horas, más resultados",
+   "say": "Mito: más horas no siempre es mejor. Cuenta lo que comes, y la constancia.",
+   "show": "Mito: más horas no siempre es mejor. Cuenta lo que comes, y la constancia.",
+   "start": 20.698,
+   "end": 24.648,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 20.698,
+     "e": 21.05
+    },
+    {
+     "w": "más",
+     "s": 21.05,
+     "e": 21.239
+    },
+    {
+     "w": "horas",
+     "s": 21.239,
+     "e": 21.591
+    },
+    {
+     "w": "no",
+     "s": 21.591,
+     "e": 21.78
+    },
+    {
+     "w": "siempre",
+     "s": 21.78,
+     "e": 22.132
+    },
+    {
+     "w": "es",
+     "s": 22.132,
+     "e": 22.32
+    },
+    {
+     "w": "mejor.",
+     "s": 22.32,
+     "e": 22.673
+    },
+    {
+     "w": "Cuenta",
+     "s": 22.673,
+     "e": 23.025
+    },
+    {
+     "w": "lo",
+     "s": 23.025,
+     "e": 23.214
+    },
+    {
+     "w": "que",
+     "s": 23.214,
+     "e": 23.402
+    },
+    {
+     "w": "comes,",
+     "s": 23.402,
+     "e": 23.755
+    },
+    {
+     "w": "y",
+     "s": 23.755,
+     "e": 23.943
+    },
+    {
+     "w": "la",
+     "s": 23.943,
+     "e": 24.132
+    },
+    {
+     "w": "constancia.",
+     "s": 24.132,
+     "e": 24.648
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA ANTES SI",
+   "items": [
+    "Diabetes con medicamentos",
+    "Embarazo o lactancia",
+    "Trastorno alimentario"
+   ],
+   "icon": "✕",
+   "color": "#ff6b57",
+   "say": "Consulta antes con diabetes con medicamentos, embarazo, lactancia o trastorno alimentario. Si te mareas, rompe el ayuno.",
+   "show": "Consulta antes con diabetes con medicamentos, embarazo, lactancia o trastorno alimentario. Si te mareas, rompe el ayuno.",
+   "start": 24.928,
+   "end": 32.186,
+   "words": [
+    {
+     "w": "Consulta",
+     "s": 24.928,
+     "e": 25.453
+    },
+    {
+     "w": "antes",
+     "s": 25.453,
+     "e": 25.811
+    },
+    {
+     "w": "con",
+     "s": 25.811,
+     "e": 26.003
+    },
+    {
+     "w": "diabetes",
+     "s": 26.003,
+     "e": 26.528
+    },
+    {
+     "w": "con",
+     "s": 26.528,
+     "e": 26.72
+    },
+    {
+     "w": "medicamentos,",
+     "s": 26.72,
+     "e": 27.578
+    },
+    {
+     "w": "embarazo,",
+     "s": 27.578,
+     "e": 28.269
+    },
+    {
+     "w": "lactancia",
+     "s": 28.269,
+     "e": 28.794
+    },
+    {
+     "w": "o",
+     "s": 28.794,
+     "e": 28.986
+    },
+    {
+     "w": "trastorno",
+     "s": 28.986,
+     "e": 29.511
+    },
+    {
+     "w": "alimentario.",
+     "s": 29.511,
+     "e": 30.369
+    },
+    {
+     "w": "Si",
+     "s": 30.369,
+     "e": 30.561
+    },
+    {
+     "w": "te",
+     "s": 30.561,
+     "e": 30.752
+    },
+    {
+     "w": "mareas,",
+     "s": 30.752,
+     "e": 31.111
+    },
+    {
+     "w": "rompe",
+     "s": 31.111,
+     "e": 31.469
+    },
+    {
+     "w": "el",
+     "s": 31.469,
+     "e": 31.661
+    },
+    {
+     "w": "ayuno.",
+     "s": 31.661,
+     "e": 32.186
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "HORA 12",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para la hora doce.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para la hora 12.",
+   "start": 32.466,
+   "end": 36.651,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 32.466,
+     "e": 32.885
+    },
+    {
+     "w": "tu",
+     "s": 32.885,
+     "e": 33.039
+    },
+    {
+     "w": "ventana",
+     "s": 33.039,
+     "e": 33.459
+    },
+    {
+     "w": "de",
+     "s": 33.459,
+     "e": 33.612
+    },
+    {
+     "w": "ayuno",
+     "s": 33.612,
+     "e": 34.032
+    },
+    {
+     "w": "en",
+     "s": 34.032,
+     "e": 34.185
+    },
+    {
+     "w": "el",
+     "s": 34.185,
+     "e": 34.338
+    },
+    {
+     "w": "link",
+     "s": 34.338,
+     "e": 34.492
+    },
+    {
+     "w": "de",
+     "s": 34.492,
+     "e": 34.645
+    },
+    {
+     "w": "mi",
+     "s": 34.645,
+     "e": 34.798
+    },
+    {
+     "w": "perfil.",
+     "s": 34.798,
+     "e": 35.085
+    },
+    {
+     "w": "Sígueme",
+     "s": 35.085,
+     "e": 35.505
+    },
+    {
+     "w": "para",
+     "s": 35.505,
+     "e": 35.791
+    },
+    {
+     "w": "la",
+     "s": 35.791,
+     "e": 35.945
+    },
+    {
+     "w": "hora",
+     "s": 35.945,
+     "e": 36.231
+    },
+    {
+     "w": "12.",
+     "s": 36.231,
+     "e": 36.651
+    }
+   ]
+  }
+ ],
+ "total": 38.050958333333334,
+ "scene3d": "cell"
+}

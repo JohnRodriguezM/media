@@ -1,0 +1,658 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "SUEÑO Y CEREBRO",
+   "big": "20",
+   "sub": "MINUTOS DE SIESTA",
+   "size": 360,
+   "pause": 0.2,
+   "say": "Tu siesta ideal: unos veinte minutos.",
+   "show": "Tu siesta ideal: unos 20 minutos.",
+   "start": 0.45,
+   "end": 2.679,
+   "words": [
+    {
+     "w": "Tu",
+     "s": 0.45,
+     "e": 0.634
+    },
+    {
+     "w": "siesta",
+     "s": 0.634,
+     "e": 0.979
+    },
+    {
+     "w": "ideal:",
+     "s": 0.979,
+     "e": 1.324
+    },
+    {
+     "w": "unos",
+     "s": 1.324,
+     "e": 1.669
+    },
+    {
+     "w": "20",
+     "s": 1.669,
+     "e": 2.174
+    },
+    {
+     "w": "minutos.",
+     "s": 2.174,
+     "e": 2.679
+    }
+   ]
+  },
+  {
+   "vis": "barras",
+   "label": "ALERTA",
+   "from": 0.45,
+   "to": 0.85,
+   "color": "#73eff7",
+   "say": "Una siesta de diez a veinte minutos mejora la alerta y el ánimo.",
+   "show": "Una siesta de 10 a 20 minutos mejora la alerta y el ánimo.",
+   "start": 2.879,
+   "end": 6.403,
+   "words": [
+    {
+     "w": "Una",
+     "s": 2.879,
+     "e": 3.141
+    },
+    {
+     "w": "siesta",
+     "s": 3.141,
+     "e": 3.402
+    },
+    {
+     "w": "de",
+     "s": 3.402,
+     "e": 3.542
+    },
+    {
+     "w": "10",
+     "s": 3.542,
+     "e": 3.926
+    },
+    {
+     "w": "a",
+     "s": 3.926,
+     "e": 4.066
+    },
+    {
+     "w": "20",
+     "s": 4.066,
+     "e": 4.449
+    },
+    {
+     "w": "minutos",
+     "s": 4.449,
+     "e": 4.833
+    },
+    {
+     "w": "mejora",
+     "s": 4.833,
+     "e": 5.216
+    },
+    {
+     "w": "la",
+     "s": 5.216,
+     "e": 5.356
+    },
+    {
+     "w": "alerta",
+     "s": 5.356,
+     "e": 5.739
+    },
+    {
+     "w": "y",
+     "s": 5.739,
+     "e": 5.879
+    },
+    {
+     "w": "el",
+     "s": 5.879,
+     "e": 6.019
+    },
+    {
+     "w": "ánimo.",
+     "s": 6.019,
+     "e": 6.403
+    }
+   ]
+  },
+  {
+   "vis": "linea",
+   "h": 14,
+   "label": "DESPUÉS DE ALMORZAR",
+   "label2": "NO MUY TARDE",
+   "say": "Mejor después de almorzar, no muy tarde, para no robarle sueño a la noche.",
+   "show": "Mejor después de almorzar, no muy tarde, para no robarle sueño a la noche.",
+   "start": 6.683,
+   "end": 10.547,
+   "words": [
+    {
+     "w": "Mejor",
+     "s": 6.683,
+     "e": 7.001
+    },
+    {
+     "w": "después",
+     "s": 7.001,
+     "e": 7.32
+    },
+    {
+     "w": "de",
+     "s": 7.32,
+     "e": 7.49
+    },
+    {
+     "w": "almorzar,",
+     "s": 7.49,
+     "e": 7.956
+    },
+    {
+     "w": "no",
+     "s": 7.956,
+     "e": 8.127
+    },
+    {
+     "w": "muy",
+     "s": 8.127,
+     "e": 8.297
+    },
+    {
+     "w": "tarde,",
+     "s": 8.297,
+     "e": 8.615
+    },
+    {
+     "w": "para",
+     "s": 8.615,
+     "e": 8.933
+    },
+    {
+     "w": "no",
+     "s": 8.933,
+     "e": 9.104
+    },
+    {
+     "w": "robarle",
+     "s": 9.104,
+     "e": 9.57
+    },
+    {
+     "w": "sueño",
+     "s": 9.57,
+     "e": 9.888
+    },
+    {
+     "w": "a",
+     "s": 9.888,
+     "e": 10.059
+    },
+    {
+     "w": "la",
+     "s": 10.059,
+     "e": 10.229
+    },
+    {
+     "w": "noche.",
+     "s": 10.229,
+     "e": 10.547
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "20 MINUTOS",
+    "text": "Despiertas ligero"
+   },
+   "b": {
+    "title": "MÁS DE 30",
+    "text": "Despiertas pesado"
+   },
+   "say": "Si pasas de media hora, puedes entrar en sueño profundo y despertar más pesado.",
+   "show": "Si pasas de media hora, puedes entrar en sueño profundo y despertar más pesado.",
+   "start": 10.827,
+   "end": 15.311,
+   "words": [
+    {
+     "w": "Si",
+     "s": 10.827,
+     "e": 11.011
+    },
+    {
+     "w": "pasas",
+     "s": 11.011,
+     "e": 11.354
+    },
+    {
+     "w": "de",
+     "s": 11.354,
+     "e": 11.537
+    },
+    {
+     "w": "media",
+     "s": 11.537,
+     "e": 11.88
+    },
+    {
+     "w": "hora,",
+     "s": 11.88,
+     "e": 12.224
+    },
+    {
+     "w": "puedes",
+     "s": 12.224,
+     "e": 12.567
+    },
+    {
+     "w": "entrar",
+     "s": 12.567,
+     "e": 12.91
+    },
+    {
+     "w": "en",
+     "s": 12.91,
+     "e": 13.093
+    },
+    {
+     "w": "sueño",
+     "s": 13.093,
+     "e": 13.436
+    },
+    {
+     "w": "profundo",
+     "s": 13.436,
+     "e": 13.939
+    },
+    {
+     "w": "y",
+     "s": 13.939,
+     "e": 14.122
+    },
+    {
+     "w": "despertar",
+     "s": 14.122,
+     "e": 14.625
+    },
+    {
+     "w": "más",
+     "s": 14.625,
+     "e": 14.808
+    },
+    {
+     "w": "pesado.",
+     "s": 14.808,
+     "e": 15.311
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "La siesta repone la noche",
+   "say": "Mito: la siesta no reemplaza dormir bien de noche.",
+   "show": "Mito: la siesta no reemplaza dormir bien de noche.",
+   "start": 15.591,
+   "end": 18.407,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 15.591,
+     "e": 15.961
+    },
+    {
+     "w": "la",
+     "s": 15.961,
+     "e": 16.159
+    },
+    {
+     "w": "siesta",
+     "s": 16.159,
+     "e": 16.53
+    },
+    {
+     "w": "no",
+     "s": 16.53,
+     "e": 16.728
+    },
+    {
+     "w": "reemplaza",
+     "s": 16.728,
+     "e": 17.27
+    },
+    {
+     "w": "dormir",
+     "s": 17.27,
+     "e": 17.641
+    },
+    {
+     "w": "bien",
+     "s": 17.641,
+     "e": 17.839
+    },
+    {
+     "w": "de",
+     "s": 17.839,
+     "e": 18.037
+    },
+    {
+     "w": "noche.",
+     "s": 18.037,
+     "e": 18.407
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "1h+",
+   "text": "ZONA GRIS",
+   "color": "#ffc46b",
+   "say": "¿Siestas largas a diario? Se asocian a peor salud, pero puede ser señal y no causa: zona gris.",
+   "show": "¿Siestas largas a diario? Se asocian a peor salud, pero puede ser señal y no causa: zona gris.",
+   "start": 18.687,
+   "end": 24.045,
+   "words": [
+    {
+     "w": "¿Siestas",
+     "s": 18.687,
+     "e": 19.051
+    },
+    {
+     "w": "largas",
+     "s": 19.051,
+     "e": 19.414
+    },
+    {
+     "w": "a",
+     "s": 19.414,
+     "e": 19.608
+    },
+    {
+     "w": "diario?",
+     "s": 19.608,
+     "e": 19.972
+    },
+    {
+     "w": "Se",
+     "s": 19.972,
+     "e": 20.166
+    },
+    {
+     "w": "asocian",
+     "s": 20.166,
+     "e": 20.699
+    },
+    {
+     "w": "a",
+     "s": 20.699,
+     "e": 20.893
+    },
+    {
+     "w": "peor",
+     "s": 20.893,
+     "e": 21.087
+    },
+    {
+     "w": "salud,",
+     "s": 21.087,
+     "e": 21.451
+    },
+    {
+     "w": "pero",
+     "s": 21.451,
+     "e": 21.814
+    },
+    {
+     "w": "puede",
+     "s": 21.814,
+     "e": 22.178
+    },
+    {
+     "w": "ser",
+     "s": 22.178,
+     "e": 22.372
+    },
+    {
+     "w": "señal",
+     "s": 22.372,
+     "e": 22.735
+    },
+    {
+     "w": "y",
+     "s": 22.735,
+     "e": 22.93
+    },
+    {
+     "w": "no",
+     "s": 22.93,
+     "e": 23.124
+    },
+    {
+     "w": "causa:",
+     "s": 23.124,
+     "e": 23.488
+    },
+    {
+     "w": "zona",
+     "s": 23.488,
+     "e": 23.851
+    },
+    {
+     "w": "gris.",
+     "s": 23.851,
+     "e": 24.045
+    }
+   ]
+  },
+  {
+   "vis": "dato",
+   "label": "SUEÑO TODO EL DÍA",
+   "value": "CONSULTA",
+   "size": 150,
+   "unit": "AUNQUE DUERMAS 7 HORAS",
+   "say": "Si tienes sueño todo el día aunque duermas siete horas, consulta a tu médico.",
+   "show": "Si tienes sueño todo el día aunque duermas 7 horas, consulta a tu médico.",
+   "start": 24.325,
+   "end": 28.276,
+   "words": [
+    {
+     "w": "Si",
+     "s": 24.325,
+     "e": 24.493
+    },
+    {
+     "w": "tienes",
+     "s": 24.493,
+     "e": 24.806
+    },
+    {
+     "w": "sueño",
+     "s": 24.806,
+     "e": 25.12
+    },
+    {
+     "w": "todo",
+     "s": 25.12,
+     "e": 25.433
+    },
+    {
+     "w": "el",
+     "s": 25.433,
+     "e": 25.601
+    },
+    {
+     "w": "día",
+     "s": 25.601,
+     "e": 25.769
+    },
+    {
+     "w": "aunque",
+     "s": 25.769,
+     "e": 26.082
+    },
+    {
+     "w": "duermas",
+     "s": 26.082,
+     "e": 26.395
+    },
+    {
+     "w": "7",
+     "s": 26.395,
+     "e": 26.709
+    },
+    {
+     "w": "horas,",
+     "s": 26.709,
+     "e": 27.022
+    },
+    {
+     "w": "consulta",
+     "s": 27.022,
+     "e": 27.481
+    },
+    {
+     "w": "a",
+     "s": 27.481,
+     "e": 27.649
+    },
+    {
+     "w": "tu",
+     "s": 27.649,
+     "e": 27.817
+    },
+    {
+     "w": "médico.",
+     "s": 27.817,
+     "e": 28.276
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "ALCOHOL Y SUEÑO",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para saber qué le hace el alcohol a tu sueño.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para saber qué le hace el alcohol a tu sueño.",
+   "start": 28.556,
+   "end": 34.213,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 28.556,
+     "e": 28.998
+    },
+    {
+     "w": "tu",
+     "s": 28.998,
+     "e": 29.16
+    },
+    {
+     "w": "ventana",
+     "s": 29.16,
+     "e": 29.602
+    },
+    {
+     "w": "de",
+     "s": 29.602,
+     "e": 29.763
+    },
+    {
+     "w": "ayuno",
+     "s": 29.763,
+     "e": 30.205
+    },
+    {
+     "w": "en",
+     "s": 30.205,
+     "e": 30.367
+    },
+    {
+     "w": "el",
+     "s": 30.367,
+     "e": 30.528
+    },
+    {
+     "w": "link",
+     "s": 30.528,
+     "e": 30.69
+    },
+    {
+     "w": "de",
+     "s": 30.69,
+     "e": 30.851
+    },
+    {
+     "w": "mi",
+     "s": 30.851,
+     "e": 31.013
+    },
+    {
+     "w": "perfil.",
+     "s": 31.013,
+     "e": 31.314
+    },
+    {
+     "w": "Sígueme",
+     "s": 31.314,
+     "e": 31.757
+    },
+    {
+     "w": "para",
+     "s": 31.757,
+     "e": 32.058
+    },
+    {
+     "w": "saber",
+     "s": 32.058,
+     "e": 32.36
+    },
+    {
+     "w": "qué",
+     "s": 32.36,
+     "e": 32.522
+    },
+    {
+     "w": "le",
+     "s": 32.522,
+     "e": 32.683
+    },
+    {
+     "w": "hace",
+     "s": 32.683,
+     "e": 32.985
+    },
+    {
+     "w": "el",
+     "s": 32.985,
+     "e": 33.146
+    },
+    {
+     "w": "alcohol",
+     "s": 33.146,
+     "e": 33.589
+    },
+    {
+     "w": "a",
+     "s": 33.589,
+     "e": 33.75
+    },
+    {
+     "w": "tu",
+     "s": 33.75,
+     "e": 33.911
+    },
+    {
+     "w": "sueño.",
+     "s": 33.911,
+     "e": 34.213
+    }
+   ]
+  }
+ ],
+ "total": 35.61329166666667,
+ "scene3d": "molecule"
+}

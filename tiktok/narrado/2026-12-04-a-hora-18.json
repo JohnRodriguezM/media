@@ -1,0 +1,86 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO · HORA POR HORA",
+   "big": "18h",
+   "sub": "QUÉ PASA EN TU CUERPO",
+   "pause": 0.2,
+   "say": "Llevas dieciocho horas sin comer.",
+   "show": "Llevas 18 horas sin comer."
+  },
+  {
+   "vis": "texto",
+   "label": "DE 8 PM A 2 PM",
+   "say": "Por ejemplo: cenas a las ocho y comes a las dos.",
+   "show": "Por ejemplo: cenas a las 8 y comes a las 2."
+  },
+  {
+   "vis": "nivel",
+   "label": "GLUCÓGENO DEL HÍGADO",
+   "from": 0.8,
+   "to": 0.4,
+   "h": 18,
+   "particles": "glucosa",
+   "say": "Tu hígado ya gastó buena parte de su glucógeno, su reserva de azúcar.",
+   "show": "Tu hígado ya gastó buena parte de su glucógeno, su reserva de azúcar."
+  },
+  {
+   "vis": "dato",
+   "label": "TU GLUCOSA EN SANGRE",
+   "value": "ESTABLE",
+   "size": 170,
+   "unit": "EL HÍGADO LA FABRICA",
+   "say": "Pero tu glucosa sigue estable: el hígado la fabrica.",
+   "show": "Pero tu glucosa sigue estable: el hígado la fabrica."
+  },
+  {
+   "vis": "linea",
+   "h": 18,
+   "label": "MÁS GRASA COMO ENERGÍA",
+   "label2": "CETONAS SUBIENDO",
+   "particles": "cetonas",
+   "say": "Usas más grasa como energía, y las cetonas empiezan a subir.",
+   "show": "Usas más grasa como energía, y las cetonas empiezan a subir."
+  },
+  {
+   "vis": "sello",
+   "mark": "18 vs 16",
+   "text": "ZONA GRIS",
+   "color": "#ffc46b",
+   "say": "¿Rinden más que dieciséis? Hay pocos estudios que los comparen: zona gris.",
+   "show": "¿Rinden más que 16? Hay pocos estudios que los comparen: zona gris."
+  },
+  {
+   "vis": "mito",
+   "text": "Más horas, más resultados",
+   "say": "Mito: más horas no siempre es mejor. Cuenta lo que comes, y la constancia.",
+   "show": "Mito: más horas no siempre es mejor. Cuenta lo que comes, y la constancia."
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA ANTES SI",
+   "items": [
+    "Diabetes con medicamentos",
+    "Embarazo o lactancia",
+    "Trastorno alimentario"
+   ],
+   "icon": "✕",
+   "color": "#ff6b57",
+   "say": "Consulta antes con diabetes con medicamentos, embarazo, lactancia o trastorno alimentario. Si te mareas, rompe el ayuno.",
+   "show": "Consulta antes con diabetes con medicamentos, embarazo, lactancia o trastorno alimentario. Si te mareas, rompe el ayuno."
+  },
+  {
+   "vis": "cierre",
+   "next": "HORA 12",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para la hora doce.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para la hora 12."
+  }
+ ],
+ "description": "Hora 18 de ayuno: qué pasa en tu cuerpo 👇\n\n→ Ejemplo: cenas a las 8 p. m. y vuelves a comer a las 2 p. m.\n→ Tu hígado ya gastó buena parte de su glucógeno (su reserva de azúcar).\n→ Aun así, tu glucosa en sangre sigue estable: el hígado la fabrica.\n→ Usas más grasa como energía y las cetonas empiezan a subir.\n⚠️ ¿18 horas rinden más que 16? Hay pocos estudios que los comparen directamente: zona gris.\n❌ Mito: \"más horas = más resultados\". Cuenta lo que comes en tu ventana y la constancia.\n⚠️ Si tienes diabetes con medicamentos, estás embarazada o lactando, o tuviste un trastorno alimentario, consulta a tu médico antes de ayunar.\n⚠️ Si te mareas o te sientes débil, rompe el ayuno.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Cuántas horas ayunas tú: 12, 16 o 18? Te leo en comentarios.\n\nPróximo video: HORA 12\n\n#ayuno #ayunointermitente #ayuno18horas #cetonas #metabolismo #salud #nutricion #medicina #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "Hora 18 de ayuno: qué pasa en tu cuerpo 👇\n\n→ Ejemplo: cenas a las 8 p. m. y vuelves a comer a las 2 p. m.\n→ Tu hígado ya gastó buena parte de su glucógeno (su reserva de azúcar).\n→ Aun así, tu glucosa en sangre sigue estable: el hígado la fabrica.\n→ Usas más grasa como energía y las cetonas empiezan a subir.\n⚠️ ¿18 horas rinden más que 16? Hay pocos estudios que los comparen directamente: zona gris.\n❌ Mito: \"más horas = más resultados\". Cuenta lo que comes en tu ventana y la constancia.\n⚠️ Si tienes diabetes con medicamentos, estás embarazada o lactando, o tuviste un trastorno alimentario, consulta a tu médico antes de ayunar.\n⚠️ Si te mareas o te sientes débil, rompe el ayuno.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Cuántas horas ayunas tú: 12, 16 o 18? Te leo en comentarios.\n\nPróximo video: HORA 12\n\n#ayuno #ayunointermitente #metabolismo #salud #dosisdeciencia"
+}

@@ -1,0 +1,79 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "molecule",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "SUEÑO Y CEREBRO",
+   "big": "20",
+   "sub": "MINUTOS DE SIESTA",
+   "size": 360,
+   "pause": 0.2,
+   "say": "Tu siesta ideal: unos veinte minutos.",
+   "show": "Tu siesta ideal: unos 20 minutos."
+  },
+  {
+   "vis": "barras",
+   "label": "ALERTA",
+   "from": 0.45,
+   "to": 0.85,
+   "color": "#73eff7",
+   "say": "Una siesta de diez a veinte minutos mejora la alerta y el ánimo.",
+   "show": "Una siesta de 10 a 20 minutos mejora la alerta y el ánimo."
+  },
+  {
+   "vis": "linea",
+   "h": 14,
+   "label": "DESPUÉS DE ALMORZAR",
+   "label2": "NO MUY TARDE",
+   "say": "Mejor después de almorzar, no muy tarde, para no robarle sueño a la noche.",
+   "show": "Mejor después de almorzar, no muy tarde, para no robarle sueño a la noche."
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "20 MINUTOS",
+    "text": "Despiertas ligero"
+   },
+   "b": {
+    "title": "MÁS DE 30",
+    "text": "Despiertas pesado"
+   },
+   "say": "Si pasas de media hora, puedes entrar en sueño profundo y despertar más pesado.",
+   "show": "Si pasas de media hora, puedes entrar en sueño profundo y despertar más pesado."
+  },
+  {
+   "vis": "mito",
+   "text": "La siesta repone la noche",
+   "say": "Mito: la siesta no reemplaza dormir bien de noche.",
+   "show": "Mito: la siesta no reemplaza dormir bien de noche."
+  },
+  {
+   "vis": "sello",
+   "mark": "1h+",
+   "text": "ZONA GRIS",
+   "color": "#ffc46b",
+   "say": "¿Siestas largas a diario? Se asocian a peor salud, pero puede ser señal y no causa: zona gris.",
+   "show": "¿Siestas largas a diario? Se asocian a peor salud, pero puede ser señal y no causa: zona gris."
+  },
+  {
+   "vis": "dato",
+   "label": "SUEÑO TODO EL DÍA",
+   "value": "CONSULTA",
+   "size": 150,
+   "unit": "AUNQUE DUERMAS 7 HORAS",
+   "say": "Si tienes sueño todo el día aunque duermas siete horas, consulta a tu médico.",
+   "show": "Si tienes sueño todo el día aunque duermas 7 horas, consulta a tu médico."
+  },
+  {
+   "vis": "cierre",
+   "next": "ALCOHOL Y SUEÑO",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para saber qué le hace el alcohol a tu sueño.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para saber qué le hace el alcohol a tu sueño."
+  }
+ ],
+ "description": "¿Cuánto debe durar una siesta? 👇\n\n→ Una siesta corta, de 10 a 20 minutos, mejora la alerta y el ánimo.\n→ Mejor después de almorzar y no muy tarde, para no quitarle sueño a la noche.\n⚠️ Si pasas de media hora puedes entrar en sueño profundo y despertar más pesado (inercia del sueño).\n❌ Mito: \"la siesta reemplaza el sueño de la noche\". Ayuda, pero no lo sustituye.\n⚠️ Las siestas largas a diario se asocian a peor salud en estudios, pero puede ser una señal y no la causa: zona gris.\n⚠️ Si tienes sueño todo el día aunque duermas 7 horas, consulta a tu médico.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Eres de siesta o no? ¿Cuánto te dura? Te leo en comentarios.\n\nPróximo video: ALCOHOL Y SUEÑO\n\n#siesta #sueño #dormir #cerebro #energia #salud #medicina #ciencia #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "¿Cuánto debe durar una siesta? 👇\n\n→ Una siesta corta, de 10 a 20 minutos, mejora la alerta y el ánimo.\n→ Mejor después de almorzar y no muy tarde, para no quitarle sueño a la noche.\n⚠️ Si pasas de media hora puedes entrar en sueño profundo y despertar más pesado (inercia del sueño).\n❌ Mito: \"la siesta reemplaza el sueño de la noche\". Ayuda, pero no lo sustituye.\n⚠️ Las siestas largas a diario se asocian a peor salud en estudios, pero puede ser una señal y no la causa: zona gris.\n⚠️ Si tienes sueño todo el día aunque duermas 7 horas, consulta a tu médico.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Eres de siesta o no? ¿Cuánto te dura? Te leo en comentarios.\n\nPróximo video: ALCOHOL Y SUEÑO\n\n#siesta #sueño #cerebro #salud #dosisdeciencia"
+}
