@@ -1,0 +1,89 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "EJERCICIO Y MÚSCULO",
+   "big": "30min",
+   "size": 240,
+   "sub": "¿CAMINAR O CORRER?",
+   "pause": 0.2,
+   "say": "Treinta minutos: ¿caminar o correr?",
+   "show": "30 minutos: ¿caminar o correr?"
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "CAMINAR",
+    "text": "Menos impacto"
+   },
+   "b": {
+    "title": "CORRER",
+    "text": "Más gasto por minuto"
+   },
+   "say": "Correr gasta más energía por minuto; caminar, menos impacto.",
+   "show": "Correr gasta más energía por minuto; caminar, menos impacto."
+  },
+  {
+   "vis": "texto",
+   "label": "BENEFICIO PARECIDO",
+   "say": "Con el mismo gasto, un estudio grande vio beneficios parecidos en presión y glucosa.",
+   "show": "Con el mismo gasto, un estudio grande vio beneficios parecidos en presión y glucosa."
+  },
+  {
+   "vis": "dato",
+   "label": "META SEMANAL",
+   "value": "150",
+   "unit": "MIN MODERADOS",
+   "say": "La meta: ciento cincuenta minutos de intensidad moderada a la semana.",
+   "show": "La meta: 150 minutos de intensidad moderada a la semana."
+  },
+  {
+   "vis": "barras",
+   "label": "CAMINAR RÁPIDO CUENTA",
+   "from": 0.3,
+   "to": 0.75,
+   "color": "#73eff7",
+   "say": "Caminar rápido cuenta: hablas, pero no puedes cantar.",
+   "show": "Caminar rápido cuenta: hablas, pero no puedes cantar."
+  },
+  {
+   "vis": "mito",
+   "text": "Correr daña las rodillas",
+   "say": "Mito: correr siempre daña las rodillas. Por recreación, no se ha visto más artrosis.",
+   "show": "Mito: correr siempre daña las rodillas. Por recreación, no se ha visto más artrosis."
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "EL QUE SIGAS",
+   "color": "#7be08f",
+   "say": "El mejor es el que puedas mantener.",
+   "show": "El mejor es el que puedas mantener."
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA ANTES SI",
+   "items": [
+    "Dolor de pecho",
+    "Problemas del corazón",
+    "Dolor de rodilla"
+   ],
+   "icon": "✕",
+   "color": "#ff6b57",
+   "say": "Con dolor de pecho, problemas del corazón o dolor de rodilla, consulta antes.",
+   "show": "Con dolor de pecho, problemas del corazón o dolor de rodilla, consulta antes."
+  },
+  {
+   "vis": "cierre",
+   "next": "TODO EL DÍA SENTADO",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para saber qué hace estar todo el día sentado.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para saber qué hace estar todo el día sentado."
+  }
+ ],
+ "description": "Caminar o correr: ¿cuál es mejor? 👇\n\n→ Correr gasta más energía por minuto; caminar tiene menos impacto en las articulaciones.\n→ Con el mismo gasto de energía, un estudio grande vio beneficios parecidos en presión arterial y glucosa.\n→ La meta para adultos: 150 minutos a la semana de intensidad moderada (o 75 de intensidad vigorosa).\n→ Caminar rápido cuenta como moderado: puedes hablar, pero no cantar.\n❌ Mito: \"correr siempre daña las rodillas\". En quienes corren por recreación no se ha visto más artrosis.\n→ El mejor ejercicio es el que puedas mantener. Combinarlos también vale.\n⚠️ Si tienes dolor de pecho, una enfermedad del corazón o dolor de rodilla, consulta a tu médico antes de empezar. Si llevas tiempo sin moverte, empieza caminando.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Tú qué prefieres: caminar o correr? Te leo en comentarios.\n\nPróximo video: TODO EL DÍA SENTADO\n\n#caminar #correr #ejercicio #cardio #salud #corazon #longevidad #medicina #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "Caminar o correr: ¿cuál es mejor? 👇\n\n→ Correr gasta más energía por minuto; caminar tiene menos impacto en las articulaciones.\n→ Con el mismo gasto de energía, un estudio grande vio beneficios parecidos en presión arterial y glucosa.\n→ La meta para adultos: 150 minutos a la semana de intensidad moderada (o 75 de intensidad vigorosa).\n→ Caminar rápido cuenta como moderado: puedes hablar, pero no cantar.\n❌ Mito: \"correr siempre daña las rodillas\". En quienes corren por recreación no se ha visto más artrosis.\n→ El mejor ejercicio es el que puedas mantener. Combinarlos también vale.\n⚠️ Si tienes dolor de pecho, una enfermedad del corazón o dolor de rodilla, consulta a tu médico antes de empezar. Si llevas tiempo sin moverte, empieza caminando.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Tú qué prefieres: caminar o correr? Te leo en comentarios.\n\nPróximo video: TODO EL DÍA SENTADO\n\n#caminar #correr #ejercicio #salud #dosisdeciencia"
+}

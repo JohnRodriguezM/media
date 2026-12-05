@@ -1,0 +1,634 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO · HORA POR HORA",
+   "big": "12h",
+   "sub": "QUÉ PASA EN TU CUERPO",
+   "pause": 0.2,
+   "say": "Llevas doce horas sin comer.",
+   "show": "Llevas 12 horas sin comer.",
+   "start": 0.45,
+   "end": 2.124,
+   "words": [
+    {
+     "w": "Llevas",
+     "s": 0.45,
+     "e": 0.785
+    },
+    {
+     "w": "12",
+     "s": 0.785,
+     "e": 1.275
+    },
+    {
+     "w": "horas",
+     "s": 1.275,
+     "e": 1.61
+    },
+    {
+     "w": "sin",
+     "s": 1.61,
+     "e": 1.789
+    },
+    {
+     "w": "comer.",
+     "s": 1.789,
+     "e": 2.124
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "DE 8 PM A 8 AM",
+   "say": "Por ejemplo: cenas a las ocho y desayunas a las ocho. Casi todo, durmiendo.",
+   "show": "Por ejemplo: cenas a las 8 y desayunas a las 8. Casi todo, durmiendo.",
+   "start": 2.324,
+   "end": 6.509,
+   "words": [
+    {
+     "w": "Por",
+     "s": 2.324,
+     "e": 2.495
+    },
+    {
+     "w": "ejemplo:",
+     "s": 2.495,
+     "e": 2.964
+    },
+    {
+     "w": "cenas",
+     "s": 2.964,
+     "e": 3.285
+    },
+    {
+     "w": "a",
+     "s": 3.285,
+     "e": 3.456
+    },
+    {
+     "w": "las",
+     "s": 3.456,
+     "e": 3.627
+    },
+    {
+     "w": "8",
+     "s": 3.627,
+     "e": 3.947
+    },
+    {
+     "w": "y",
+     "s": 3.947,
+     "e": 4.119
+    },
+    {
+     "w": "desayunas",
+     "s": 4.119,
+     "e": 4.737
+    },
+    {
+     "w": "a",
+     "s": 4.737,
+     "e": 4.908
+    },
+    {
+     "w": "las",
+     "s": 4.908,
+     "e": 5.079
+    },
+    {
+     "w": "8.",
+     "s": 5.079,
+     "e": 5.4
+    },
+    {
+     "w": "Casi",
+     "s": 5.4,
+     "e": 5.72
+    },
+    {
+     "w": "todo,",
+     "s": 5.72,
+     "e": 6.04
+    },
+    {
+     "w": "durmiendo.",
+     "s": 6.04,
+     "e": 6.509
+    }
+   ]
+  },
+  {
+   "vis": "dato",
+   "label": "TU INSULINA",
+   "value": "BAJA",
+   "size": 200,
+   "unit": "NIVEL DE REPOSO",
+   "say": "Tu insulina ya bajó a su nivel de reposo.",
+   "show": "Tu insulina ya bajó a su nivel de reposo.",
+   "start": 6.789,
+   "end": 9.325,
+   "words": [
+    {
+     "w": "Tu",
+     "s": 6.789,
+     "e": 6.957
+    },
+    {
+     "w": "insulina",
+     "s": 6.957,
+     "e": 7.564
+    },
+    {
+     "w": "ya",
+     "s": 7.564,
+     "e": 7.732
+    },
+    {
+     "w": "bajó",
+     "s": 7.732,
+     "e": 8.046
+    },
+    {
+     "w": "a",
+     "s": 8.046,
+     "e": 8.214
+    },
+    {
+     "w": "su",
+     "s": 8.214,
+     "e": 8.383
+    },
+    {
+     "w": "nivel",
+     "s": 8.383,
+     "e": 8.697
+    },
+    {
+     "w": "de",
+     "s": 8.697,
+     "e": 8.865
+    },
+    {
+     "w": "reposo.",
+     "s": 8.865,
+     "e": 9.325
+    }
+   ]
+  },
+  {
+   "vis": "nivel",
+   "label": "GLUCÓGENO DEL HÍGADO",
+   "from": 0.9,
+   "to": 0.6,
+   "h": 12,
+   "particles": "glucosa",
+   "say": "Tu hígado va soltando su glucógeno para mantener tu glucosa estable.",
+   "show": "Tu hígado va soltando su glucógeno para mantener tu glucosa estable.",
+   "start": 9.605,
+   "end": 13.385,
+   "words": [
+    {
+     "w": "Tu",
+     "s": 9.605,
+     "e": 9.769
+    },
+    {
+     "w": "hígado",
+     "s": 9.769,
+     "e": 10.215
+    },
+    {
+     "w": "va",
+     "s": 10.215,
+     "e": 10.378
+    },
+    {
+     "w": "soltando",
+     "s": 10.378,
+     "e": 10.825
+    },
+    {
+     "w": "su",
+     "s": 10.825,
+     "e": 10.988
+    },
+    {
+     "w": "glucógeno",
+     "s": 10.988,
+     "e": 11.577
+    },
+    {
+     "w": "para",
+     "s": 11.577,
+     "e": 11.882
+    },
+    {
+     "w": "mantener",
+     "s": 11.882,
+     "e": 12.329
+    },
+    {
+     "w": "tu",
+     "s": 12.329,
+     "e": 12.492
+    },
+    {
+     "w": "glucosa",
+     "s": 12.492,
+     "e": 12.938
+    },
+    {
+     "w": "estable.",
+     "s": 12.938,
+     "e": 13.385
+    }
+   ]
+  },
+  {
+   "vis": "linea",
+   "h": 12,
+   "label": "MÁS GRASA COMO ENERGÍA",
+   "label2": "CETONAS AÚN BAJAS",
+   "particles": "cetonas",
+   "say": "Empiezas a usar más grasa, pero las cetonas todavía están bajas.",
+   "show": "Empiezas a usar más grasa, pero las cetonas todavía están bajas.",
+   "start": 13.665,
+   "end": 17.573,
+   "words": [
+    {
+     "w": "Empiezas",
+     "s": 13.665,
+     "e": 14.186
+    },
+    {
+     "w": "a",
+     "s": 14.186,
+     "e": 14.376
+    },
+    {
+     "w": "usar",
+     "s": 14.376,
+     "e": 14.731
+    },
+    {
+     "w": "más",
+     "s": 14.731,
+     "e": 14.921
+    },
+    {
+     "w": "grasa,",
+     "s": 14.921,
+     "e": 15.276
+    },
+    {
+     "w": "pero",
+     "s": 15.276,
+     "e": 15.632
+    },
+    {
+     "w": "las",
+     "s": 15.632,
+     "e": 15.822
+    },
+    {
+     "w": "cetonas",
+     "s": 15.822,
+     "e": 16.342
+    },
+    {
+     "w": "todavía",
+     "s": 16.342,
+     "e": 16.863
+    },
+    {
+     "w": "están",
+     "s": 16.863,
+     "e": 17.218
+    },
+    {
+     "w": "bajas.",
+     "s": 17.218,
+     "e": 17.573
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "12 h",
+   "text": "BUEN INICIO",
+   "color": "#7be08f",
+   "say": "Para muchos adultos sanos, es un buen punto de partida.",
+   "show": "Para muchos adultos sanos, es un buen punto de partida.",
+   "start": 17.853,
+   "end": 21.036,
+   "words": [
+    {
+     "w": "Para",
+     "s": 17.853,
+     "e": 18.204
+    },
+    {
+     "w": "muchos",
+     "s": 18.204,
+     "e": 18.555
+    },
+    {
+     "w": "adultos",
+     "s": 18.555,
+     "e": 19.069
+    },
+    {
+     "w": "sanos,",
+     "s": 19.069,
+     "e": 19.42
+    },
+    {
+     "w": "es",
+     "s": 19.42,
+     "e": 19.608
+    },
+    {
+     "w": "un",
+     "s": 19.608,
+     "e": 19.796
+    },
+    {
+     "w": "buen",
+     "s": 19.796,
+     "e": 19.983
+    },
+    {
+     "w": "punto",
+     "s": 19.983,
+     "e": 20.334
+    },
+    {
+     "w": "de",
+     "s": 20.334,
+     "e": 20.522
+    },
+    {
+     "w": "partida.",
+     "s": 20.522,
+     "e": 21.036
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "12 horas adelgazan solas",
+   "say": "Mito: ayunar doce horas no adelgaza por sí solo. Cuenta lo que comes en tu ventana.",
+   "show": "Mito: ayunar 12 horas no adelgaza por sí solo. Cuenta lo que comes en tu ventana.",
+   "start": 21.316,
+   "end": 26.055,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 21.316,
+     "e": 21.63
+    },
+    {
+     "w": "ayunar",
+     "s": 21.63,
+     "e": 22.091
+    },
+    {
+     "w": "12",
+     "s": 22.091,
+     "e": 22.552
+    },
+    {
+     "w": "horas",
+     "s": 22.552,
+     "e": 22.866
+    },
+    {
+     "w": "no",
+     "s": 22.866,
+     "e": 23.034
+    },
+    {
+     "w": "adelgaza",
+     "s": 23.034,
+     "e": 23.641
+    },
+    {
+     "w": "por",
+     "s": 23.641,
+     "e": 23.81
+    },
+    {
+     "w": "sí",
+     "s": 23.81,
+     "e": 23.978
+    },
+    {
+     "w": "solo.",
+     "s": 23.978,
+     "e": 24.292
+    },
+    {
+     "w": "Cuenta",
+     "s": 24.292,
+     "e": 24.607
+    },
+    {
+     "w": "lo",
+     "s": 24.607,
+     "e": 24.775
+    },
+    {
+     "w": "que",
+     "s": 24.775,
+     "e": 24.943
+    },
+    {
+     "w": "comes",
+     "s": 24.943,
+     "e": 25.258
+    },
+    {
+     "w": "en",
+     "s": 25.258,
+     "e": 25.426
+    },
+    {
+     "w": "tu",
+     "s": 25.426,
+     "e": 25.594
+    },
+    {
+     "w": "ventana.",
+     "s": 25.594,
+     "e": 26.055
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA ANTES SI",
+   "items": [
+    "Diabetes con medicamentos",
+    "Embarazo o lactancia",
+    "Trastorno alimentario"
+   ],
+   "icon": "✕",
+   "color": "#ff6b57",
+   "say": "Consulta antes con diabetes con medicamentos, embarazo, lactancia o trastorno alimentario.",
+   "show": "Consulta antes con diabetes con medicamentos, embarazo, lactancia o trastorno alimentario.",
+   "start": 26.335,
+   "end": 31.715,
+   "words": [
+    {
+     "w": "Consulta",
+     "s": 26.335,
+     "e": 26.854
+    },
+    {
+     "w": "antes",
+     "s": 26.854,
+     "e": 27.208
+    },
+    {
+     "w": "con",
+     "s": 27.208,
+     "e": 27.397
+    },
+    {
+     "w": "diabetes",
+     "s": 27.397,
+     "e": 27.916
+    },
+    {
+     "w": "con",
+     "s": 27.916,
+     "e": 28.106
+    },
+    {
+     "w": "medicamentos,",
+     "s": 28.106,
+     "e": 28.955
+    },
+    {
+     "w": "embarazo,",
+     "s": 28.955,
+     "e": 29.638
+    },
+    {
+     "w": "lactancia",
+     "s": 29.638,
+     "e": 30.157
+    },
+    {
+     "w": "o",
+     "s": 30.157,
+     "e": 30.347
+    },
+    {
+     "w": "trastorno",
+     "s": 30.347,
+     "e": 30.866
+    },
+    {
+     "w": "alimentario.",
+     "s": 30.866,
+     "e": 31.715
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "AYUNO Y EJERCICIO",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para ayuno y ejercicio.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para ayuno y ejercicio.",
+   "start": 31.995,
+   "end": 36.692,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 31.995,
+     "e": 32.438
+    },
+    {
+     "w": "tu",
+     "s": 32.438,
+     "e": 32.599
+    },
+    {
+     "w": "ventana",
+     "s": 32.599,
+     "e": 33.042
+    },
+    {
+     "w": "de",
+     "s": 33.042,
+     "e": 33.204
+    },
+    {
+     "w": "ayuno",
+     "s": 33.204,
+     "e": 33.647
+    },
+    {
+     "w": "en",
+     "s": 33.647,
+     "e": 33.809
+    },
+    {
+     "w": "el",
+     "s": 33.809,
+     "e": 33.971
+    },
+    {
+     "w": "link",
+     "s": 33.971,
+     "e": 34.132
+    },
+    {
+     "w": "de",
+     "s": 34.132,
+     "e": 34.294
+    },
+    {
+     "w": "mi",
+     "s": 34.294,
+     "e": 34.456
+    },
+    {
+     "w": "perfil.",
+     "s": 34.456,
+     "e": 34.758
+    },
+    {
+     "w": "Sígueme",
+     "s": 34.758,
+     "e": 35.201
+    },
+    {
+     "w": "para",
+     "s": 35.201,
+     "e": 35.504
+    },
+    {
+     "w": "ayuno",
+     "s": 35.504,
+     "e": 35.947
+    },
+    {
+     "w": "y",
+     "s": 35.947,
+     "e": 36.108
+    },
+    {
+     "w": "ejercicio.",
+     "s": 36.108,
+     "e": 36.692
+    }
+   ]
+  }
+ ],
+ "total": 38.09191666666667,
+ "scene3d": "cell"
+}

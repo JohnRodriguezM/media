@@ -1,0 +1,627 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "EJERCICIO Y MÚSCULO",
+   "big": "30min",
+   "size": 240,
+   "sub": "¿CAMINAR O CORRER?",
+   "pause": 0.2,
+   "say": "Treinta minutos: ¿caminar o correr?",
+   "show": "30 minutos: ¿caminar o correr?",
+   "start": 0.45,
+   "end": 2.374,
+   "words": [
+    {
+     "w": "30",
+     "s": 0.45,
+     "e": 0.925
+    },
+    {
+     "w": "minutos:",
+     "s": 0.925,
+     "e": 1.401
+    },
+    {
+     "w": "¿caminar",
+     "s": 1.401,
+     "e": 1.876
+    },
+    {
+     "w": "o",
+     "s": 1.876,
+     "e": 2.05
+    },
+    {
+     "w": "correr?",
+     "s": 2.05,
+     "e": 2.374
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "CAMINAR",
+    "text": "Menos impacto"
+   },
+   "b": {
+    "title": "CORRER",
+    "text": "Más gasto por minuto"
+   },
+   "say": "Correr gasta más energía por minuto; caminar, menos impacto.",
+   "show": "Correr gasta más energía por minuto; caminar, menos impacto.",
+   "start": 2.574,
+   "end": 6.013,
+   "words": [
+    {
+     "w": "Correr",
+     "s": 2.574,
+     "e": 2.921
+    },
+    {
+     "w": "gasta",
+     "s": 2.921,
+     "e": 3.267
+    },
+    {
+     "w": "más",
+     "s": 3.267,
+     "e": 3.452
+    },
+    {
+     "w": "energía",
+     "s": 3.452,
+     "e": 3.959
+    },
+    {
+     "w": "por",
+     "s": 3.959,
+     "e": 4.145
+    },
+    {
+     "w": "minuto;",
+     "s": 4.145,
+     "e": 4.652
+    },
+    {
+     "w": "caminar,",
+     "s": 4.652,
+     "e": 5.159
+    },
+    {
+     "w": "menos",
+     "s": 5.159,
+     "e": 5.506
+    },
+    {
+     "w": "impacto.",
+     "s": 5.506,
+     "e": 6.013
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "BENEFICIO PARECIDO",
+   "say": "Con el mismo gasto, un estudio grande vio beneficios parecidos en presión y glucosa.",
+   "show": "Con el mismo gasto, un estudio grande vio beneficios parecidos en presión y glucosa.",
+   "start": 6.293,
+   "end": 11.007,
+   "words": [
+    {
+     "w": "Con",
+     "s": 6.293,
+     "e": 6.473
+    },
+    {
+     "w": "el",
+     "s": 6.473,
+     "e": 6.653
+    },
+    {
+     "w": "mismo",
+     "s": 6.653,
+     "e": 6.99
+    },
+    {
+     "w": "gasto,",
+     "s": 6.99,
+     "e": 7.327
+    },
+    {
+     "w": "un",
+     "s": 7.327,
+     "e": 7.507
+    },
+    {
+     "w": "estudio",
+     "s": 7.507,
+     "e": 8.0
+    },
+    {
+     "w": "grande",
+     "s": 8.0,
+     "e": 8.337
+    },
+    {
+     "w": "vio",
+     "s": 8.337,
+     "e": 8.517
+    },
+    {
+     "w": "beneficios",
+     "s": 8.517,
+     "e": 9.167
+    },
+    {
+     "w": "parecidos",
+     "s": 9.167,
+     "e": 9.817
+    },
+    {
+     "w": "en",
+     "s": 9.817,
+     "e": 9.997
+    },
+    {
+     "w": "presión",
+     "s": 9.997,
+     "e": 10.334
+    },
+    {
+     "w": "y",
+     "s": 10.334,
+     "e": 10.514
+    },
+    {
+     "w": "glucosa.",
+     "s": 10.514,
+     "e": 11.007
+    }
+   ]
+  },
+  {
+   "vis": "dato",
+   "label": "META SEMANAL",
+   "value": "150",
+   "unit": "MIN MODERADOS",
+   "say": "La meta: ciento cincuenta minutos de intensidad moderada a la semana.",
+   "show": "La meta: 150 minutos de intensidad moderada a la semana.",
+   "start": 11.287,
+   "end": 15.046,
+   "words": [
+    {
+     "w": "La",
+     "s": 11.287,
+     "e": 11.457
+    },
+    {
+     "w": "meta:",
+     "s": 11.457,
+     "e": 11.773
+    },
+    {
+     "w": "150",
+     "s": 11.773,
+     "e": 12.385
+    },
+    {
+     "w": "minutos",
+     "s": 12.385,
+     "e": 12.849
+    },
+    {
+     "w": "de",
+     "s": 12.849,
+     "e": 13.019
+    },
+    {
+     "w": "intensidad",
+     "s": 13.019,
+     "e": 13.631
+    },
+    {
+     "w": "moderada",
+     "s": 13.631,
+     "e": 14.242
+    },
+    {
+     "w": "a",
+     "s": 14.242,
+     "e": 14.412
+    },
+    {
+     "w": "la",
+     "s": 14.412,
+     "e": 14.581
+    },
+    {
+     "w": "semana.",
+     "s": 14.581,
+     "e": 15.046
+    }
+   ]
+  },
+  {
+   "vis": "barras",
+   "label": "CAMINAR RÁPIDO CUENTA",
+   "from": 0.3,
+   "to": 0.75,
+   "color": "#73eff7",
+   "say": "Caminar rápido cuenta: hablas, pero no puedes cantar.",
+   "show": "Caminar rápido cuenta: hablas, pero no puedes cantar.",
+   "start": 15.326,
+   "end": 18.29,
+   "words": [
+    {
+     "w": "Caminar",
+     "s": 15.326,
+     "e": 15.839
+    },
+    {
+     "w": "rápido",
+     "s": 15.839,
+     "e": 16.352
+    },
+    {
+     "w": "cuenta:",
+     "s": 16.352,
+     "e": 16.702
+    },
+    {
+     "w": "hablas,",
+     "s": 16.702,
+     "e": 17.052
+    },
+    {
+     "w": "pero",
+     "s": 17.052,
+     "e": 17.402
+    },
+    {
+     "w": "no",
+     "s": 17.402,
+     "e": 17.589
+    },
+    {
+     "w": "puedes",
+     "s": 17.589,
+     "e": 17.94
+    },
+    {
+     "w": "cantar.",
+     "s": 17.94,
+     "e": 18.29
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "Correr daña las rodillas",
+   "say": "Mito: correr siempre daña las rodillas. Por recreación, no se ha visto más artrosis.",
+   "show": "Mito: correr siempre daña las rodillas. Por recreación, no se ha visto más artrosis.",
+   "start": 18.57,
+   "end": 23.176,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 18.57,
+     "e": 18.935
+    },
+    {
+     "w": "correr",
+     "s": 18.935,
+     "e": 19.301
+    },
+    {
+     "w": "siempre",
+     "s": 19.301,
+     "e": 19.666
+    },
+    {
+     "w": "daña",
+     "s": 19.666,
+     "e": 20.031
+    },
+    {
+     "w": "las",
+     "s": 20.031,
+     "e": 20.227
+    },
+    {
+     "w": "rodillas.",
+     "s": 20.227,
+     "e": 20.762
+    },
+    {
+     "w": "Por",
+     "s": 20.762,
+     "e": 20.958
+    },
+    {
+     "w": "recreación,",
+     "s": 20.958,
+     "e": 21.493
+    },
+    {
+     "w": "no",
+     "s": 21.493,
+     "e": 21.688
+    },
+    {
+     "w": "se",
+     "s": 21.688,
+     "e": 21.884
+    },
+    {
+     "w": "ha",
+     "s": 21.884,
+     "e": 22.079
+    },
+    {
+     "w": "visto",
+     "s": 22.079,
+     "e": 22.445
+    },
+    {
+     "w": "más",
+     "s": 22.445,
+     "e": 22.64
+    },
+    {
+     "w": "artrosis.",
+     "s": 22.64,
+     "e": 23.176
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "EL QUE SIGAS",
+   "color": "#7be08f",
+   "say": "El mejor es el que puedas mantener.",
+   "show": "El mejor es el que puedas mantener.",
+   "start": 23.456,
+   "end": 25.549,
+   "words": [
+    {
+     "w": "El",
+     "s": 23.456,
+     "e": 23.655
+    },
+    {
+     "w": "mejor",
+     "s": 23.655,
+     "e": 24.029
+    },
+    {
+     "w": "es",
+     "s": 24.029,
+     "e": 24.229
+    },
+    {
+     "w": "el",
+     "s": 24.229,
+     "e": 24.428
+    },
+    {
+     "w": "que",
+     "s": 24.428,
+     "e": 24.628
+    },
+    {
+     "w": "puedas",
+     "s": 24.628,
+     "e": 25.002
+    },
+    {
+     "w": "mantener.",
+     "s": 25.002,
+     "e": 25.549
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA ANTES SI",
+   "items": [
+    "Dolor de pecho",
+    "Problemas del corazón",
+    "Dolor de rodilla"
+   ],
+   "icon": "✕",
+   "color": "#ff6b57",
+   "say": "Con dolor de pecho, problemas del corazón o dolor de rodilla, consulta antes.",
+   "show": "Con dolor de pecho, problemas del corazón o dolor de rodilla, consulta antes.",
+   "start": 25.829,
+   "end": 30.164,
+   "words": [
+    {
+     "w": "Con",
+     "s": 25.829,
+     "e": 26.014
+    },
+    {
+     "w": "dolor",
+     "s": 26.014,
+     "e": 26.36
+    },
+    {
+     "w": "de",
+     "s": 26.36,
+     "e": 26.545
+    },
+    {
+     "w": "pecho,",
+     "s": 26.545,
+     "e": 26.891
+    },
+    {
+     "w": "problemas",
+     "s": 26.891,
+     "e": 27.397
+    },
+    {
+     "w": "del",
+     "s": 27.397,
+     "e": 27.582
+    },
+    {
+     "w": "corazón",
+     "s": 27.582,
+     "e": 28.089
+    },
+    {
+     "w": "o",
+     "s": 28.089,
+     "e": 28.274
+    },
+    {
+     "w": "dolor",
+     "s": 28.274,
+     "e": 28.62
+    },
+    {
+     "w": "de",
+     "s": 28.62,
+     "e": 28.805
+    },
+    {
+     "w": "rodilla,",
+     "s": 28.805,
+     "e": 29.311
+    },
+    {
+     "w": "consulta",
+     "s": 29.311,
+     "e": 29.818
+    },
+    {
+     "w": "antes.",
+     "s": 29.818,
+     "e": 30.164
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "TODO EL DÍA SENTADO",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para saber qué hace estar todo el día sentado.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para saber qué hace estar todo el día sentado.",
+   "start": 30.444,
+   "end": 36.229,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 30.444,
+     "e": 30.898
+    },
+    {
+     "w": "tu",
+     "s": 30.898,
+     "e": 31.063
+    },
+    {
+     "w": "ventana",
+     "s": 31.063,
+     "e": 31.517
+    },
+    {
+     "w": "de",
+     "s": 31.517,
+     "e": 31.683
+    },
+    {
+     "w": "ayuno",
+     "s": 31.683,
+     "e": 32.137
+    },
+    {
+     "w": "en",
+     "s": 32.137,
+     "e": 32.302
+    },
+    {
+     "w": "el",
+     "s": 32.302,
+     "e": 32.468
+    },
+    {
+     "w": "link",
+     "s": 32.468,
+     "e": 32.634
+    },
+    {
+     "w": "de",
+     "s": 32.634,
+     "e": 32.8
+    },
+    {
+     "w": "mi",
+     "s": 32.8,
+     "e": 32.965
+    },
+    {
+     "w": "perfil.",
+     "s": 32.965,
+     "e": 33.275
+    },
+    {
+     "w": "Sígueme",
+     "s": 33.275,
+     "e": 33.729
+    },
+    {
+     "w": "para",
+     "s": 33.729,
+     "e": 34.039
+    },
+    {
+     "w": "saber",
+     "s": 34.039,
+     "e": 34.349
+    },
+    {
+     "w": "qué",
+     "s": 34.349,
+     "e": 34.514
+    },
+    {
+     "w": "hace",
+     "s": 34.514,
+     "e": 34.824
+    },
+    {
+     "w": "estar",
+     "s": 34.824,
+     "e": 35.134
+    },
+    {
+     "w": "todo",
+     "s": 35.134,
+     "e": 35.444
+    },
+    {
+     "w": "el",
+     "s": 35.444,
+     "e": 35.609
+    },
+    {
+     "w": "día",
+     "s": 35.609,
+     "e": 35.775
+    },
+    {
+     "w": "sentado.",
+     "s": 35.775,
+     "e": 36.229
+    }
+   ]
+  }
+ ],
+ "total": 37.629,
+ "scene3d": "cell"
+}

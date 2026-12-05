@@ -1,0 +1,86 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO · HORA POR HORA",
+   "big": "12h",
+   "sub": "QUÉ PASA EN TU CUERPO",
+   "pause": 0.2,
+   "say": "Llevas doce horas sin comer.",
+   "show": "Llevas 12 horas sin comer."
+  },
+  {
+   "vis": "texto",
+   "label": "DE 8 PM A 8 AM",
+   "say": "Por ejemplo: cenas a las ocho y desayunas a las ocho. Casi todo, durmiendo.",
+   "show": "Por ejemplo: cenas a las 8 y desayunas a las 8. Casi todo, durmiendo."
+  },
+  {
+   "vis": "dato",
+   "label": "TU INSULINA",
+   "value": "BAJA",
+   "size": 200,
+   "unit": "NIVEL DE REPOSO",
+   "say": "Tu insulina ya bajó a su nivel de reposo.",
+   "show": "Tu insulina ya bajó a su nivel de reposo."
+  },
+  {
+   "vis": "nivel",
+   "label": "GLUCÓGENO DEL HÍGADO",
+   "from": 0.9,
+   "to": 0.6,
+   "h": 12,
+   "particles": "glucosa",
+   "say": "Tu hígado va soltando su glucógeno para mantener tu glucosa estable.",
+   "show": "Tu hígado va soltando su glucógeno para mantener tu glucosa estable."
+  },
+  {
+   "vis": "linea",
+   "h": 12,
+   "label": "MÁS GRASA COMO ENERGÍA",
+   "label2": "CETONAS AÚN BAJAS",
+   "particles": "cetonas",
+   "say": "Empiezas a usar más grasa, pero las cetonas todavía están bajas.",
+   "show": "Empiezas a usar más grasa, pero las cetonas todavía están bajas."
+  },
+  {
+   "vis": "sello",
+   "mark": "12 h",
+   "text": "BUEN INICIO",
+   "color": "#7be08f",
+   "say": "Para muchos adultos sanos, es un buen punto de partida.",
+   "show": "Para muchos adultos sanos, es un buen punto de partida."
+  },
+  {
+   "vis": "mito",
+   "text": "12 horas adelgazan solas",
+   "say": "Mito: ayunar doce horas no adelgaza por sí solo. Cuenta lo que comes en tu ventana.",
+   "show": "Mito: ayunar 12 horas no adelgaza por sí solo. Cuenta lo que comes en tu ventana."
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA ANTES SI",
+   "items": [
+    "Diabetes con medicamentos",
+    "Embarazo o lactancia",
+    "Trastorno alimentario"
+   ],
+   "icon": "✕",
+   "color": "#ff6b57",
+   "say": "Consulta antes con diabetes con medicamentos, embarazo, lactancia o trastorno alimentario.",
+   "show": "Consulta antes con diabetes con medicamentos, embarazo, lactancia o trastorno alimentario."
+  },
+  {
+   "vis": "cierre",
+   "next": "AYUNO Y EJERCICIO",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para ayuno y ejercicio.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para ayuno y ejercicio."
+  }
+ ],
+ "description": "Hora 12 de ayuno: qué pasa en tu cuerpo 👇\n\n→ Ejemplo: cenas a las 8 p. m. y desayunas a las 8 a. m. Casi todo el ayuno ocurre mientras duermes.\n→ Tu insulina ya bajó a su nivel de reposo.\n→ Tu hígado va soltando su glucógeno (su reserva de azúcar) para mantener tu glucosa estable.\n→ Empiezas a usar más grasa como energía, pero las cetonas todavía están bajas.\n→ Para muchos adultos sanos, 12 horas es un buen punto de partida.\n❌ Mito: \"ayunar 12 horas adelgaza por sí solo\". Cuenta lo que comes en tu ventana.\n⚠️ Si tienes diabetes con medicamentos, estás embarazada o lactando, o tuviste un trastorno alimentario, consulta a tu médico antes de ayunar.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿A qué hora cenas y a qué hora desayunas? Te leo en comentarios.\n\nPróximo video: AYUNO Y EJERCICIO\n\n#ayuno #ayunointermitente #ayuno12horas #insulina #metabolismo #salud #nutricion #medicina #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "Hora 12 de ayuno: qué pasa en tu cuerpo 👇\n\n→ Ejemplo: cenas a las 8 p. m. y desayunas a las 8 a. m. Casi todo el ayuno ocurre mientras duermes.\n→ Tu insulina ya bajó a su nivel de reposo.\n→ Tu hígado va soltando su glucógeno (su reserva de azúcar) para mantener tu glucosa estable.\n→ Empiezas a usar más grasa como energía, pero las cetonas todavía están bajas.\n→ Para muchos adultos sanos, 12 horas es un buen punto de partida.\n❌ Mito: \"ayunar 12 horas adelgaza por sí solo\". Cuenta lo que comes en tu ventana.\n⚠️ Si tienes diabetes con medicamentos, estás embarazada o lactando, o tuviste un trastorno alimentario, consulta a tu médico antes de ayunar.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿A qué hora cenas y a qué hora desayunas? Te leo en comentarios.\n\nPróximo video: AYUNO Y EJERCICIO\n\n#ayuno #ayunointermitente #metabolismo #salud #dosisdeciencia"
+}
