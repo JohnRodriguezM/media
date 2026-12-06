@@ -1,0 +1,683 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "INTESTINO-CEREBRO",
+   "big": "25g",
+   "sub": "DE FIBRA AL DÍA",
+   "pause": 0.2,
+   "say": "Veinticinco gramos de fibra al día, como mínimo.",
+   "show": "25 gramos de fibra al día, como mínimo.",
+   "start": 0.45,
+   "end": 3.14,
+   "words": [
+    {
+     "w": "25",
+     "s": 0.45,
+     "e": 0.973
+    },
+    {
+     "w": "gramos",
+     "s": 0.973,
+     "e": 1.33
+    },
+    {
+     "w": "de",
+     "s": 1.33,
+     "e": 1.521
+    },
+    {
+     "w": "fibra",
+     "s": 1.521,
+     "e": 1.878
+    },
+    {
+     "w": "al",
+     "s": 1.878,
+     "e": 2.069
+    },
+    {
+     "w": "día,",
+     "s": 2.069,
+     "e": 2.26
+    },
+    {
+     "w": "como",
+     "s": 2.26,
+     "e": 2.617
+    },
+    {
+     "w": "mínimo.",
+     "s": 2.617,
+     "e": 3.14
+    }
+   ]
+  },
+  {
+   "vis": "barras",
+   "label": "LA MAYORÍA NO LLEGA",
+   "from": 0.1,
+   "to": 0.6,
+   "color": "#ffc46b",
+   "say": "Y la mayoría no llega.",
+   "show": "Y la mayoría no llega.",
+   "start": 3.34,
+   "end": 4.712,
+   "words": [
+    {
+     "w": "Y",
+     "s": 3.34,
+     "e": 3.52
+    },
+    {
+     "w": "la",
+     "s": 3.52,
+     "e": 3.701
+    },
+    {
+     "w": "mayoría",
+     "s": 3.701,
+     "e": 4.195
+    },
+    {
+     "w": "no",
+     "s": 4.195,
+     "e": 4.375
+    },
+    {
+     "w": "llega.",
+     "s": 4.375,
+     "e": 4.712
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "ALIMENTA TUS BACTERIAS",
+   "say": "Tú no la digieres, pero muchas bacterias de tu intestino sí.",
+   "show": "Tú no la digieres, pero muchas bacterias de tu intestino sí.",
+   "start": 4.992,
+   "end": 8.277,
+   "words": [
+    {
+     "w": "Tú",
+     "s": 4.992,
+     "e": 5.167
+    },
+    {
+     "w": "no",
+     "s": 5.167,
+     "e": 5.341
+    },
+    {
+     "w": "la",
+     "s": 5.341,
+     "e": 5.516
+    },
+    {
+     "w": "digieres,",
+     "s": 5.516,
+     "e": 5.994
+    },
+    {
+     "w": "pero",
+     "s": 5.994,
+     "e": 6.32
+    },
+    {
+     "w": "muchas",
+     "s": 6.32,
+     "e": 6.646
+    },
+    {
+     "w": "bacterias",
+     "s": 6.646,
+     "e": 7.124
+    },
+    {
+     "w": "de",
+     "s": 7.124,
+     "e": 7.298
+    },
+    {
+     "w": "tu",
+     "s": 7.298,
+     "e": 7.473
+    },
+    {
+     "w": "intestino",
+     "s": 7.473,
+     "e": 8.102
+    },
+    {
+     "w": "sí.",
+     "s": 8.102,
+     "e": 8.277
+    }
+   ]
+  },
+  {
+   "vis": "dato",
+   "label": "AL FERMENTARLA",
+   "value": "BUTIRATO",
+   "size": 150,
+   "unit": "ENERGÍA PARA TU COLON",
+   "say": "Al fermentarla, producen butirato: energía para tu colon.",
+   "show": "Al fermentarla, producen butirato: energía para tu colon.",
+   "start": 8.557,
+   "end": 12.038,
+   "words": [
+    {
+     "w": "Al",
+     "s": 8.557,
+     "e": 8.746
+    },
+    {
+     "w": "fermentarla,",
+     "s": 8.746,
+     "e": 9.427
+    },
+    {
+     "w": "producen",
+     "s": 9.427,
+     "e": 9.945
+    },
+    {
+     "w": "butirato:",
+     "s": 9.945,
+     "e": 10.626
+    },
+    {
+     "w": "energía",
+     "s": 10.626,
+     "e": 11.143
+    },
+    {
+     "w": "para",
+     "s": 11.143,
+     "e": 11.496
+    },
+    {
+     "w": "tu",
+     "s": 11.496,
+     "e": 11.685
+    },
+    {
+     "w": "colon.",
+     "s": 11.685,
+     "e": 12.038
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "SE ASOCIA A MENOS",
+   "items": [
+    "Enfermedad cardíaca",
+    "Diabetes tipo 2",
+    "Cáncer de colon"
+   ],
+   "icon": "✓",
+   "color": "#73eff7",
+   "say": "Más fibra se asocia a menos enfermedad cardíaca, diabetes tipo dos y cáncer de colon.",
+   "show": "Más fibra se asocia a menos enfermedad cardíaca, diabetes tipo 2 y cáncer de colon.",
+   "start": 12.318,
+   "end": 17.25,
+   "words": [
+    {
+     "w": "Más",
+     "s": 12.318,
+     "e": 12.494
+    },
+    {
+     "w": "fibra",
+     "s": 12.494,
+     "e": 12.823
+    },
+    {
+     "w": "se",
+     "s": 12.823,
+     "e": 12.999
+    },
+    {
+     "w": "asocia",
+     "s": 12.999,
+     "e": 13.481
+    },
+    {
+     "w": "a",
+     "s": 13.481,
+     "e": 13.656
+    },
+    {
+     "w": "menos",
+     "s": 13.656,
+     "e": 13.985
+    },
+    {
+     "w": "enfermedad",
+     "s": 13.985,
+     "e": 14.62
+    },
+    {
+     "w": "cardíaca,",
+     "s": 14.62,
+     "e": 15.102
+    },
+    {
+     "w": "diabetes",
+     "s": 15.102,
+     "e": 15.583
+    },
+    {
+     "w": "tipo",
+     "s": 15.583,
+     "e": 15.912
+    },
+    {
+     "w": "2",
+     "s": 15.912,
+     "e": 16.241
+    },
+    {
+     "w": "y",
+     "s": 16.241,
+     "e": 16.417
+    },
+    {
+     "w": "cáncer",
+     "s": 16.417,
+     "e": 16.746
+    },
+    {
+     "w": "de",
+     "s": 16.746,
+     "e": 16.922
+    },
+    {
+     "w": "colon.",
+     "s": 16.922,
+     "e": 17.25
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#ffc46b",
+   "say": "¿Y tu ánimo? Por ahora, zona gris.",
+   "show": "¿Y tu ánimo? Por ahora, zona gris.",
+   "start": 17.53,
+   "end": 19.436,
+   "words": [
+    {
+     "w": "¿Y",
+     "s": 17.53,
+     "e": 17.698
+    },
+    {
+     "w": "tu",
+     "s": 17.698,
+     "e": 17.866
+    },
+    {
+     "w": "ánimo?",
+     "s": 17.866,
+     "e": 18.326
+    },
+    {
+     "w": "Por",
+     "s": 18.326,
+     "e": 18.494
+    },
+    {
+     "w": "ahora,",
+     "s": 18.494,
+     "e": 18.954
+    },
+    {
+     "w": "zona",
+     "s": 18.954,
+     "e": 19.268
+    },
+    {
+     "w": "gris.",
+     "s": 19.268,
+     "e": 19.436
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "El jugo tiene la misma fibra",
+   "say": "Mito: que el jugo colado tenga la fibra de la fruta. Pierde gran parte.",
+   "show": "Mito: que el jugo colado tenga la fibra de la fruta. Pierde gran parte.",
+   "start": 19.716,
+   "end": 23.475,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 19.716,
+     "e": 20.038
+    },
+    {
+     "w": "que",
+     "s": 20.038,
+     "e": 20.211
+    },
+    {
+     "w": "el",
+     "s": 20.211,
+     "e": 20.383
+    },
+    {
+     "w": "jugo",
+     "s": 20.383,
+     "e": 20.705
+    },
+    {
+     "w": "colado",
+     "s": 20.705,
+     "e": 21.176
+    },
+    {
+     "w": "tenga",
+     "s": 21.176,
+     "e": 21.498
+    },
+    {
+     "w": "la",
+     "s": 21.498,
+     "e": 21.671
+    },
+    {
+     "w": "fibra",
+     "s": 21.671,
+     "e": 21.993
+    },
+    {
+     "w": "de",
+     "s": 21.993,
+     "e": 22.165
+    },
+    {
+     "w": "la",
+     "s": 22.165,
+     "e": 22.337
+    },
+    {
+     "w": "fruta.",
+     "s": 22.337,
+     "e": 22.659
+    },
+    {
+     "w": "Pierde",
+     "s": 22.659,
+     "e": 22.981
+    },
+    {
+     "w": "gran",
+     "s": 22.981,
+     "e": 23.153
+    },
+    {
+     "w": "parte.",
+     "s": 23.153,
+     "e": 23.475
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "COME",
+    "text": "Frijoles, avena"
+   },
+   "b": {
+    "title": "CÓMO",
+    "text": "Poco a poco"
+   },
+   "say": "Súmala con frijoles, lentejas, avena y fruta entera, poco a poco y con agua.",
+   "show": "Súmala con frijoles, lentejas, avena y fruta entera, poco a poco y con agua.",
+   "start": 23.755,
+   "end": 27.962,
+   "words": [
+    {
+     "w": "Súmala",
+     "s": 23.755,
+     "e": 24.195
+    },
+    {
+     "w": "con",
+     "s": 24.195,
+     "e": 24.356
+    },
+    {
+     "w": "frijoles,",
+     "s": 24.356,
+     "e": 24.796
+    },
+    {
+     "w": "lentejas,",
+     "s": 24.796,
+     "e": 25.236
+    },
+    {
+     "w": "avena",
+     "s": 25.236,
+     "e": 25.677
+    },
+    {
+     "w": "y",
+     "s": 25.677,
+     "e": 25.837
+    },
+    {
+     "w": "fruta",
+     "s": 25.837,
+     "e": 26.138
+    },
+    {
+     "w": "entera,",
+     "s": 26.138,
+     "e": 26.578
+    },
+    {
+     "w": "poco",
+     "s": 26.578,
+     "e": 26.878
+    },
+    {
+     "w": "a",
+     "s": 26.878,
+     "e": 27.039
+    },
+    {
+     "w": "poco",
+     "s": 27.039,
+     "e": 27.34
+    },
+    {
+     "w": "y",
+     "s": 27.34,
+     "e": 27.5
+    },
+    {
+     "w": "con",
+     "s": 27.5,
+     "e": 27.661
+    },
+    {
+     "w": "agua.",
+     "s": 27.661,
+     "e": 27.962
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA SI",
+   "items": [
+    "Sangre en las heces",
+    "Cambia tu ritmo intestinal"
+   ],
+   "icon": "!",
+   "color": "#ff6b57",
+   "say": "Si ves sangre o cambia tu ritmo intestinal, consulta a tu médico.",
+   "show": "Si ves sangre o cambia tu ritmo intestinal, consulta a tu médico.",
+   "start": 28.242,
+   "end": 31.805,
+   "words": [
+    {
+     "w": "Si",
+     "s": 28.242,
+     "e": 28.414
+    },
+    {
+     "w": "ves",
+     "s": 28.414,
+     "e": 28.586
+    },
+    {
+     "w": "sangre",
+     "s": 28.586,
+     "e": 28.908
+    },
+    {
+     "w": "o",
+     "s": 28.908,
+     "e": 29.08
+    },
+    {
+     "w": "cambia",
+     "s": 29.08,
+     "e": 29.402
+    },
+    {
+     "w": "tu",
+     "s": 29.402,
+     "e": 29.574
+    },
+    {
+     "w": "ritmo",
+     "s": 29.574,
+     "e": 29.896
+    },
+    {
+     "w": "intestinal,",
+     "s": 29.896,
+     "e": 30.517
+    },
+    {
+     "w": "consulta",
+     "s": 30.517,
+     "e": 30.989
+    },
+    {
+     "w": "a",
+     "s": 30.989,
+     "e": 31.161
+    },
+    {
+     "w": "tu",
+     "s": 31.161,
+     "e": 31.333
+    },
+    {
+     "w": "médico.",
+     "s": 31.333,
+     "e": 31.805
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "LOS FERMENTADOS",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para los fermentados.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para los fermentados.",
+   "start": 32.085,
+   "end": 36.484,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 32.085,
+     "e": 32.543
+    },
+    {
+     "w": "tu",
+     "s": 32.543,
+     "e": 32.71
+    },
+    {
+     "w": "ventana",
+     "s": 32.71,
+     "e": 33.168
+    },
+    {
+     "w": "de",
+     "s": 33.168,
+     "e": 33.336
+    },
+    {
+     "w": "ayuno",
+     "s": 33.336,
+     "e": 33.794
+    },
+    {
+     "w": "en",
+     "s": 33.794,
+     "e": 33.961
+    },
+    {
+     "w": "el",
+     "s": 33.961,
+     "e": 34.128
+    },
+    {
+     "w": "link",
+     "s": 34.128,
+     "e": 34.295
+    },
+    {
+     "w": "de",
+     "s": 34.295,
+     "e": 34.463
+    },
+    {
+     "w": "mi",
+     "s": 34.463,
+     "e": 34.63
+    },
+    {
+     "w": "perfil.",
+     "s": 34.63,
+     "e": 34.942
+    },
+    {
+     "w": "Sígueme",
+     "s": 34.942,
+     "e": 35.401
+    },
+    {
+     "w": "para",
+     "s": 35.401,
+     "e": 35.713
+    },
+    {
+     "w": "los",
+     "s": 35.713,
+     "e": 35.88
+    },
+    {
+     "w": "fermentados.",
+     "s": 35.88,
+     "e": 36.484
+    }
+   ]
+  }
+ ],
+ "total": 37.883833333333335,
+ "scene3d": "cell"
+}

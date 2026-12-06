@@ -1,0 +1,97 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO · EJERCICIO",
+   "big": "16h",
+   "sub": "¿PUEDES ENTRENAR?",
+   "pause": 0.2,
+   "say": "Llevas dieciséis horas sin comer. ¿Entrenas?",
+   "show": "Llevas 16 horas sin comer. ¿Entrenas?"
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "SUAVE",
+    "text": "Caminar"
+   },
+   "b": {
+    "title": "INTENSO",
+    "text": "Series"
+   },
+   "say": "No es lo mismo caminar que hacer series intensas.",
+   "show": "No es lo mismo caminar que hacer series intensas."
+  },
+  {
+   "vis": "sello",
+   "mark": "✓",
+   "text": "SUELE IR BIEN",
+   "color": "#7be08f",
+   "say": "Caminar o hacer ejercicio suave en ayunas suele tolerarse bien en adultos sanos.",
+   "show": "Caminar o hacer ejercicio suave en ayunas suele tolerarse bien en adultos sanos."
+  },
+  {
+   "vis": "barras",
+   "label": "MÁS GRASA AL ENTRENAR",
+   "from": 0.4,
+   "to": 0.75,
+   "color": "#ffc46b",
+   "particles": "cetonas",
+   "say": "Durante el ejercicio en ayunas usas más grasa como energía.",
+   "show": "Durante el ejercicio en ayunas usas más grasa como energía."
+  },
+  {
+   "vis": "mito",
+   "text": "En ayunas adelgazas más",
+   "say": "Mito: que así pierdas más grasa. En estudios de varias semanas, el resultado fue parecido a entrenar comiendo.",
+   "show": "Mito: que así pierdas más grasa. En estudios de varias semanas, el resultado fue parecido a entrenar comiendo."
+  },
+  {
+   "vis": "nivel",
+   "label": "RENDIMIENTO",
+   "from": 0.9,
+   "to": 0.55,
+   "h": 16,
+   "say": "En ejercicio intenso o largo, tu rendimiento puede bajar.",
+   "show": "En ejercicio intenso o largo, tu rendimiento puede bajar."
+  },
+  {
+   "vis": "lista",
+   "title": "SI ENTRENAS EN AYUNAS",
+   "items": [
+    "Bebe agua",
+    "Proteína al comer",
+    "Si te mareas, para"
+   ],
+   "icon": "✓",
+   "color": "#73eff7",
+   "say": "Bebe agua, come proteína en tu ventana, y si te mareas, para y come.",
+   "show": "Bebe agua, come proteína en tu ventana, y si te mareas, para y come."
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA ANTES SI",
+   "items": [
+    "Diabetes con medicamentos",
+    "Problemas del corazón",
+    "Embarazo"
+   ],
+   "icon": "✕",
+   "color": "#ff6b57",
+   "say": "Consulta antes si tienes diabetes con medicamentos, problemas del corazón o estás embarazada.",
+   "show": "Consulta antes si tienes diabetes con medicamentos, problemas del corazón o estás embarazada."
+  },
+  {
+   "vis": "cierre",
+   "next": "QUIÉN NO DEBE AYUNAR",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para saber quién no debe ayunar.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para saber quién no debe ayunar."
+  }
+ ],
+ "description": "Ayuno y ejercicio: ¿puedes entrenar con 16 horas sin comer? 👇\n\n→ No es lo mismo caminar que hacer series intensas.\n→ Caminar o hacer ejercicio suave en ayunas suele tolerarse bien en adultos sanos.\n→ Durante el ejercicio en ayunas usas más grasa como energía.\n❌ Mito: \"entrenar en ayunas adelgaza más\". En estudios de varias semanas, la pérdida de grasa fue parecida a entrenar después de comer: cuenta el total de lo que comes y te mueves.\n→ En ejercicio intenso o largo, tu rendimiento puede bajar.\n→ Si entrenas en ayunas: bebe agua, come proteína en tu ventana y, si te mareas, para y come.\n⚠️ Si tienes diabetes con medicamentos (riesgo de que baje el azúcar), problemas del corazón o estás embarazada, consulta a tu médico antes.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Tú entrenas en ayunas o después de comer? Te leo en comentarios.\n\nPróximo video: QUIÉN NO DEBE AYUNAR\n\n#ayuno #ayunointermitente #ejercicio #entrenarenayunas #metabolismo #salud #medicina #nutricion #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "Ayuno y ejercicio: ¿puedes entrenar con 16 horas sin comer? 👇\n\n→ No es lo mismo caminar que hacer series intensas.\n→ Caminar o hacer ejercicio suave en ayunas suele tolerarse bien en adultos sanos.\n→ Durante el ejercicio en ayunas usas más grasa como energía.\n❌ Mito: \"entrenar en ayunas adelgaza más\". En estudios de varias semanas, la pérdida de grasa fue parecida a entrenar después de comer: cuenta el total de lo que comes y te mueves.\n→ En ejercicio intenso o largo, tu rendimiento puede bajar.\n→ Si entrenas en ayunas: bebe agua, come proteína en tu ventana y, si te mareas, para y come.\n⚠️ Si tienes diabetes con medicamentos (riesgo de que baje el azúcar), problemas del corazón o estás embarazada, consulta a tu médico antes.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Tú entrenas en ayunas o después de comer? Te leo en comentarios.\n\nPróximo video: QUIÉN NO DEBE AYUNAR\n\n#ayuno #ayunointermitente #ejercicio #salud #dosisdeciencia"
+}

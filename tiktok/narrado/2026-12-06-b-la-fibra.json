@@ -1,0 +1,101 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "INTESTINO-CEREBRO",
+   "big": "25g",
+   "sub": "DE FIBRA AL DÍA",
+   "pause": 0.2,
+   "say": "Veinticinco gramos de fibra al día, como mínimo.",
+   "show": "25 gramos de fibra al día, como mínimo."
+  },
+  {
+   "vis": "barras",
+   "label": "LA MAYORÍA NO LLEGA",
+   "from": 0.1,
+   "to": 0.6,
+   "color": "#ffc46b",
+   "say": "Y la mayoría no llega.",
+   "show": "Y la mayoría no llega."
+  },
+  {
+   "vis": "texto",
+   "label": "ALIMENTA TUS BACTERIAS",
+   "say": "Tú no la digieres, pero muchas bacterias de tu intestino sí.",
+   "show": "Tú no la digieres, pero muchas bacterias de tu intestino sí."
+  },
+  {
+   "vis": "dato",
+   "label": "AL FERMENTARLA",
+   "value": "BUTIRATO",
+   "size": 150,
+   "unit": "ENERGÍA PARA TU COLON",
+   "say": "Al fermentarla, producen butirato: energía para tu colon.",
+   "show": "Al fermentarla, producen butirato: energía para tu colon."
+  },
+  {
+   "vis": "lista",
+   "title": "SE ASOCIA A MENOS",
+   "items": [
+    "Enfermedad cardíaca",
+    "Diabetes tipo 2",
+    "Cáncer de colon"
+   ],
+   "icon": "✓",
+   "color": "#73eff7",
+   "say": "Más fibra se asocia a menos enfermedad cardíaca, diabetes tipo dos y cáncer de colon.",
+   "show": "Más fibra se asocia a menos enfermedad cardíaca, diabetes tipo 2 y cáncer de colon."
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#ffc46b",
+   "say": "¿Y tu ánimo? Por ahora, zona gris.",
+   "show": "¿Y tu ánimo? Por ahora, zona gris."
+  },
+  {
+   "vis": "mito",
+   "text": "El jugo tiene la misma fibra",
+   "say": "Mito: que el jugo colado tenga la fibra de la fruta. Pierde gran parte.",
+   "show": "Mito: que el jugo colado tenga la fibra de la fruta. Pierde gran parte."
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "COME",
+    "text": "Frijoles, avena"
+   },
+   "b": {
+    "title": "CÓMO",
+    "text": "Poco a poco"
+   },
+   "say": "Súmala con frijoles, lentejas, avena y fruta entera, poco a poco y con agua.",
+   "show": "Súmala con frijoles, lentejas, avena y fruta entera, poco a poco y con agua."
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA SI",
+   "items": [
+    "Sangre en las heces",
+    "Cambia tu ritmo intestinal"
+   ],
+   "icon": "!",
+   "color": "#ff6b57",
+   "say": "Si ves sangre o cambia tu ritmo intestinal, consulta a tu médico.",
+   "show": "Si ves sangre o cambia tu ritmo intestinal, consulta a tu médico."
+  },
+  {
+   "vis": "cierre",
+   "next": "LOS FERMENTADOS",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para los fermentados.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para los fermentados."
+  }
+ ],
+ "description": "La fibra: lo que hace por tu intestino 👇\n\n→ Se recomiendan al menos unos 25 gramos de fibra al día, y la mayoría de los adultos no llega.\n→ Tú no la digieres, pero muchas bacterias de tu intestino sí.\n→ Al fermentarla producen butirato, una fuente de energía para las células de tu colon.\n→ Comer más fibra se asocia a menos enfermedad cardíaca, diabetes tipo 2 y cáncer de colon (asociación en estudios grandes).\n⚠️ ¿Fibra y estado de ánimo? Por ahora es zona gris: hay estudios interesantes, pero no pruebas sólidas.\n❌ Mito: \"el jugo colado tiene la misma fibra que la fruta\". Pierde gran parte; mejor la fruta entera.\n→ Súmala con frijoles, lentejas, avena y fruta entera, poco a poco y con agua, para evitar gases.\n⚠️ Si ves sangre en las heces o cambia tu ritmo intestinal, consulta a tu médico.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Cuál es tu fuente de fibra favorita? Te leo en comentarios.\n\nPróximo video: LOS FERMENTADOS\n\n#fibra #intestino #microbiota #ejeintestinocerebro #digestion #salud #nutricion #medicina #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "La fibra: lo que hace por tu intestino 👇\n\n→ Se recomiendan al menos unos 25 gramos de fibra al día, y la mayoría de los adultos no llega.\n→ Tú no la digieres, pero muchas bacterias de tu intestino sí.\n→ Al fermentarla producen butirato, una fuente de energía para las células de tu colon.\n→ Comer más fibra se asocia a menos enfermedad cardíaca, diabetes tipo 2 y cáncer de colon (asociación en estudios grandes).\n⚠️ ¿Fibra y estado de ánimo? Por ahora es zona gris: hay estudios interesantes, pero no pruebas sólidas.\n❌ Mito: \"el jugo colado tiene la misma fibra que la fruta\". Pierde gran parte; mejor la fruta entera.\n→ Súmala con frijoles, lentejas, avena y fruta entera, poco a poco y con agua, para evitar gases.\n⚠️ Si ves sangre en las heces o cambia tu ritmo intestinal, consulta a tu médico.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Cuál es tu fuente de fibra favorita? Te leo en comentarios.\n\nPróximo video: LOS FERMENTADOS\n\n#fibra #intestino #microbiota #salud #dosisdeciencia"
+}

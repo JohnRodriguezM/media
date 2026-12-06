@@ -1,0 +1,680 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO · EJERCICIO",
+   "big": "16h",
+   "sub": "¿PUEDES ENTRENAR?",
+   "pause": 0.2,
+   "say": "Llevas dieciséis horas sin comer. ¿Entrenas?",
+   "show": "Llevas 16 horas sin comer. ¿Entrenas?",
+   "start": 0.45,
+   "end": 2.907,
+   "words": [
+    {
+     "w": "Llevas",
+     "s": 0.45,
+     "e": 0.83
+    },
+    {
+     "w": "16",
+     "s": 0.83,
+     "e": 1.387
+    },
+    {
+     "w": "horas",
+     "s": 1.387,
+     "e": 1.767
+    },
+    {
+     "w": "sin",
+     "s": 1.767,
+     "e": 1.97
+    },
+    {
+     "w": "comer.",
+     "s": 1.97,
+     "e": 2.35
+    },
+    {
+     "w": "¿Entrenas?",
+     "s": 2.35,
+     "e": 2.907
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "SUAVE",
+    "text": "Caminar"
+   },
+   "b": {
+    "title": "INTENSO",
+    "text": "Series"
+   },
+   "say": "No es lo mismo caminar que hacer series intensas.",
+   "show": "No es lo mismo caminar que hacer series intensas.",
+   "start": 3.107,
+   "end": 5.963,
+   "words": [
+    {
+     "w": "No",
+     "s": 3.107,
+     "e": 3.296
+    },
+    {
+     "w": "es",
+     "s": 3.296,
+     "e": 3.486
+    },
+    {
+     "w": "lo",
+     "s": 3.486,
+     "e": 3.675
+    },
+    {
+     "w": "mismo",
+     "s": 3.675,
+     "e": 4.029
+    },
+    {
+     "w": "caminar",
+     "s": 4.029,
+     "e": 4.547
+    },
+    {
+     "w": "que",
+     "s": 4.547,
+     "e": 4.736
+    },
+    {
+     "w": "hacer",
+     "s": 4.736,
+     "e": 5.09
+    },
+    {
+     "w": "series",
+     "s": 5.09,
+     "e": 5.444
+    },
+    {
+     "w": "intensas.",
+     "s": 5.444,
+     "e": 5.963
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "✓",
+   "text": "SUELE IR BIEN",
+   "color": "#7be08f",
+   "say": "Caminar o hacer ejercicio suave en ayunas suele tolerarse bien en adultos sanos.",
+   "show": "Caminar o hacer ejercicio suave en ayunas suele tolerarse bien en adultos sanos.",
+   "start": 6.243,
+   "end": 10.791,
+   "words": [
+    {
+     "w": "Caminar",
+     "s": 6.243,
+     "e": 6.706
+    },
+    {
+     "w": "o",
+     "s": 6.706,
+     "e": 6.875
+    },
+    {
+     "w": "hacer",
+     "s": 6.875,
+     "e": 7.19
+    },
+    {
+     "w": "ejercicio",
+     "s": 7.19,
+     "e": 7.8
+    },
+    {
+     "w": "suave",
+     "s": 7.8,
+     "e": 8.116
+    },
+    {
+     "w": "en",
+     "s": 8.116,
+     "e": 8.285
+    },
+    {
+     "w": "ayunas",
+     "s": 8.285,
+     "e": 8.748
+    },
+    {
+     "w": "suele",
+     "s": 8.748,
+     "e": 9.064
+    },
+    {
+     "w": "tolerarse",
+     "s": 9.064,
+     "e": 9.674
+    },
+    {
+     "w": "bien",
+     "s": 9.674,
+     "e": 9.843
+    },
+    {
+     "w": "en",
+     "s": 9.843,
+     "e": 10.012
+    },
+    {
+     "w": "adultos",
+     "s": 10.012,
+     "e": 10.475
+    },
+    {
+     "w": "sanos.",
+     "s": 10.475,
+     "e": 10.791
+    }
+   ]
+  },
+  {
+   "vis": "barras",
+   "label": "MÁS GRASA AL ENTRENAR",
+   "from": 0.4,
+   "to": 0.75,
+   "color": "#ffc46b",
+   "particles": "cetonas",
+   "say": "Durante el ejercicio en ayunas usas más grasa como energía.",
+   "show": "Durante el ejercicio en ayunas usas más grasa como energía.",
+   "start": 11.071,
+   "end": 14.679,
+   "words": [
+    {
+     "w": "Durante",
+     "s": 11.071,
+     "e": 11.554
+    },
+    {
+     "w": "el",
+     "s": 11.554,
+     "e": 11.731
+    },
+    {
+     "w": "ejercicio",
+     "s": 11.731,
+     "e": 12.368
+    },
+    {
+     "w": "en",
+     "s": 12.368,
+     "e": 12.545
+    },
+    {
+     "w": "ayunas",
+     "s": 12.545,
+     "e": 13.029
+    },
+    {
+     "w": "usas",
+     "s": 13.029,
+     "e": 13.359
+    },
+    {
+     "w": "más",
+     "s": 13.359,
+     "e": 13.535
+    },
+    {
+     "w": "grasa",
+     "s": 13.535,
+     "e": 13.866
+    },
+    {
+     "w": "como",
+     "s": 13.866,
+     "e": 14.196
+    },
+    {
+     "w": "energía.",
+     "s": 14.196,
+     "e": 14.679
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "En ayunas adelgazas más",
+   "say": "Mito: que así pierdas más grasa. En estudios de varias semanas, el resultado fue parecido a entrenar comiendo.",
+   "show": "Mito: que así pierdas más grasa. En estudios de varias semanas, el resultado fue parecido a entrenar comiendo.",
+   "start": 14.959,
+   "end": 21.144,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 14.959,
+     "e": 15.294
+    },
+    {
+     "w": "que",
+     "s": 15.294,
+     "e": 15.474
+    },
+    {
+     "w": "así",
+     "s": 15.474,
+     "e": 15.808
+    },
+    {
+     "w": "pierdas",
+     "s": 15.808,
+     "e": 16.143
+    },
+    {
+     "w": "más",
+     "s": 16.143,
+     "e": 16.322
+    },
+    {
+     "w": "grasa.",
+     "s": 16.322,
+     "e": 16.657
+    },
+    {
+     "w": "En",
+     "s": 16.657,
+     "e": 16.837
+    },
+    {
+     "w": "estudios",
+     "s": 16.837,
+     "e": 17.327
+    },
+    {
+     "w": "de",
+     "s": 17.327,
+     "e": 17.506
+    },
+    {
+     "w": "varias",
+     "s": 17.506,
+     "e": 17.841
+    },
+    {
+     "w": "semanas,",
+     "s": 17.841,
+     "e": 18.332
+    },
+    {
+     "w": "el",
+     "s": 18.332,
+     "e": 18.511
+    },
+    {
+     "w": "resultado",
+     "s": 18.511,
+     "e": 19.158
+    },
+    {
+     "w": "fue",
+     "s": 19.158,
+     "e": 19.337
+    },
+    {
+     "w": "parecido",
+     "s": 19.337,
+     "e": 19.983
+    },
+    {
+     "w": "a",
+     "s": 19.983,
+     "e": 20.162
+    },
+    {
+     "w": "entrenar",
+     "s": 20.162,
+     "e": 20.653
+    },
+    {
+     "w": "comiendo.",
+     "s": 20.653,
+     "e": 21.144
+    }
+   ]
+  },
+  {
+   "vis": "nivel",
+   "label": "RENDIMIENTO",
+   "from": 0.9,
+   "to": 0.55,
+   "h": 16,
+   "say": "En ejercicio intenso o largo, tu rendimiento puede bajar.",
+   "show": "En ejercicio intenso o largo, tu rendimiento puede bajar.",
+   "start": 21.424,
+   "end": 24.734,
+   "words": [
+    {
+     "w": "En",
+     "s": 21.424,
+     "e": 21.602
+    },
+    {
+     "w": "ejercicio",
+     "s": 21.602,
+     "e": 22.245
+    },
+    {
+     "w": "intenso",
+     "s": 22.245,
+     "e": 22.734
+    },
+    {
+     "w": "o",
+     "s": 22.734,
+     "e": 22.912
+    },
+    {
+     "w": "largo,",
+     "s": 22.912,
+     "e": 23.245
+    },
+    {
+     "w": "tu",
+     "s": 23.245,
+     "e": 23.424
+    },
+    {
+     "w": "rendimiento",
+     "s": 23.424,
+     "e": 24.067
+    },
+    {
+     "w": "puede",
+     "s": 24.067,
+     "e": 24.4
+    },
+    {
+     "w": "bajar.",
+     "s": 24.4,
+     "e": 24.734
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "SI ENTRENAS EN AYUNAS",
+   "items": [
+    "Bebe agua",
+    "Proteína al comer",
+    "Si te mareas, para"
+   ],
+   "icon": "✓",
+   "color": "#73eff7",
+   "say": "Bebe agua, come proteína en tu ventana, y si te mareas, para y come.",
+   "show": "Bebe agua, come proteína en tu ventana, y si te mareas, para y come.",
+   "start": 25.014,
+   "end": 28.623,
+   "words": [
+    {
+     "w": "Bebe",
+     "s": 25.014,
+     "e": 25.311
+    },
+    {
+     "w": "agua,",
+     "s": 25.311,
+     "e": 25.608
+    },
+    {
+     "w": "come",
+     "s": 25.608,
+     "e": 25.906
+    },
+    {
+     "w": "proteína",
+     "s": 25.906,
+     "e": 26.341
+    },
+    {
+     "w": "en",
+     "s": 26.341,
+     "e": 26.5
+    },
+    {
+     "w": "tu",
+     "s": 26.5,
+     "e": 26.659
+    },
+    {
+     "w": "ventana,",
+     "s": 26.659,
+     "e": 27.095
+    },
+    {
+     "w": "y",
+     "s": 27.095,
+     "e": 27.254
+    },
+    {
+     "w": "si",
+     "s": 27.254,
+     "e": 27.413
+    },
+    {
+     "w": "te",
+     "s": 27.413,
+     "e": 27.572
+    },
+    {
+     "w": "mareas,",
+     "s": 27.572,
+     "e": 27.869
+    },
+    {
+     "w": "para",
+     "s": 27.869,
+     "e": 28.167
+    },
+    {
+     "w": "y",
+     "s": 28.167,
+     "e": 28.326
+    },
+    {
+     "w": "come.",
+     "s": 28.326,
+     "e": 28.623
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA ANTES SI",
+   "items": [
+    "Diabetes con medicamentos",
+    "Problemas del corazón",
+    "Embarazo"
+   ],
+   "icon": "✕",
+   "color": "#ff6b57",
+   "say": "Consulta antes si tienes diabetes con medicamentos, problemas del corazón o estás embarazada.",
+   "show": "Consulta antes si tienes diabetes con medicamentos, problemas del corazón o estás embarazada.",
+   "start": 28.903,
+   "end": 34.262,
+   "words": [
+    {
+     "w": "Consulta",
+     "s": 28.903,
+     "e": 29.4
+    },
+    {
+     "w": "antes",
+     "s": 29.4,
+     "e": 29.74
+    },
+    {
+     "w": "si",
+     "s": 29.74,
+     "e": 29.921
+    },
+    {
+     "w": "tienes",
+     "s": 29.921,
+     "e": 30.26
+    },
+    {
+     "w": "diabetes",
+     "s": 30.26,
+     "e": 30.758
+    },
+    {
+     "w": "con",
+     "s": 30.758,
+     "e": 30.939
+    },
+    {
+     "w": "medicamentos,",
+     "s": 30.939,
+     "e": 31.752
+    },
+    {
+     "w": "problemas",
+     "s": 31.752,
+     "e": 32.249
+    },
+    {
+     "w": "del",
+     "s": 32.249,
+     "e": 32.431
+    },
+    {
+     "w": "corazón",
+     "s": 32.431,
+     "e": 32.928
+    },
+    {
+     "w": "o",
+     "s": 32.928,
+     "e": 33.109
+    },
+    {
+     "w": "estás",
+     "s": 33.109,
+     "e": 33.449
+    },
+    {
+     "w": "embarazada.",
+     "s": 33.449,
+     "e": 34.262
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "QUIÉN NO DEBE AYUNAR",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para saber quién no debe ayunar.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para saber quién no debe ayunar.",
+   "start": 34.542,
+   "end": 39.687,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 34.542,
+     "e": 35.009
+    },
+    {
+     "w": "tu",
+     "s": 35.009,
+     "e": 35.179
+    },
+    {
+     "w": "ventana",
+     "s": 35.179,
+     "e": 35.646
+    },
+    {
+     "w": "de",
+     "s": 35.646,
+     "e": 35.817
+    },
+    {
+     "w": "ayuno",
+     "s": 35.817,
+     "e": 36.284
+    },
+    {
+     "w": "en",
+     "s": 36.284,
+     "e": 36.455
+    },
+    {
+     "w": "el",
+     "s": 36.455,
+     "e": 36.625
+    },
+    {
+     "w": "link",
+     "s": 36.625,
+     "e": 36.796
+    },
+    {
+     "w": "de",
+     "s": 36.796,
+     "e": 36.966
+    },
+    {
+     "w": "mi",
+     "s": 36.966,
+     "e": 37.137
+    },
+    {
+     "w": "perfil.",
+     "s": 37.137,
+     "e": 37.455
+    },
+    {
+     "w": "Sígueme",
+     "s": 37.455,
+     "e": 37.923
+    },
+    {
+     "w": "para",
+     "s": 37.923,
+     "e": 38.241
+    },
+    {
+     "w": "saber",
+     "s": 38.241,
+     "e": 38.56
+    },
+    {
+     "w": "quién",
+     "s": 38.56,
+     "e": 38.731
+    },
+    {
+     "w": "no",
+     "s": 38.731,
+     "e": 38.901
+    },
+    {
+     "w": "debe",
+     "s": 38.901,
+     "e": 39.22
+    },
+    {
+     "w": "ayunar.",
+     "s": 39.22,
+     "e": 39.687
+    }
+   ]
+  }
+ ],
+ "total": 41.08708333333333,
+ "scene3d": "cell"
+}
