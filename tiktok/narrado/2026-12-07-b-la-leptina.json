@@ -1,0 +1,88 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "molecule",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "HORMONAS · LEPTINA",
+   "big": "5kg",
+   "sub": "¿POR QUÉ MÁS HAMBRE?",
+   "pause": 0.2,
+   "say": "Bajas cinco kilos y te da más hambre.",
+   "show": "Bajas 5 kilos y te da más hambre."
+  },
+  {
+   "vis": "texto",
+   "label": "LA LEPTINA",
+   "say": "Parte de la respuesta es la leptina, una hormona que fabrica tu grasa.",
+   "show": "Parte de la respuesta es la leptina, una hormona que fabrica tu grasa."
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "MÁS GRASA",
+    "text": "Más leptina"
+   },
+   "b": {
+    "title": "MENOS GRASA",
+    "text": "Menos leptina"
+   },
+   "say": "Le dice a tu cerebro cuánta reserva tienes.",
+   "show": "Le dice a tu cerebro cuánta reserva tienes."
+  },
+  {
+   "vis": "nivel",
+   "label": "LEPTINA",
+   "from": 0.85,
+   "to": 0.35,
+   "say": "Al comer menos, la leptina baja, incluso antes que la grasa, y sube el hambre.",
+   "show": "Al comer menos, la leptina baja, incluso antes que la grasa, y sube el hambre."
+  },
+  {
+   "vis": "barras",
+   "label": "LEPTINA EN OBESIDAD",
+   "from": 0.3,
+   "to": 0.9,
+   "color": "#ffc46b",
+   "say": "En la obesidad hay mucha leptina, pero el cerebro parece responder menos.",
+   "show": "En la obesidad hay mucha leptina, pero el cerebro parece responder menos."
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "say": "¿Dormir poco la baja? Algunos estudios lo vieron, otros no. Zona gris.",
+   "show": "¿Dormir poco la baja? Algunos estudios lo vieron, otros no. Zona gris."
+  },
+  {
+   "vis": "mito",
+   "text": "Una dieta resetea la leptina",
+   "say": "Mito: una dieta especial que resetea la leptina. No hay pruebas.",
+   "show": "Mito: una dieta especial que resetea la leptina. No hay pruebas."
+  },
+  {
+   "vis": "lista",
+   "title": "LO QUE SÍ AYUDA",
+   "items": [
+    "Dormir 7 h o más",
+    "Proteína en cada comida",
+    "Fibra"
+   ],
+   "icon": "✓",
+   "color": "#73eff7",
+   "say": "Lo que sí ayuda: dormir siete horas o más, proteína en cada comida, y fibra.",
+   "show": "Lo que sí ayuda: dormir 7 horas o más, proteína en cada comida, y fibra."
+  },
+  {
+   "vis": "cierre",
+   "next": "LA TIROIDES",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para entender la tiroides.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para entender la tiroides."
+  }
+ ],
+ "description": "Bajas 5 kilos y te da más hambre: la culpa es (en parte) de la leptina 👇\n\n→ La leptina es una hormona que fabrica tu grasa y le avisa a tu cerebro cuánta reserva tienes: más grasa, más leptina.\n→ Al comer menos, la leptina baja, incluso antes que la grasa, y sube el hambre.\n→ En la obesidad hay mucha leptina, pero el cerebro parece responder menos (\"resistencia a la leptina\").\n⚠️ ¿Dormir poco la baja? Algunos estudios lo vieron y otros no: zona gris.\n❌ Mito: \"hay una dieta especial que resetea la leptina\". No hay pruebas.\n→ Lo que sí ayuda con el hambre: dormir 7 horas o más, proteína en cada comida y fibra.\n⚠️ Si tienes hambre intensa todo el tiempo o cambios de peso sin explicación, consulta a tu médico.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Te ha pasado que después de bajar de peso tienes más hambre? Te leo en comentarios.\n\nPróximo video: LA TIROIDES\n\n#leptina #hormonas #hambre #metabolismo #bajardepeso #salud #medicina #ayunointermitente #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "Bajas 5 kilos y te da más hambre: la culpa es (en parte) de la leptina 👇\n\n→ La leptina es una hormona que fabrica tu grasa y le avisa a tu cerebro cuánta reserva tienes: más grasa, más leptina.\n→ Al comer menos, la leptina baja, incluso antes que la grasa, y sube el hambre.\n→ En la obesidad hay mucha leptina, pero el cerebro parece responder menos (\"resistencia a la leptina\").\n⚠️ ¿Dormir poco la baja? Algunos estudios lo vieron y otros no: zona gris.\n❌ Mito: \"hay una dieta especial que resetea la leptina\". No hay pruebas.\n→ Lo que sí ayuda con el hambre: dormir 7 horas o más, proteína en cada comida y fibra.\n⚠️ Si tienes hambre intensa todo el tiempo o cambios de peso sin explicación, consulta a tu médico.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Te ha pasado que después de bajar de peso tienes más hambre? Te leo en comentarios.\n\nPróximo video: LA TIROIDES\n\n#leptina #hormonas #metabolismo #salud #dosisdeciencia"
+}

@@ -1,0 +1,653 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO · SEGURIDAD",
+   "big": "5",
+   "sub": "CASOS DE CUIDADO",
+   "size": 330,
+   "pause": 0.2,
+   "say": "Cinco casos para no ayunar por tu cuenta.",
+   "show": "5 casos para no ayunar por tu cuenta.",
+   "start": 0.45,
+   "end": 2.91,
+   "words": [
+    {
+     "w": "5",
+     "s": 0.45,
+     "e": 0.798
+    },
+    {
+     "w": "casos",
+     "s": 0.798,
+     "e": 1.146
+    },
+    {
+     "w": "para",
+     "s": 1.146,
+     "e": 1.494
+    },
+    {
+     "w": "no",
+     "s": 1.494,
+     "e": 1.68
+    },
+    {
+     "w": "ayunar",
+     "s": 1.68,
+     "e": 2.19
+    },
+    {
+     "w": "por",
+     "s": 2.19,
+     "e": 2.376
+    },
+    {
+     "w": "tu",
+     "s": 2.376,
+     "e": 2.562
+    },
+    {
+     "w": "cuenta.",
+     "s": 2.562,
+     "e": 2.91
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "1 · EMBARAZO Y LACTANCIA",
+   "say": "Uno: embarazo o lactancia. Toca nutrir, no restringir.",
+   "show": "1: embarazo o lactancia. Toca nutrir, no restringir.",
+   "start": 3.11,
+   "end": 6.374,
+   "words": [
+    {
+     "w": "1:",
+     "s": 3.11,
+     "e": 3.476
+    },
+    {
+     "w": "embarazo",
+     "s": 3.476,
+     "e": 4.181
+    },
+    {
+     "w": "o",
+     "s": 4.181,
+     "e": 4.377
+    },
+    {
+     "w": "lactancia.",
+     "s": 4.377,
+     "e": 4.912
+    },
+    {
+     "w": "Toca",
+     "s": 4.912,
+     "e": 5.278
+    },
+    {
+     "w": "nutrir,",
+     "s": 5.278,
+     "e": 5.643
+    },
+    {
+     "w": "no",
+     "s": 5.643,
+     "e": 5.839
+    },
+    {
+     "w": "restringir.",
+     "s": 5.839,
+     "e": 6.374
+    }
+   ]
+  },
+  {
+   "vis": "dato",
+   "label": "MENORES DE",
+   "value": "18",
+   "unit": "AÑOS",
+   "say": "Dos: menores de dieciocho años. Todavía están creciendo.",
+   "show": "2: menores de 18 años. Todavía están creciendo.",
+   "start": 6.654,
+   "end": 9.793,
+   "words": [
+    {
+     "w": "2:",
+     "s": 6.654,
+     "e": 6.988
+    },
+    {
+     "w": "menores",
+     "s": 6.988,
+     "e": 7.478
+    },
+    {
+     "w": "de",
+     "s": 7.478,
+     "e": 7.657
+    },
+    {
+     "w": "18",
+     "s": 7.657,
+     "e": 8.146
+    },
+    {
+     "w": "años.",
+     "s": 8.146,
+     "e": 8.48
+    },
+    {
+     "w": "Todavía",
+     "s": 8.48,
+     "e": 8.97
+    },
+    {
+     "w": "están",
+     "s": 8.97,
+     "e": 9.304
+    },
+    {
+     "w": "creciendo.",
+     "s": 9.304,
+     "e": 9.793
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "!",
+   "text": "RIESGO DE RECAÍDA",
+   "color": "#ff6b57",
+   "say": "Tres: si tuviste un trastorno alimentario. Puede favorecer una recaída.",
+   "show": "3: si tuviste un trastorno alimentario. Puede favorecer una recaída.",
+   "start": 10.073,
+   "end": 14.064,
+   "words": [
+    {
+     "w": "3:",
+     "s": 10.073,
+     "e": 10.385
+    },
+    {
+     "w": "si",
+     "s": 10.385,
+     "e": 10.552
+    },
+    {
+     "w": "tuviste",
+     "s": 10.552,
+     "e": 11.009
+    },
+    {
+     "w": "un",
+     "s": 11.009,
+     "e": 11.176
+    },
+    {
+     "w": "trastorno",
+     "s": 11.176,
+     "e": 11.633
+    },
+    {
+     "w": "alimentario.",
+     "s": 11.633,
+     "e": 12.38
+    },
+    {
+     "w": "Puede",
+     "s": 12.38,
+     "e": 12.692
+    },
+    {
+     "w": "favorecer",
+     "s": 12.692,
+     "e": 13.295
+    },
+    {
+     "w": "una",
+     "s": 13.295,
+     "e": 13.606
+    },
+    {
+     "w": "recaída.",
+     "s": 13.606,
+     "e": 14.064
+    }
+   ]
+  },
+  {
+   "vis": "nivel",
+   "label": "AZÚCAR EN SANGRE",
+   "from": 0.75,
+   "to": 0.2,
+   "particles": "glucosa",
+   "say": "Cuatro: diabetes con insulina o algunas pastillas para el azúcar. Puede bajarte demasiado.",
+   "show": "4: diabetes con insulina o algunas pastillas para el azúcar. Puede bajarte demasiado.",
+   "start": 14.344,
+   "end": 19.531,
+   "words": [
+    {
+     "w": "4:",
+     "s": 14.344,
+     "e": 14.672
+    },
+    {
+     "w": "diabetes",
+     "s": 14.672,
+     "e": 15.153
+    },
+    {
+     "w": "con",
+     "s": 15.153,
+     "e": 15.329
+    },
+    {
+     "w": "insulina",
+     "s": 15.329,
+     "e": 15.963
+    },
+    {
+     "w": "o",
+     "s": 15.963,
+     "e": 16.139
+    },
+    {
+     "w": "algunas",
+     "s": 16.139,
+     "e": 16.62
+    },
+    {
+     "w": "pastillas",
+     "s": 16.62,
+     "e": 17.102
+    },
+    {
+     "w": "para",
+     "s": 17.102,
+     "e": 17.43
+    },
+    {
+     "w": "el",
+     "s": 17.43,
+     "e": 17.606
+    },
+    {
+     "w": "azúcar.",
+     "s": 17.606,
+     "e": 18.087
+    },
+    {
+     "w": "Puede",
+     "s": 18.087,
+     "e": 18.416
+    },
+    {
+     "w": "bajarte",
+     "s": 18.416,
+     "e": 18.897
+    },
+    {
+     "w": "demasiado.",
+     "s": 18.897,
+     "e": 19.531
+    }
+   ]
+  },
+  {
+   "vis": "barras",
+   "label": "MÚSCULO",
+   "from": 0.8,
+   "to": 0.5,
+   "color": "#ffc46b",
+   "say": "Cinco: bajo peso o fragilidad, sobre todo en mayores. Perder músculo es un riesgo.",
+   "show": "5: bajo peso o fragilidad, sobre todo en mayores. Perder músculo es un riesgo.",
+   "start": 19.811,
+   "end": 24.423,
+   "words": [
+    {
+     "w": "5:",
+     "s": 19.811,
+     "e": 20.141
+    },
+    {
+     "w": "bajo",
+     "s": 20.141,
+     "e": 20.47
+    },
+    {
+     "w": "peso",
+     "s": 20.47,
+     "e": 20.799
+    },
+    {
+     "w": "o",
+     "s": 20.799,
+     "e": 20.976
+    },
+    {
+     "w": "fragilidad,",
+     "s": 20.976,
+     "e": 21.611
+    },
+    {
+     "w": "sobre",
+     "s": 21.611,
+     "e": 21.941
+    },
+    {
+     "w": "todo",
+     "s": 21.941,
+     "e": 22.27
+    },
+    {
+     "w": "en",
+     "s": 22.27,
+     "e": 22.446
+    },
+    {
+     "w": "mayores.",
+     "s": 22.446,
+     "e": 22.929
+    },
+    {
+     "w": "Perder",
+     "s": 22.929,
+     "e": 23.258
+    },
+    {
+     "w": "músculo",
+     "s": 23.258,
+     "e": 23.741
+    },
+    {
+     "w": "es",
+     "s": 23.741,
+     "e": 23.917
+    },
+    {
+     "w": "un",
+     "s": 23.917,
+     "e": 24.093
+    },
+    {
+     "w": "riesgo.",
+     "s": 24.093,
+     "e": 24.423
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "El ayuno es para todos",
+   "say": "Mito: que el ayuno es para todos. Es una herramienta, no una obligación.",
+   "show": "Mito: que el ayuno es para todos. Es una herramienta, no una obligación.",
+   "start": 24.703,
+   "end": 28.417,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 24.703,
+     "e": 24.989
+    },
+    {
+     "w": "que",
+     "s": 24.989,
+     "e": 25.141
+    },
+    {
+     "w": "el",
+     "s": 25.141,
+     "e": 25.294
+    },
+    {
+     "w": "ayuno",
+     "s": 25.294,
+     "e": 25.713
+    },
+    {
+     "w": "es",
+     "s": 25.713,
+     "e": 25.866
+    },
+    {
+     "w": "para",
+     "s": 25.866,
+     "e": 26.151
+    },
+    {
+     "w": "todos.",
+     "s": 26.151,
+     "e": 26.437
+    },
+    {
+     "w": "Es",
+     "s": 26.437,
+     "e": 26.59
+    },
+    {
+     "w": "una",
+     "s": 26.59,
+     "e": 26.876
+    },
+    {
+     "w": "herramienta,",
+     "s": 26.876,
+     "e": 27.427
+    },
+    {
+     "w": "no",
+     "s": 27.427,
+     "e": 27.58
+    },
+    {
+     "w": "una",
+     "s": 27.58,
+     "e": 27.866
+    },
+    {
+     "w": "obligación.",
+     "s": 27.866,
+     "e": 28.417
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "POR TU CUENTA",
+    "text": "No"
+   },
+   "b": {
+    "title": "CON TU MÉDICO",
+    "text": "Se evalúa"
+   },
+   "say": "En estos casos, decídelo con tu médico. Y si tomas medicamentos diarios, consulta antes.",
+   "show": "En estos casos, decídelo con tu médico. Y si tomas medicamentos diarios, consulta antes.",
+   "start": 28.697,
+   "end": 33.882,
+   "words": [
+    {
+     "w": "En",
+     "s": 28.697,
+     "e": 28.883
+    },
+    {
+     "w": "estos",
+     "s": 28.883,
+     "e": 29.23
+    },
+    {
+     "w": "casos,",
+     "s": 29.23,
+     "e": 29.578
+    },
+    {
+     "w": "decídelo",
+     "s": 29.578,
+     "e": 30.248
+    },
+    {
+     "w": "con",
+     "s": 30.248,
+     "e": 30.434
+    },
+    {
+     "w": "tu",
+     "s": 30.434,
+     "e": 30.619
+    },
+    {
+     "w": "médico.",
+     "s": 30.619,
+     "e": 31.128
+    },
+    {
+     "w": "Y",
+     "s": 31.128,
+     "e": 31.314
+    },
+    {
+     "w": "si",
+     "s": 31.314,
+     "e": 31.5
+    },
+    {
+     "w": "tomas",
+     "s": 31.5,
+     "e": 31.847
+    },
+    {
+     "w": "medicamentos",
+     "s": 31.847,
+     "e": 32.679
+    },
+    {
+     "w": "diarios,",
+     "s": 32.679,
+     "e": 33.026
+    },
+    {
+     "w": "consulta",
+     "s": 33.026,
+     "e": 33.535
+    },
+    {
+     "w": "antes.",
+     "s": 33.535,
+     "e": 33.882
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "AYUNO Y COLESTEROL",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para ver el ayuno y el colesterol.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para ver el ayuno y el colesterol.",
+   "start": 34.162,
+   "end": 39.406,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 34.162,
+     "e": 34.61
+    },
+    {
+     "w": "tu",
+     "s": 34.61,
+     "e": 34.774
+    },
+    {
+     "w": "ventana",
+     "s": 34.774,
+     "e": 35.222
+    },
+    {
+     "w": "de",
+     "s": 35.222,
+     "e": 35.386
+    },
+    {
+     "w": "ayuno",
+     "s": 35.386,
+     "e": 35.834
+    },
+    {
+     "w": "en",
+     "s": 35.834,
+     "e": 35.998
+    },
+    {
+     "w": "el",
+     "s": 35.998,
+     "e": 36.162
+    },
+    {
+     "w": "link",
+     "s": 36.162,
+     "e": 36.325
+    },
+    {
+     "w": "de",
+     "s": 36.325,
+     "e": 36.489
+    },
+    {
+     "w": "mi",
+     "s": 36.489,
+     "e": 36.653
+    },
+    {
+     "w": "perfil.",
+     "s": 36.653,
+     "e": 36.959
+    },
+    {
+     "w": "Sígueme",
+     "s": 36.959,
+     "e": 37.407
+    },
+    {
+     "w": "para",
+     "s": 37.407,
+     "e": 37.713
+    },
+    {
+     "w": "ver",
+     "s": 37.713,
+     "e": 37.877
+    },
+    {
+     "w": "el",
+     "s": 37.877,
+     "e": 38.04
+    },
+    {
+     "w": "ayuno",
+     "s": 38.04,
+     "e": 38.489
+    },
+    {
+     "w": "y",
+     "s": 38.489,
+     "e": 38.652
+    },
+    {
+     "w": "el",
+     "s": 38.652,
+     "e": 38.816
+    },
+    {
+     "w": "colesterol.",
+     "s": 38.816,
+     "e": 39.406
+    }
+   ]
+  }
+ ],
+ "total": 40.8065,
+ "scene3d": "cell"
+}

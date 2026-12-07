@@ -1,0 +1,85 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO · SEGURIDAD",
+   "big": "5",
+   "sub": "CASOS DE CUIDADO",
+   "size": 330,
+   "pause": 0.2,
+   "say": "Cinco casos para no ayunar por tu cuenta.",
+   "show": "5 casos para no ayunar por tu cuenta."
+  },
+  {
+   "vis": "texto",
+   "label": "1 · EMBARAZO Y LACTANCIA",
+   "say": "Uno: embarazo o lactancia. Toca nutrir, no restringir.",
+   "show": "1: embarazo o lactancia. Toca nutrir, no restringir."
+  },
+  {
+   "vis": "dato",
+   "label": "MENORES DE",
+   "value": "18",
+   "unit": "AÑOS",
+   "say": "Dos: menores de dieciocho años. Todavía están creciendo.",
+   "show": "2: menores de 18 años. Todavía están creciendo."
+  },
+  {
+   "vis": "sello",
+   "mark": "!",
+   "text": "RIESGO DE RECAÍDA",
+   "color": "#ff6b57",
+   "say": "Tres: si tuviste un trastorno alimentario. Puede favorecer una recaída.",
+   "show": "3: si tuviste un trastorno alimentario. Puede favorecer una recaída."
+  },
+  {
+   "vis": "nivel",
+   "label": "AZÚCAR EN SANGRE",
+   "from": 0.75,
+   "to": 0.2,
+   "particles": "glucosa",
+   "say": "Cuatro: diabetes con insulina o algunas pastillas para el azúcar. Puede bajarte demasiado.",
+   "show": "4: diabetes con insulina o algunas pastillas para el azúcar. Puede bajarte demasiado."
+  },
+  {
+   "vis": "barras",
+   "label": "MÚSCULO",
+   "from": 0.8,
+   "to": 0.5,
+   "color": "#ffc46b",
+   "say": "Cinco: bajo peso o fragilidad, sobre todo en mayores. Perder músculo es un riesgo.",
+   "show": "5: bajo peso o fragilidad, sobre todo en mayores. Perder músculo es un riesgo."
+  },
+  {
+   "vis": "mito",
+   "text": "El ayuno es para todos",
+   "say": "Mito: que el ayuno es para todos. Es una herramienta, no una obligación.",
+   "show": "Mito: que el ayuno es para todos. Es una herramienta, no una obligación."
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "POR TU CUENTA",
+    "text": "No"
+   },
+   "b": {
+    "title": "CON TU MÉDICO",
+    "text": "Se evalúa"
+   },
+   "say": "En estos casos, decídelo con tu médico. Y si tomas medicamentos diarios, consulta antes.",
+   "show": "En estos casos, decídelo con tu médico. Y si tomas medicamentos diarios, consulta antes."
+  },
+  {
+   "vis": "cierre",
+   "next": "AYUNO Y COLESTEROL",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para ver el ayuno y el colesterol.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para ver el ayuno y el colesterol."
+  }
+ ],
+ "description": "Quién NO debe ayunar por su cuenta: 5 casos 👇\n\n⚠️ 1. Embarazo o lactancia: es momento de nutrir, no de restringir.\n⚠️ 2. Menores de 18 años: todavía están creciendo.\n⚠️ 3. Si has tenido un trastorno de la conducta alimentaria: el ayuno puede favorecer una recaída.\n⚠️ 4. Diabetes con insulina o algunas pastillas para el azúcar: riesgo de que el azúcar baje demasiado (hipoglucemia).\n⚠️ 5. Bajo peso o fragilidad, sobre todo en mayores: perder músculo es un riesgo.\n❌ Mito: \"el ayuno es para todos\". Es una herramienta, no una obligación.\n→ En estos casos, la decisión se toma con tu médico. Y si tomas medicamentos a diario, consulta antes de empezar.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Conocías estos 5 casos? ¿Cuál te sorprendió? Te leo en comentarios.\n\nPróximo video: AYUNO Y COLESTEROL\n\n#ayuno #ayunointermitente #quiennodebeayunar #salud #medicina #diabetes #nutricion #bienestar #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "Quién NO debe ayunar por su cuenta: 5 casos 👇\n\n⚠️ 1. Embarazo o lactancia: es momento de nutrir, no de restringir.\n⚠️ 2. Menores de 18 años: todavía están creciendo.\n⚠️ 3. Si has tenido un trastorno de la conducta alimentaria: el ayuno puede favorecer una recaída.\n⚠️ 4. Diabetes con insulina o algunas pastillas para el azúcar: riesgo de que el azúcar baje demasiado (hipoglucemia).\n⚠️ 5. Bajo peso o fragilidad, sobre todo en mayores: perder músculo es un riesgo.\n❌ Mito: \"el ayuno es para todos\". Es una herramienta, no una obligación.\n→ En estos casos, la decisión se toma con tu médico. Y si tomas medicamentos a diario, consulta antes de empezar.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Conocías estos 5 casos? ¿Cuál te sorprendió? Te leo en comentarios.\n\nPróximo video: AYUNO Y COLESTEROL\n\n#ayuno #ayunointermitente #salud #medicina #dosisdeciencia"
+}

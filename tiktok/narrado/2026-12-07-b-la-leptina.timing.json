@@ -1,0 +1,671 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "HORMONAS · LEPTINA",
+   "big": "5kg",
+   "sub": "¿POR QUÉ MÁS HAMBRE?",
+   "pause": 0.2,
+   "say": "Bajas cinco kilos y te da más hambre.",
+   "show": "Bajas 5 kilos y te da más hambre.",
+   "start": 0.45,
+   "end": 2.737,
+   "words": [
+    {
+     "w": "Bajas",
+     "s": 0.45,
+     "e": 0.822
+    },
+    {
+     "w": "5",
+     "s": 0.822,
+     "e": 1.195
+    },
+    {
+     "w": "kilos",
+     "s": 1.195,
+     "e": 1.567
+    },
+    {
+     "w": "y",
+     "s": 1.567,
+     "e": 1.767
+    },
+    {
+     "w": "te",
+     "s": 1.767,
+     "e": 1.966
+    },
+    {
+     "w": "da",
+     "s": 1.966,
+     "e": 2.165
+    },
+    {
+     "w": "más",
+     "s": 2.165,
+     "e": 2.364
+    },
+    {
+     "w": "hambre.",
+     "s": 2.364,
+     "e": 2.737
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "LA LEPTINA",
+   "say": "Parte de la respuesta es la leptina, una hormona que fabrica tu grasa.",
+   "show": "Parte de la respuesta es la leptina, una hormona que fabrica tu grasa.",
+   "start": 2.937,
+   "end": 6.951,
+   "words": [
+    {
+     "w": "Parte",
+     "s": 2.937,
+     "e": 3.269
+    },
+    {
+     "w": "de",
+     "s": 3.269,
+     "e": 3.447
+    },
+    {
+     "w": "la",
+     "s": 3.447,
+     "e": 3.625
+    },
+    {
+     "w": "respuesta",
+     "s": 3.625,
+     "e": 4.112
+    },
+    {
+     "w": "es",
+     "s": 4.112,
+     "e": 4.29
+    },
+    {
+     "w": "la",
+     "s": 4.29,
+     "e": 4.468
+    },
+    {
+     "w": "leptina,",
+     "s": 4.468,
+     "e": 4.955
+    },
+    {
+     "w": "una",
+     "s": 4.955,
+     "e": 5.288
+    },
+    {
+     "w": "hormona",
+     "s": 5.288,
+     "e": 5.775
+    },
+    {
+     "w": "que",
+     "s": 5.775,
+     "e": 5.953
+    },
+    {
+     "w": "fabrica",
+     "s": 5.953,
+     "e": 6.44
+    },
+    {
+     "w": "tu",
+     "s": 6.44,
+     "e": 6.618
+    },
+    {
+     "w": "grasa.",
+     "s": 6.618,
+     "e": 6.951
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "MÁS GRASA",
+    "text": "Más leptina"
+   },
+   "b": {
+    "title": "MENOS GRASA",
+    "text": "Menos leptina"
+   },
+   "say": "Le dice a tu cerebro cuánta reserva tienes.",
+   "show": "Le dice a tu cerebro cuánta reserva tienes.",
+   "start": 7.231,
+   "end": 9.793,
+   "words": [
+    {
+     "w": "Le",
+     "s": 7.231,
+     "e": 7.413
+    },
+    {
+     "w": "dice",
+     "s": 7.413,
+     "e": 7.753
+    },
+    {
+     "w": "a",
+     "s": 7.753,
+     "e": 7.935
+    },
+    {
+     "w": "tu",
+     "s": 7.935,
+     "e": 8.117
+    },
+    {
+     "w": "cerebro",
+     "s": 8.117,
+     "e": 8.615
+    },
+    {
+     "w": "cuánta",
+     "s": 8.615,
+     "e": 8.955
+    },
+    {
+     "w": "reserva",
+     "s": 8.955,
+     "e": 9.453
+    },
+    {
+     "w": "tienes.",
+     "s": 9.453,
+     "e": 9.793
+    }
+   ]
+  },
+  {
+   "vis": "nivel",
+   "label": "LEPTINA",
+   "from": 0.85,
+   "to": 0.35,
+   "say": "Al comer menos, la leptina baja, incluso antes que la grasa, y sube el hambre.",
+   "show": "Al comer menos, la leptina baja, incluso antes que la grasa, y sube el hambre.",
+   "start": 10.073,
+   "end": 14.361,
+   "words": [
+    {
+     "w": "Al",
+     "s": 10.073,
+     "e": 10.248
+    },
+    {
+     "w": "comer",
+     "s": 10.248,
+     "e": 10.574
+    },
+    {
+     "w": "menos,",
+     "s": 10.574,
+     "e": 10.9
+    },
+    {
+     "w": "la",
+     "s": 10.9,
+     "e": 11.075
+    },
+    {
+     "w": "leptina",
+     "s": 11.075,
+     "e": 11.553
+    },
+    {
+     "w": "baja,",
+     "s": 11.553,
+     "e": 11.879
+    },
+    {
+     "w": "incluso",
+     "s": 11.879,
+     "e": 12.358
+    },
+    {
+     "w": "antes",
+     "s": 12.358,
+     "e": 12.684
+    },
+    {
+     "w": "que",
+     "s": 12.684,
+     "e": 12.859
+    },
+    {
+     "w": "la",
+     "s": 12.859,
+     "e": 13.033
+    },
+    {
+     "w": "grasa,",
+     "s": 13.033,
+     "e": 13.36
+    },
+    {
+     "w": "y",
+     "s": 13.36,
+     "e": 13.534
+    },
+    {
+     "w": "sube",
+     "s": 13.534,
+     "e": 13.86
+    },
+    {
+     "w": "el",
+     "s": 13.86,
+     "e": 14.035
+    },
+    {
+     "w": "hambre.",
+     "s": 14.035,
+     "e": 14.361
+    }
+   ]
+  },
+  {
+   "vis": "barras",
+   "label": "LEPTINA EN OBESIDAD",
+   "from": 0.3,
+   "to": 0.9,
+   "color": "#ffc46b",
+   "say": "En la obesidad hay mucha leptina, pero el cerebro parece responder menos.",
+   "show": "En la obesidad hay mucha leptina, pero el cerebro parece responder menos.",
+   "start": 14.641,
+   "end": 18.72,
+   "words": [
+    {
+     "w": "En",
+     "s": 14.641,
+     "e": 14.81
+    },
+    {
+     "w": "la",
+     "s": 14.81,
+     "e": 14.979
+    },
+    {
+     "w": "obesidad",
+     "s": 14.979,
+     "e": 15.588
+    },
+    {
+     "w": "hay",
+     "s": 15.588,
+     "e": 15.756
+    },
+    {
+     "w": "mucha",
+     "s": 15.756,
+     "e": 16.072
+    },
+    {
+     "w": "leptina,",
+     "s": 16.072,
+     "e": 16.534
+    },
+    {
+     "w": "pero",
+     "s": 16.534,
+     "e": 16.849
+    },
+    {
+     "w": "el",
+     "s": 16.849,
+     "e": 17.018
+    },
+    {
+     "w": "cerebro",
+     "s": 17.018,
+     "e": 17.48
+    },
+    {
+     "w": "parece",
+     "s": 17.48,
+     "e": 17.942
+    },
+    {
+     "w": "responder",
+     "s": 17.942,
+     "e": 18.405
+    },
+    {
+     "w": "menos.",
+     "s": 18.405,
+     "e": 18.72
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "say": "¿Dormir poco la baja? Algunos estudios lo vieron, otros no. Zona gris.",
+   "show": "¿Dormir poco la baja? Algunos estudios lo vieron, otros no. Zona gris.",
+   "start": 19.0,
+   "end": 22.865,
+   "words": [
+    {
+     "w": "¿Dormir",
+     "s": 19.0,
+     "e": 19.349
+    },
+    {
+     "w": "poco",
+     "s": 19.349,
+     "e": 19.698
+    },
+    {
+     "w": "la",
+     "s": 19.698,
+     "e": 19.885
+    },
+    {
+     "w": "baja?",
+     "s": 19.885,
+     "e": 20.234
+    },
+    {
+     "w": "Algunos",
+     "s": 20.234,
+     "e": 20.746
+    },
+    {
+     "w": "estudios",
+     "s": 20.746,
+     "e": 21.258
+    },
+    {
+     "w": "lo",
+     "s": 21.258,
+     "e": 21.444
+    },
+    {
+     "w": "vieron,",
+     "s": 21.444,
+     "e": 21.794
+    },
+    {
+     "w": "otros",
+     "s": 21.794,
+     "e": 22.143
+    },
+    {
+     "w": "no.",
+     "s": 22.143,
+     "e": 22.329
+    },
+    {
+     "w": "Zona",
+     "s": 22.329,
+     "e": 22.679
+    },
+    {
+     "w": "gris.",
+     "s": 22.679,
+     "e": 22.865
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "Una dieta resetea la leptina",
+   "say": "Mito: una dieta especial que resetea la leptina. No hay pruebas.",
+   "show": "Mito: una dieta especial que resetea la leptina. No hay pruebas.",
+   "start": 23.145,
+   "end": 26.755,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 23.145,
+     "e": 23.488
+    },
+    {
+     "w": "una",
+     "s": 23.488,
+     "e": 23.831
+    },
+    {
+     "w": "dieta",
+     "s": 23.831,
+     "e": 24.173
+    },
+    {
+     "w": "especial",
+     "s": 24.173,
+     "e": 24.675
+    },
+    {
+     "w": "que",
+     "s": 24.675,
+     "e": 24.858
+    },
+    {
+     "w": "resetea",
+     "s": 24.858,
+     "e": 25.36
+    },
+    {
+     "w": "la",
+     "s": 25.36,
+     "e": 25.544
+    },
+    {
+     "w": "leptina.",
+     "s": 25.544,
+     "e": 26.046
+    },
+    {
+     "w": "No",
+     "s": 26.046,
+     "e": 26.229
+    },
+    {
+     "w": "hay",
+     "s": 26.229,
+     "e": 26.412
+    },
+    {
+     "w": "pruebas.",
+     "s": 26.412,
+     "e": 26.755
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "LO QUE SÍ AYUDA",
+   "items": [
+    "Dormir 7 h o más",
+    "Proteína en cada comida",
+    "Fibra"
+   ],
+   "icon": "✓",
+   "color": "#73eff7",
+   "say": "Lo que sí ayuda: dormir siete horas o más, proteína en cada comida, y fibra.",
+   "show": "Lo que sí ayuda: dormir 7 horas o más, proteína en cada comida, y fibra.",
+   "start": 27.035,
+   "end": 31.263,
+   "words": [
+    {
+     "w": "Lo",
+     "s": 27.035,
+     "e": 27.207
+    },
+    {
+     "w": "que",
+     "s": 27.207,
+     "e": 27.379
+    },
+    {
+     "w": "sí",
+     "s": 27.379,
+     "e": 27.551
+    },
+    {
+     "w": "ayuda:",
+     "s": 27.551,
+     "e": 28.023
+    },
+    {
+     "w": "dormir",
+     "s": 28.023,
+     "e": 28.344
+    },
+    {
+     "w": "7",
+     "s": 28.344,
+     "e": 28.666
+    },
+    {
+     "w": "horas",
+     "s": 28.666,
+     "e": 28.988
+    },
+    {
+     "w": "o",
+     "s": 28.988,
+     "e": 29.16
+    },
+    {
+     "w": "más,",
+     "s": 29.16,
+     "e": 29.332
+    },
+    {
+     "w": "proteína",
+     "s": 29.332,
+     "e": 29.804
+    },
+    {
+     "w": "en",
+     "s": 29.804,
+     "e": 29.976
+    },
+    {
+     "w": "cada",
+     "s": 29.976,
+     "e": 30.298
+    },
+    {
+     "w": "comida,",
+     "s": 30.298,
+     "e": 30.769
+    },
+    {
+     "w": "y",
+     "s": 30.769,
+     "e": 30.941
+    },
+    {
+     "w": "fibra.",
+     "s": 30.941,
+     "e": 31.263
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "LA TIROIDES",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para entender la tiroides.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para entender la tiroides.",
+   "start": 31.543,
+   "end": 36.155,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 31.543,
+     "e": 31.991
+    },
+    {
+     "w": "tu",
+     "s": 31.991,
+     "e": 32.155
+    },
+    {
+     "w": "ventana",
+     "s": 32.155,
+     "e": 32.603
+    },
+    {
+     "w": "de",
+     "s": 32.603,
+     "e": 32.767
+    },
+    {
+     "w": "ayuno",
+     "s": 32.767,
+     "e": 33.215
+    },
+    {
+     "w": "en",
+     "s": 33.215,
+     "e": 33.379
+    },
+    {
+     "w": "el",
+     "s": 33.379,
+     "e": 33.543
+    },
+    {
+     "w": "link",
+     "s": 33.543,
+     "e": 33.707
+    },
+    {
+     "w": "de",
+     "s": 33.707,
+     "e": 33.87
+    },
+    {
+     "w": "mi",
+     "s": 33.87,
+     "e": 34.034
+    },
+    {
+     "w": "perfil.",
+     "s": 34.034,
+     "e": 34.34
+    },
+    {
+     "w": "Sígueme",
+     "s": 34.34,
+     "e": 34.788
+    },
+    {
+     "w": "para",
+     "s": 34.788,
+     "e": 35.094
+    },
+    {
+     "w": "entender",
+     "s": 35.094,
+     "e": 35.543
+    },
+    {
+     "w": "la",
+     "s": 35.543,
+     "e": 35.707
+    },
+    {
+     "w": "tiroides.",
+     "s": 35.707,
+     "e": 36.155
+    }
+   ]
+  }
+ ],
+ "total": 37.55495833333333,
+ "scene3d": "molecule"
+}
