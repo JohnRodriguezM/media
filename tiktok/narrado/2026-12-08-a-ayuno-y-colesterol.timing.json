@@ -1,0 +1,616 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO · COLESTEROL",
+   "big": "16h",
+   "sub": "¿Y TU COLESTEROL?",
+   "pause": 0.2,
+   "say": "Ayunas dieciséis horas. ¿Y tu colesterol?",
+   "show": "Ayunas 16 horas. ¿Y tu colesterol?",
+   "start": 0.45,
+   "end": 2.846,
+   "words": [
+    {
+     "w": "Ayunas",
+     "s": 0.45,
+     "e": 0.957
+    },
+    {
+     "w": "16",
+     "s": 0.957,
+     "e": 1.463
+    },
+    {
+     "w": "horas.",
+     "s": 1.463,
+     "e": 1.809
+    },
+    {
+     "w": "¿Y",
+     "s": 1.809,
+     "e": 1.994
+    },
+    {
+     "w": "tu",
+     "s": 1.994,
+     "e": 2.179
+    },
+    {
+     "w": "colesterol?",
+     "s": 2.179,
+     "e": 2.846
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "LDL Y TRIGLICÉRIDOS",
+   "say": "Mira dos números de tu examen: LDL y triglicéridos.",
+   "show": "Mira dos números de tu examen: LDL y triglicéridos.",
+   "start": 3.046,
+   "end": 6.4,
+   "words": [
+    {
+     "w": "Mira",
+     "s": 3.046,
+     "e": 3.419
+    },
+    {
+     "w": "dos",
+     "s": 3.419,
+     "e": 3.618
+    },
+    {
+     "w": "números",
+     "s": 3.618,
+     "e": 4.164
+    },
+    {
+     "w": "de",
+     "s": 4.164,
+     "e": 4.363
+    },
+    {
+     "w": "tu",
+     "s": 4.363,
+     "e": 4.563
+    },
+    {
+     "w": "examen:",
+     "s": 4.563,
+     "e": 5.109
+    },
+    {
+     "w": "LDL",
+     "s": 5.109,
+     "e": 5.308
+    },
+    {
+     "w": "y",
+     "s": 5.308,
+     "e": 5.507
+    },
+    {
+     "w": "triglicéridos.",
+     "s": 5.507,
+     "e": 6.4
+    }
+   ]
+  },
+  {
+   "vis": "barras",
+   "label": "LDL",
+   "from": 0.62,
+   "to": 0.56,
+   "color": "#ffc46b",
+   "say": "En la mayoría de estudios, el ayuno cambia poco el LDL.",
+   "show": "En la mayoría de estudios, el ayuno cambia poco el LDL.",
+   "start": 6.68,
+   "end": 9.884,
+   "words": [
+    {
+     "w": "En",
+     "s": 6.68,
+     "e": 6.858
+    },
+    {
+     "w": "la",
+     "s": 6.858,
+     "e": 7.037
+    },
+    {
+     "w": "mayoría",
+     "s": 7.037,
+     "e": 7.525
+    },
+    {
+     "w": "de",
+     "s": 7.525,
+     "e": 7.704
+    },
+    {
+     "w": "estudios,",
+     "s": 7.704,
+     "e": 8.192
+    },
+    {
+     "w": "el",
+     "s": 8.192,
+     "e": 8.371
+    },
+    {
+     "w": "ayuno",
+     "s": 8.371,
+     "e": 8.86
+    },
+    {
+     "w": "cambia",
+     "s": 8.86,
+     "e": 9.193
+    },
+    {
+     "w": "poco",
+     "s": 9.193,
+     "e": 9.527
+    },
+    {
+     "w": "el",
+     "s": 9.527,
+     "e": 9.705
+    },
+    {
+     "w": "LDL.",
+     "s": 9.705,
+     "e": 9.884
+    }
+   ]
+  },
+  {
+   "vis": "nivel",
+   "label": "TRIGLICÉRIDOS",
+   "from": 0.8,
+   "to": 0.5,
+   "say": "Los triglicéridos suelen mejorar más, sobre todo si bajas de peso.",
+   "show": "Los triglicéridos suelen mejorar más, sobre todo si bajas de peso.",
+   "start": 10.164,
+   "end": 13.837,
+   "words": [
+    {
+     "w": "Los",
+     "s": 10.164,
+     "e": 10.342
+    },
+    {
+     "w": "triglicéridos",
+     "s": 10.342,
+     "e": 11.142
+    },
+    {
+     "w": "suelen",
+     "s": 11.142,
+     "e": 11.476
+    },
+    {
+     "w": "mejorar",
+     "s": 11.476,
+     "e": 11.965
+    },
+    {
+     "w": "más,",
+     "s": 11.965,
+     "e": 12.144
+    },
+    {
+     "w": "sobre",
+     "s": 12.144,
+     "e": 12.478
+    },
+    {
+     "w": "todo",
+     "s": 12.478,
+     "e": 12.812
+    },
+    {
+     "w": "si",
+     "s": 12.812,
+     "e": 12.991
+    },
+    {
+     "w": "bajas",
+     "s": 12.991,
+     "e": 13.324
+    },
+    {
+     "w": "de",
+     "s": 13.324,
+     "e": 13.503
+    },
+    {
+     "w": "peso.",
+     "s": 13.503,
+     "e": 13.837
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "MEJOR",
+    "text": "Legumbres, pescado"
+   },
+   "b": {
+    "title": "CUIDADO",
+    "text": "Fritos, embutidos"
+   },
+   "say": "Y cuenta lo que comes: muchos fritos y embutidos suben el LDL.",
+   "show": "Y cuenta lo que comes: muchos fritos y embutidos suben el LDL.",
+   "start": 14.117,
+   "end": 17.814,
+   "words": [
+    {
+     "w": "Y",
+     "s": 14.117,
+     "e": 14.312
+    },
+    {
+     "w": "cuenta",
+     "s": 14.312,
+     "e": 14.677
+    },
+    {
+     "w": "lo",
+     "s": 14.677,
+     "e": 14.872
+    },
+    {
+     "w": "que",
+     "s": 14.872,
+     "e": 15.067
+    },
+    {
+     "w": "comes:",
+     "s": 15.067,
+     "e": 15.431
+    },
+    {
+     "w": "muchos",
+     "s": 15.431,
+     "e": 15.796
+    },
+    {
+     "w": "fritos",
+     "s": 15.796,
+     "e": 16.161
+    },
+    {
+     "w": "y",
+     "s": 16.161,
+     "e": 16.356
+    },
+    {
+     "w": "embutidos",
+     "s": 16.356,
+     "e": 17.06
+    },
+    {
+     "w": "suben",
+     "s": 17.06,
+     "e": 17.424
+    },
+    {
+     "w": "el",
+     "s": 17.424,
+     "e": 17.619
+    },
+    {
+     "w": "LDL.",
+     "s": 17.619,
+     "e": 17.814
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "say": "¿Mejor que solo comer menos? Hasta ahora, parecido. Zona gris.",
+   "show": "¿Mejor que solo comer menos? Hasta ahora, parecido. Zona gris.",
+   "start": 18.094,
+   "end": 21.633,
+   "words": [
+    {
+     "w": "¿Mejor",
+     "s": 18.094,
+     "e": 18.433
+    },
+    {
+     "w": "que",
+     "s": 18.433,
+     "e": 18.613
+    },
+    {
+     "w": "solo",
+     "s": 18.613,
+     "e": 18.952
+    },
+    {
+     "w": "comer",
+     "s": 18.952,
+     "e": 19.29
+    },
+    {
+     "w": "menos?",
+     "s": 19.29,
+     "e": 19.628
+    },
+    {
+     "w": "Hasta",
+     "s": 19.628,
+     "e": 19.966
+    },
+    {
+     "w": "ahora,",
+     "s": 19.966,
+     "e": 20.462
+    },
+    {
+     "w": "parecido.",
+     "s": 20.462,
+     "e": 21.114
+    },
+    {
+     "w": "Zona",
+     "s": 21.114,
+     "e": 21.452
+    },
+    {
+     "w": "gris.",
+     "s": 21.452,
+     "e": 21.633
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "El ayuno reemplaza tus pastillas",
+   "say": "Mito: el ayuno reemplaza tus pastillas. No las dejes sin tu médico.",
+   "show": "Mito: el ayuno reemplaza tus pastillas. No las dejes sin tu médico.",
+   "start": 21.913,
+   "end": 25.843,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 21.913,
+     "e": 22.268
+    },
+    {
+     "w": "el",
+     "s": 22.268,
+     "e": 22.458
+    },
+    {
+     "w": "ayuno",
+     "s": 22.458,
+     "e": 22.978
+    },
+    {
+     "w": "reemplaza",
+     "s": 22.978,
+     "e": 23.498
+    },
+    {
+     "w": "tus",
+     "s": 23.498,
+     "e": 23.688
+    },
+    {
+     "w": "pastillas.",
+     "s": 23.688,
+     "e": 24.208
+    },
+    {
+     "w": "No",
+     "s": 24.208,
+     "e": 24.398
+    },
+    {
+     "w": "las",
+     "s": 24.398,
+     "e": 24.588
+    },
+    {
+     "w": "dejes",
+     "s": 24.588,
+     "e": 24.943
+    },
+    {
+     "w": "sin",
+     "s": 24.943,
+     "e": 25.133
+    },
+    {
+     "w": "tu",
+     "s": 25.133,
+     "e": 25.323
+    },
+    {
+     "w": "médico.",
+     "s": 25.323,
+     "e": 25.843
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA ANTES SI",
+   "items": [
+    "Diabetes con medicamentos",
+    "Embarazo o lactancia",
+    "Trastorno alimentario"
+   ],
+   "icon": "!",
+   "color": "#ffc46b",
+   "say": "Consulta antes si tienes diabetes con medicamentos, embarazo o un trastorno alimentario.",
+   "show": "Consulta antes si tienes diabetes con medicamentos, embarazo o un trastorno alimentario.",
+   "start": 26.123,
+   "end": 31.307,
+   "words": [
+    {
+     "w": "Consulta",
+     "s": 26.123,
+     "e": 26.62
+    },
+    {
+     "w": "antes",
+     "s": 26.62,
+     "e": 26.96
+    },
+    {
+     "w": "si",
+     "s": 26.96,
+     "e": 27.142
+    },
+    {
+     "w": "tienes",
+     "s": 27.142,
+     "e": 27.482
+    },
+    {
+     "w": "diabetes",
+     "s": 27.482,
+     "e": 27.98
+    },
+    {
+     "w": "con",
+     "s": 27.98,
+     "e": 28.162
+    },
+    {
+     "w": "medicamentos,",
+     "s": 28.162,
+     "e": 28.976
+    },
+    {
+     "w": "embarazo",
+     "s": 28.976,
+     "e": 29.631
+    },
+    {
+     "w": "o",
+     "s": 29.631,
+     "e": 29.813
+    },
+    {
+     "w": "un",
+     "s": 29.813,
+     "e": 29.995
+    },
+    {
+     "w": "trastorno",
+     "s": 29.995,
+     "e": 30.493
+    },
+    {
+     "w": "alimentario.",
+     "s": 30.493,
+     "e": 31.307
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "AYUNO Y SUEÑO",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para ayuno y sueño.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para ayuno y sueño.",
+   "start": 31.587,
+   "end": 35.943,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 31.587,
+     "e": 32.024
+    },
+    {
+     "w": "tu",
+     "s": 32.024,
+     "e": 32.183
+    },
+    {
+     "w": "ventana",
+     "s": 32.183,
+     "e": 32.62
+    },
+    {
+     "w": "de",
+     "s": 32.62,
+     "e": 32.78
+    },
+    {
+     "w": "ayuno",
+     "s": 32.78,
+     "e": 33.217
+    },
+    {
+     "w": "en",
+     "s": 33.217,
+     "e": 33.376
+    },
+    {
+     "w": "el",
+     "s": 33.376,
+     "e": 33.536
+    },
+    {
+     "w": "link",
+     "s": 33.536,
+     "e": 33.695
+    },
+    {
+     "w": "de",
+     "s": 33.695,
+     "e": 33.855
+    },
+    {
+     "w": "mi",
+     "s": 33.855,
+     "e": 34.015
+    },
+    {
+     "w": "perfil.",
+     "s": 34.015,
+     "e": 34.313
+    },
+    {
+     "w": "Sígueme",
+     "s": 34.313,
+     "e": 34.75
+    },
+    {
+     "w": "para",
+     "s": 34.75,
+     "e": 35.048
+    },
+    {
+     "w": "ayuno",
+     "s": 35.048,
+     "e": 35.485
+    },
+    {
+     "w": "y",
+     "s": 35.485,
+     "e": 35.645
+    },
+    {
+     "w": "sueño.",
+     "s": 35.645,
+     "e": 35.943
+    }
+   ]
+  }
+ ],
+ "total": 37.342875,
+ "scene3d": "cell"
+}

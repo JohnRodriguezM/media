@@ -1,0 +1,88 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO · COLESTEROL",
+   "big": "16h",
+   "sub": "¿Y TU COLESTEROL?",
+   "pause": 0.2,
+   "say": "Ayunas dieciséis horas. ¿Y tu colesterol?",
+   "show": "Ayunas 16 horas. ¿Y tu colesterol?"
+  },
+  {
+   "vis": "texto",
+   "label": "LDL Y TRIGLICÉRIDOS",
+   "say": "Mira dos números de tu examen: LDL y triglicéridos.",
+   "show": "Mira dos números de tu examen: LDL y triglicéridos."
+  },
+  {
+   "vis": "barras",
+   "label": "LDL",
+   "from": 0.62,
+   "to": 0.56,
+   "color": "#ffc46b",
+   "say": "En la mayoría de estudios, el ayuno cambia poco el LDL.",
+   "show": "En la mayoría de estudios, el ayuno cambia poco el LDL."
+  },
+  {
+   "vis": "nivel",
+   "label": "TRIGLICÉRIDOS",
+   "from": 0.8,
+   "to": 0.5,
+   "say": "Los triglicéridos suelen mejorar más, sobre todo si bajas de peso.",
+   "show": "Los triglicéridos suelen mejorar más, sobre todo si bajas de peso."
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "MEJOR",
+    "text": "Legumbres, pescado"
+   },
+   "b": {
+    "title": "CUIDADO",
+    "text": "Fritos, embutidos"
+   },
+   "say": "Y cuenta lo que comes: muchos fritos y embutidos suben el LDL.",
+   "show": "Y cuenta lo que comes: muchos fritos y embutidos suben el LDL."
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "say": "¿Mejor que solo comer menos? Hasta ahora, parecido. Zona gris.",
+   "show": "¿Mejor que solo comer menos? Hasta ahora, parecido. Zona gris."
+  },
+  {
+   "vis": "mito",
+   "text": "El ayuno reemplaza tus pastillas",
+   "say": "Mito: el ayuno reemplaza tus pastillas. No las dejes sin tu médico.",
+   "show": "Mito: el ayuno reemplaza tus pastillas. No las dejes sin tu médico."
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA ANTES SI",
+   "items": [
+    "Diabetes con medicamentos",
+    "Embarazo o lactancia",
+    "Trastorno alimentario"
+   ],
+   "icon": "!",
+   "color": "#ffc46b",
+   "say": "Consulta antes si tienes diabetes con medicamentos, embarazo o un trastorno alimentario.",
+   "show": "Consulta antes si tienes diabetes con medicamentos, embarazo o un trastorno alimentario."
+  },
+  {
+   "vis": "cierre",
+   "next": "AYUNO Y SUEÑO",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para ayuno y sueño.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para ayuno y sueño."
+  }
+ ],
+ "description": "¿El ayuno intermitente baja el colesterol? Lo que dicen los estudios 👇\n\n→ En la mayoría de estudios, el ayuno intermitente cambia poco el colesterol LDL (\"malo\").\n→ Los triglicéridos suelen mejorar más, sobre todo cuando bajas de peso.\n→ Cuenta lo que comes en tu ventana: muchos fritos y embutidos (grasa saturada) suben el LDL. Mejor legumbres, pescado, frutas y verduras.\n⚠️ ¿El ayuno es mejor que simplemente comer menos? Hasta ahora los resultados son parecidos: zona gris.\n❌ Mito: \"el ayuno reemplaza las pastillas del colesterol\". Nunca las dejes sin hablar con tu médico.\n⚠️ Consulta antes de ayunar si tienes diabetes con medicamentos, embarazo o lactancia, o antecedente de trastorno alimentario.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Te has medido el colesterol desde que empezaste a ayunar? Te leo en comentarios.\n\nPróximo video: AYUNO Y SUEÑO\n\n#ayunointermitente #colesterol #trigliceridos #ayuno #saludcardiovascular #salud #medicina #nutricion #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "¿El ayuno intermitente baja el colesterol? Lo que dicen los estudios 👇\n\n→ En la mayoría de estudios, el ayuno intermitente cambia poco el colesterol LDL (\"malo\").\n→ Los triglicéridos suelen mejorar más, sobre todo cuando bajas de peso.\n→ Cuenta lo que comes en tu ventana: muchos fritos y embutidos (grasa saturada) suben el LDL. Mejor legumbres, pescado, frutas y verduras.\n⚠️ ¿El ayuno es mejor que simplemente comer menos? Hasta ahora los resultados son parecidos: zona gris.\n❌ Mito: \"el ayuno reemplaza las pastillas del colesterol\". Nunca las dejes sin hablar con tu médico.\n⚠️ Consulta antes de ayunar si tienes diabetes con medicamentos, embarazo o lactancia, o antecedente de trastorno alimentario.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Te has medido el colesterol desde que empezaste a ayunar? Te leo en comentarios.\n\nPróximo video: AYUNO Y SUEÑO\n\n#ayunointermitente #colesterol #ayuno #salud #dosisdeciencia"
+}

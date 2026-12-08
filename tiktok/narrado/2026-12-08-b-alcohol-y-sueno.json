@@ -1,0 +1,86 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "molecule",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "SUEÑO · ALCOHOL",
+   "big": "2",
+   "sub": "COPAS ANTES DE DORMIR",
+   "pause": 0.2,
+   "say": "Dos copas antes de dormir.",
+   "show": "2 copas antes de dormir."
+  },
+  {
+   "vis": "texto",
+   "label": "TE DUERMES RÁPIDO",
+   "say": "Te duermes más rápido, sí. Pero el sueño cambia.",
+   "show": "Te duermes más rápido, sí. Pero el sueño cambia."
+  },
+  {
+   "vis": "barras",
+   "label": "SUEÑO REM",
+   "from": 0.8,
+   "to": 0.45,
+   "color": "#b48cff",
+   "say": "En la primera mitad de la noche, el alcohol reduce el sueño REM.",
+   "show": "En la primera mitad de la noche, el alcohol reduce el sueño REM."
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "1ª MITAD",
+    "text": "Sueño pesado"
+   },
+   "b": {
+    "title": "2ª MITAD",
+    "text": "Más despertares"
+   },
+   "say": "En la segunda mitad, cuando tu cuerpo lo elimina, despiertas más veces.",
+   "show": "En la segunda mitad, cuando tu cuerpo lo elimina, despiertas más veces."
+  },
+  {
+   "vis": "texto",
+   "label": "RONQUIDOS Y APNEA",
+   "say": "Además relaja la garganta: puede empeorar los ronquidos y la apnea del sueño.",
+   "show": "Además relaja la garganta: puede empeorar los ronquidos y la apnea del sueño."
+  },
+  {
+   "vis": "mito",
+   "text": "Una copa te ayuda a dormir",
+   "say": "Mito: una copa es buena para dormir. Duermes antes, pero peor.",
+   "show": "Mito: una copa es buena para dormir. Duermes antes, pero peor."
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "say": "¿Y una sola copa temprano? Los estudios no coinciden. Zona gris.",
+   "show": "¿Y una sola copa temprano? Los estudios no coinciden. Zona gris."
+  },
+  {
+   "vis": "lista",
+   "title": "SI VAS A BEBER",
+   "items": [
+    "Menos cantidad",
+    "Lejos de la hora de dormir",
+    "¿Roncas fuerte? Consulta"
+   ],
+   "icon": "✓",
+   "color": "#73eff7",
+   "say": "Si vas a beber: menos cantidad, varias horas antes de dormir. Y si roncas fuerte, consulta.",
+   "show": "Si vas a beber: menos cantidad, varias horas antes de dormir. Y si roncas fuerte, consulta."
+  },
+  {
+   "vis": "cierre",
+   "next": "CAFEÍNA Y SUEÑO",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para cafeína y sueño.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para cafeína y sueño."
+  }
+ ],
+ "description": "2 copas antes de dormir: te duermes más rápido, pero duermes peor 👇\n\n→ El alcohol te ayuda a quedarte dormido antes, pero cambia la calidad del sueño.\n→ En la primera mitad de la noche reduce el sueño REM.\n→ En la segunda mitad, cuando el cuerpo lo elimina, el sueño se fragmenta y despiertas más veces.\n→ Relaja los músculos de la garganta: puede empeorar los ronquidos y la apnea del sueño.\n❌ Mito: \"una copa es buena para dormir\". Duermes antes, pero peor.\n⚠️ ¿Una sola copa temprano en la cena? El efecto es menor y los estudios no coinciden: zona gris.\n→ Si vas a beber: menos cantidad y varias horas antes de acostarte.\n⚠️ Si roncas fuerte, haces pausas al respirar o te despiertas cansado, consulta a tu médico.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Notas que duermes peor cuando tomas alcohol en la noche? Te leo en comentarios.\n\nPróximo video: CAFEÍNA Y SUEÑO\n\n#sueño #alcohol #dormirbien #insomnio #apneadelsueño #salud #medicina #cerebro #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "2 copas antes de dormir: te duermes más rápido, pero duermes peor 👇\n\n→ El alcohol te ayuda a quedarte dormido antes, pero cambia la calidad del sueño.\n→ En la primera mitad de la noche reduce el sueño REM.\n→ En la segunda mitad, cuando el cuerpo lo elimina, el sueño se fragmenta y despiertas más veces.\n→ Relaja los músculos de la garganta: puede empeorar los ronquidos y la apnea del sueño.\n❌ Mito: \"una copa es buena para dormir\". Duermes antes, pero peor.\n⚠️ ¿Una sola copa temprano en la cena? El efecto es menor y los estudios no coinciden: zona gris.\n→ Si vas a beber: menos cantidad y varias horas antes de acostarte.\n⚠️ Si roncas fuerte, haces pausas al respirar o te despiertas cansado, consulta a tu médico.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Notas que duermes peor cuando tomas alcohol en la noche? Te leo en comentarios.\n\nPróximo video: CAFEÍNA Y SUEÑO\n\n#sueño #alcohol #dormirbien #salud #dosisdeciencia"
+}

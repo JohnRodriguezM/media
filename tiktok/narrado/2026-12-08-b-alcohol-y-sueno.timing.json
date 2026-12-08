@@ -1,0 +1,649 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "SUEÑO · ALCOHOL",
+   "big": "2",
+   "sub": "COPAS ANTES DE DORMIR",
+   "pause": 0.2,
+   "say": "Dos copas antes de dormir.",
+   "show": "2 copas antes de dormir.",
+   "start": 0.45,
+   "end": 2.205,
+   "words": [
+    {
+     "w": "2",
+     "s": 0.45,
+     "e": 0.837
+    },
+    {
+     "w": "copas",
+     "s": 0.837,
+     "e": 1.224
+    },
+    {
+     "w": "antes",
+     "s": 1.224,
+     "e": 1.611
+    },
+    {
+     "w": "de",
+     "s": 1.611,
+     "e": 1.818
+    },
+    {
+     "w": "dormir.",
+     "s": 1.818,
+     "e": 2.205
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "TE DUERMES RÁPIDO",
+   "say": "Te duermes más rápido, sí. Pero el sueño cambia.",
+   "show": "Te duermes más rápido, sí. Pero el sueño cambia.",
+   "start": 2.405,
+   "end": 4.958,
+   "words": [
+    {
+     "w": "Te",
+     "s": 2.405,
+     "e": 2.585
+    },
+    {
+     "w": "duermes",
+     "s": 2.585,
+     "e": 2.921
+    },
+    {
+     "w": "más",
+     "s": 2.921,
+     "e": 3.1
+    },
+    {
+     "w": "rápido,",
+     "s": 3.1,
+     "e": 3.592
+    },
+    {
+     "w": "sí.",
+     "s": 3.592,
+     "e": 3.771
+    },
+    {
+     "w": "Pero",
+     "s": 3.771,
+     "e": 4.107
+    },
+    {
+     "w": "el",
+     "s": 4.107,
+     "e": 4.287
+    },
+    {
+     "w": "sueño",
+     "s": 4.287,
+     "e": 4.622
+    },
+    {
+     "w": "cambia.",
+     "s": 4.622,
+     "e": 4.958
+    }
+   ]
+  },
+  {
+   "vis": "barras",
+   "label": "SUEÑO REM",
+   "from": 0.8,
+   "to": 0.45,
+   "color": "#b48cff",
+   "say": "En la primera mitad de la noche, el alcohol reduce el sueño REM.",
+   "show": "En la primera mitad de la noche, el alcohol reduce el sueño REM.",
+   "start": 5.238,
+   "end": 8.911,
+   "words": [
+    {
+     "w": "En",
+     "s": 5.238,
+     "e": 5.415
+    },
+    {
+     "w": "la",
+     "s": 5.415,
+     "e": 5.591
+    },
+    {
+     "w": "primera",
+     "s": 5.591,
+     "e": 6.074
+    },
+    {
+     "w": "mitad",
+     "s": 6.074,
+     "e": 6.404
+    },
+    {
+     "w": "de",
+     "s": 6.404,
+     "e": 6.58
+    },
+    {
+     "w": "la",
+     "s": 6.58,
+     "e": 6.757
+    },
+    {
+     "w": "noche,",
+     "s": 6.757,
+     "e": 7.086
+    },
+    {
+     "w": "el",
+     "s": 7.086,
+     "e": 7.263
+    },
+    {
+     "w": "alcohol",
+     "s": 7.263,
+     "e": 7.746
+    },
+    {
+     "w": "reduce",
+     "s": 7.746,
+     "e": 8.229
+    },
+    {
+     "w": "el",
+     "s": 8.229,
+     "e": 8.405
+    },
+    {
+     "w": "sueño",
+     "s": 8.405,
+     "e": 8.735
+    },
+    {
+     "w": "REM.",
+     "s": 8.735,
+     "e": 8.911
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "1ª MITAD",
+    "text": "Sueño pesado"
+   },
+   "b": {
+    "title": "2ª MITAD",
+    "text": "Más despertares"
+   },
+   "say": "En la segunda mitad, cuando tu cuerpo lo elimina, despiertas más veces.",
+   "show": "En la segunda mitad, cuando tu cuerpo lo elimina, despiertas más veces.",
+   "start": 9.191,
+   "end": 12.993,
+   "words": [
+    {
+     "w": "En",
+     "s": 9.191,
+     "e": 9.368
+    },
+    {
+     "w": "la",
+     "s": 9.368,
+     "e": 9.544
+    },
+    {
+     "w": "segunda",
+     "s": 9.544,
+     "e": 10.027
+    },
+    {
+     "w": "mitad,",
+     "s": 10.027,
+     "e": 10.356
+    },
+    {
+     "w": "cuando",
+     "s": 10.356,
+     "e": 10.686
+    },
+    {
+     "w": "tu",
+     "s": 10.686,
+     "e": 10.862
+    },
+    {
+     "w": "cuerpo",
+     "s": 10.862,
+     "e": 11.192
+    },
+    {
+     "w": "lo",
+     "s": 11.192,
+     "e": 11.368
+    },
+    {
+     "w": "elimina,",
+     "s": 11.368,
+     "e": 12.004
+    },
+    {
+     "w": "despiertas",
+     "s": 12.004,
+     "e": 12.487
+    },
+    {
+     "w": "más",
+     "s": 12.487,
+     "e": 12.663
+    },
+    {
+     "w": "veces.",
+     "s": 12.663,
+     "e": 12.993
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "RONQUIDOS Y APNEA",
+   "say": "Además relaja la garganta: puede empeorar los ronquidos y la apnea del sueño.",
+   "show": "Además relaja la garganta: puede empeorar los ronquidos y la apnea del sueño.",
+   "start": 13.273,
+   "end": 17.411,
+   "words": [
+    {
+     "w": "Además",
+     "s": 13.273,
+     "e": 13.739
+    },
+    {
+     "w": "relaja",
+     "s": 13.739,
+     "e": 14.206
+    },
+    {
+     "w": "la",
+     "s": 14.206,
+     "e": 14.376
+    },
+    {
+     "w": "garganta:",
+     "s": 14.376,
+     "e": 14.842
+    },
+    {
+     "w": "puede",
+     "s": 14.842,
+     "e": 15.161
+    },
+    {
+     "w": "empeorar",
+     "s": 15.161,
+     "e": 15.627
+    },
+    {
+     "w": "los",
+     "s": 15.627,
+     "e": 15.797
+    },
+    {
+     "w": "ronquidos",
+     "s": 15.797,
+     "e": 16.264
+    },
+    {
+     "w": "y",
+     "s": 16.264,
+     "e": 16.434
+    },
+    {
+     "w": "la",
+     "s": 16.434,
+     "e": 16.604
+    },
+    {
+     "w": "apnea",
+     "s": 16.604,
+     "e": 16.923
+    },
+    {
+     "w": "del",
+     "s": 16.923,
+     "e": 17.093
+    },
+    {
+     "w": "sueño.",
+     "s": 17.093,
+     "e": 17.411
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "Una copa te ayuda a dormir",
+   "say": "Mito: una copa es buena para dormir. Duermes antes, pero peor.",
+   "show": "Mito: una copa es buena para dormir. Duermes antes, pero peor.",
+   "start": 17.691,
+   "end": 21.151,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 17.691,
+     "e": 18.035
+    },
+    {
+     "w": "una",
+     "s": 18.035,
+     "e": 18.379
+    },
+    {
+     "w": "copa",
+     "s": 18.379,
+     "e": 18.722
+    },
+    {
+     "w": "es",
+     "s": 18.722,
+     "e": 18.906
+    },
+    {
+     "w": "buena",
+     "s": 18.906,
+     "e": 19.25
+    },
+    {
+     "w": "para",
+     "s": 19.25,
+     "e": 19.593
+    },
+    {
+     "w": "dormir.",
+     "s": 19.593,
+     "e": 19.937
+    },
+    {
+     "w": "Duermes",
+     "s": 19.937,
+     "e": 20.28
+    },
+    {
+     "w": "antes,",
+     "s": 20.28,
+     "e": 20.624
+    },
+    {
+     "w": "pero",
+     "s": 20.624,
+     "e": 20.968
+    },
+    {
+     "w": "peor.",
+     "s": 20.968,
+     "e": 21.151
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "say": "¿Y una sola copa temprano? Los estudios no coinciden. Zona gris.",
+   "show": "¿Y una sola copa temprano? Los estudios no coinciden. Zona gris.",
+   "start": 21.431,
+   "end": 25.19,
+   "words": [
+    {
+     "w": "¿Y",
+     "s": 21.431,
+     "e": 21.622
+    },
+    {
+     "w": "una",
+     "s": 21.622,
+     "e": 21.979
+    },
+    {
+     "w": "sola",
+     "s": 21.979,
+     "e": 22.336
+    },
+    {
+     "w": "copa",
+     "s": 22.336,
+     "e": 22.692
+    },
+    {
+     "w": "temprano?",
+     "s": 22.692,
+     "e": 23.215
+    },
+    {
+     "w": "Los",
+     "s": 23.215,
+     "e": 23.406
+    },
+    {
+     "w": "estudios",
+     "s": 23.406,
+     "e": 23.929
+    },
+    {
+     "w": "no",
+     "s": 23.929,
+     "e": 24.12
+    },
+    {
+     "w": "coinciden.",
+     "s": 24.12,
+     "e": 24.642
+    },
+    {
+     "w": "Zona",
+     "s": 24.642,
+     "e": 24.999
+    },
+    {
+     "w": "gris.",
+     "s": 24.999,
+     "e": 25.19
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "SI VAS A BEBER",
+   "items": [
+    "Menos cantidad",
+    "Lejos de la hora de dormir",
+    "¿Roncas fuerte? Consulta"
+   ],
+   "icon": "✓",
+   "color": "#73eff7",
+   "say": "Si vas a beber: menos cantidad, varias horas antes de dormir. Y si roncas fuerte, consulta.",
+   "show": "Si vas a beber: menos cantidad, varias horas antes de dormir. Y si roncas fuerte, consulta.",
+   "start": 25.47,
+   "end": 30.572,
+   "words": [
+    {
+     "w": "Si",
+     "s": 25.47,
+     "e": 25.663
+    },
+    {
+     "w": "vas",
+     "s": 25.663,
+     "e": 25.856
+    },
+    {
+     "w": "a",
+     "s": 25.856,
+     "e": 26.049
+    },
+    {
+     "w": "beber:",
+     "s": 26.049,
+     "e": 26.41
+    },
+    {
+     "w": "menos",
+     "s": 26.41,
+     "e": 26.771
+    },
+    {
+     "w": "cantidad,",
+     "s": 26.771,
+     "e": 27.299
+    },
+    {
+     "w": "varias",
+     "s": 27.299,
+     "e": 27.66
+    },
+    {
+     "w": "horas",
+     "s": 27.66,
+     "e": 28.021
+    },
+    {
+     "w": "antes",
+     "s": 28.021,
+     "e": 28.382
+    },
+    {
+     "w": "de",
+     "s": 28.382,
+     "e": 28.575
+    },
+    {
+     "w": "dormir.",
+     "s": 28.575,
+     "e": 28.936
+    },
+    {
+     "w": "Y",
+     "s": 28.936,
+     "e": 29.129
+    },
+    {
+     "w": "si",
+     "s": 29.129,
+     "e": 29.322
+    },
+    {
+     "w": "roncas",
+     "s": 29.322,
+     "e": 29.683
+    },
+    {
+     "w": "fuerte,",
+     "s": 29.683,
+     "e": 30.043
+    },
+    {
+     "w": "consulta.",
+     "s": 30.043,
+     "e": 30.572
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "CAFEÍNA Y SUEÑO",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para cafeína y sueño.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para cafeína y sueño.",
+   "start": 30.852,
+   "end": 35.358,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 30.852,
+     "e": 31.304
+    },
+    {
+     "w": "tu",
+     "s": 31.304,
+     "e": 31.469
+    },
+    {
+     "w": "ventana",
+     "s": 31.469,
+     "e": 31.921
+    },
+    {
+     "w": "de",
+     "s": 31.921,
+     "e": 32.086
+    },
+    {
+     "w": "ayuno",
+     "s": 32.086,
+     "e": 32.538
+    },
+    {
+     "w": "en",
+     "s": 32.538,
+     "e": 32.703
+    },
+    {
+     "w": "el",
+     "s": 32.703,
+     "e": 32.868
+    },
+    {
+     "w": "link",
+     "s": 32.868,
+     "e": 33.033
+    },
+    {
+     "w": "de",
+     "s": 33.033,
+     "e": 33.198
+    },
+    {
+     "w": "mi",
+     "s": 33.198,
+     "e": 33.363
+    },
+    {
+     "w": "perfil.",
+     "s": 33.363,
+     "e": 33.672
+    },
+    {
+     "w": "Sígueme",
+     "s": 33.672,
+     "e": 34.124
+    },
+    {
+     "w": "para",
+     "s": 34.124,
+     "e": 34.432
+    },
+    {
+     "w": "cafeína",
+     "s": 34.432,
+     "e": 34.884
+    },
+    {
+     "w": "y",
+     "s": 34.884,
+     "e": 35.049
+    },
+    {
+     "w": "sueño.",
+     "s": 35.049,
+     "e": 35.357
+    }
+   ]
+  }
+ ],
+ "total": 36.7575,
+ "scene3d": "molecule"
+}
