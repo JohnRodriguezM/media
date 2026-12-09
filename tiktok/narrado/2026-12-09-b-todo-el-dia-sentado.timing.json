@@ -1,0 +1,665 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "EJERCICIO Y MÚSCULO",
+   "big": "8h",
+   "sub": "SENTADO AL DÍA",
+   "pause": 0.2,
+   "say": "Ocho horas sentado al día. ¿Qué te hace?",
+   "show": "8 horas sentado al día. ¿Qué te hace?",
+   "start": 0.45,
+   "end": 2.712,
+   "words": [
+    {
+     "w": "8",
+     "s": 0.45,
+     "e": 0.793
+    },
+    {
+     "w": "horas",
+     "s": 0.793,
+     "e": 1.135
+    },
+    {
+     "w": "sentado",
+     "s": 1.135,
+     "e": 1.637
+    },
+    {
+     "w": "al",
+     "s": 1.637,
+     "e": 1.82
+    },
+    {
+     "w": "día.",
+     "s": 1.82,
+     "e": 2.003
+    },
+    {
+     "w": "¿Qué",
+     "s": 2.003,
+     "e": 2.187
+    },
+    {
+     "w": "te",
+     "s": 2.187,
+     "e": 2.37
+    },
+    {
+     "w": "hace?",
+     "s": 2.37,
+     "e": 2.712
+    }
+   ]
+  },
+  {
+   "vis": "barras",
+   "label": "MÁS RIESGO",
+   "from": 0.35,
+   "to": 0.7,
+   "color": "#ff6b57",
+   "say": "Muchas horas sentado se asocian a más diabetes tipo dos y enfermedad del corazón.",
+   "show": "Muchas horas sentado se asocian a más diabetes tipo 2 y enfermedad del corazón.",
+   "start": 2.912,
+   "end": 7.546,
+   "words": [
+    {
+     "w": "Muchas",
+     "s": 2.912,
+     "e": 3.233
+    },
+    {
+     "w": "horas",
+     "s": 3.233,
+     "e": 3.553
+    },
+    {
+     "w": "sentado",
+     "s": 3.553,
+     "e": 4.022
+    },
+    {
+     "w": "se",
+     "s": 4.022,
+     "e": 4.194
+    },
+    {
+     "w": "asocian",
+     "s": 4.194,
+     "e": 4.663
+    },
+    {
+     "w": "a",
+     "s": 4.663,
+     "e": 4.834
+    },
+    {
+     "w": "más",
+     "s": 4.834,
+     "e": 5.006
+    },
+    {
+     "w": "diabetes",
+     "s": 5.006,
+     "e": 5.475
+    },
+    {
+     "w": "tipo",
+     "s": 5.475,
+     "e": 5.795
+    },
+    {
+     "w": "2",
+     "s": 5.795,
+     "e": 6.115
+    },
+    {
+     "w": "y",
+     "s": 6.115,
+     "e": 6.287
+    },
+    {
+     "w": "enfermedad",
+     "s": 6.287,
+     "e": 6.905
+    },
+    {
+     "w": "del",
+     "s": 6.905,
+     "e": 7.076
+    },
+    {
+     "w": "corazón.",
+     "s": 7.076,
+     "e": 7.546
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "SENTADO",
+    "text": "La glucosa sube más"
+   },
+   "b": {
+    "title": "CAMINAR",
+    "text": "Sube menos"
+   },
+   "say": "Después de comer, caminar unos minutos puede bajar el pico de glucosa.",
+   "show": "Después de comer, caminar unos minutos puede bajar el pico de glucosa.",
+   "start": 7.826,
+   "end": 11.712,
+   "words": [
+    {
+     "w": "Después",
+     "s": 7.826,
+     "e": 8.15
+    },
+    {
+     "w": "de",
+     "s": 8.15,
+     "e": 8.323
+    },
+    {
+     "w": "comer,",
+     "s": 8.323,
+     "e": 8.647
+    },
+    {
+     "w": "caminar",
+     "s": 8.647,
+     "e": 9.121
+    },
+    {
+     "w": "unos",
+     "s": 9.121,
+     "e": 9.445
+    },
+    {
+     "w": "minutos",
+     "s": 9.445,
+     "e": 9.92
+    },
+    {
+     "w": "puede",
+     "s": 9.92,
+     "e": 10.244
+    },
+    {
+     "w": "bajar",
+     "s": 10.244,
+     "e": 10.567
+    },
+    {
+     "w": "el",
+     "s": 10.567,
+     "e": 10.741
+    },
+    {
+     "w": "pico",
+     "s": 10.741,
+     "e": 11.065
+    },
+    {
+     "w": "de",
+     "s": 11.065,
+     "e": 11.238
+    },
+    {
+     "w": "glucosa.",
+     "s": 11.238,
+     "e": 11.712
+    }
+   ]
+  },
+  {
+   "vis": "dato",
+   "label": "LEVÁNTATE CADA",
+   "value": "30",
+   "unit": "MINUTOS",
+   "say": "Una idea simple: cada treinta minutos, levántate y muévete dos o tres minutos.",
+   "show": "Una idea simple: cada 30 minutos, levántate y muévete 2 o 3 minutos.",
+   "start": 11.992,
+   "end": 16.626,
+   "words": [
+    {
+     "w": "Una",
+     "s": 11.992,
+     "e": 12.304
+    },
+    {
+     "w": "idea",
+     "s": 12.304,
+     "e": 12.616
+    },
+    {
+     "w": "simple:",
+     "s": 12.616,
+     "e": 12.928
+    },
+    {
+     "w": "cada",
+     "s": 12.928,
+     "e": 13.239
+    },
+    {
+     "w": "30",
+     "s": 13.239,
+     "e": 13.696
+    },
+    {
+     "w": "minutos,",
+     "s": 13.696,
+     "e": 14.153
+    },
+    {
+     "w": "levántate",
+     "s": 14.153,
+     "e": 14.755
+    },
+    {
+     "w": "y",
+     "s": 14.755,
+     "e": 14.922
+    },
+    {
+     "w": "muévete",
+     "s": 14.922,
+     "e": 15.378
+    },
+    {
+     "w": "2",
+     "s": 15.378,
+     "e": 15.69
+    },
+    {
+     "w": "o",
+     "s": 15.69,
+     "e": 15.857
+    },
+    {
+     "w": "3",
+     "s": 15.857,
+     "e": 16.169
+    },
+    {
+     "w": "minutos.",
+     "s": 16.169,
+     "e": 16.626
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "EL EJERCICIO AYUDA",
+   "say": "Y el ejercicio diario reduce buena parte de ese riesgo.",
+   "show": "Y el ejercicio diario reduce buena parte de ese riesgo.",
+   "start": 16.906,
+   "end": 20.109,
+   "words": [
+    {
+     "w": "Y",
+     "s": 16.906,
+     "e": 17.077
+    },
+    {
+     "w": "el",
+     "s": 17.077,
+     "e": 17.248
+    },
+    {
+     "w": "ejercicio",
+     "s": 17.248,
+     "e": 17.867
+    },
+    {
+     "w": "diario",
+     "s": 17.867,
+     "e": 18.187
+    },
+    {
+     "w": "reduce",
+     "s": 18.187,
+     "e": 18.657
+    },
+    {
+     "w": "buena",
+     "s": 18.657,
+     "e": 18.977
+    },
+    {
+     "w": "parte",
+     "s": 18.977,
+     "e": 19.297
+    },
+    {
+     "w": "de",
+     "s": 19.297,
+     "e": 19.469
+    },
+    {
+     "w": "ese",
+     "s": 19.469,
+     "e": 19.789
+    },
+    {
+     "w": "riesgo.",
+     "s": 19.789,
+     "e": 20.109
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "Sentarse es el nuevo fumar",
+   "say": "Mito: sentarse es el nuevo fumar. El riesgo es real, pero mucho menor.",
+   "show": "Mito: sentarse es el nuevo fumar. El riesgo es real, pero mucho menor.",
+   "start": 20.389,
+   "end": 24.34,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 20.389,
+     "e": 20.744
+    },
+    {
+     "w": "sentarse",
+     "s": 20.744,
+     "e": 21.264
+    },
+    {
+     "w": "es",
+     "s": 21.264,
+     "e": 21.453
+    },
+    {
+     "w": "el",
+     "s": 21.453,
+     "e": 21.643
+    },
+    {
+     "w": "nuevo",
+     "s": 21.643,
+     "e": 21.998
+    },
+    {
+     "w": "fumar.",
+     "s": 21.998,
+     "e": 22.352
+    },
+    {
+     "w": "El",
+     "s": 22.352,
+     "e": 22.542
+    },
+    {
+     "w": "riesgo",
+     "s": 22.542,
+     "e": 22.897
+    },
+    {
+     "w": "es",
+     "s": 22.897,
+     "e": 23.086
+    },
+    {
+     "w": "real,",
+     "s": 23.086,
+     "e": 23.276
+    },
+    {
+     "w": "pero",
+     "s": 23.276,
+     "e": 23.631
+    },
+    {
+     "w": "mucho",
+     "s": 23.631,
+     "e": 23.985
+    },
+    {
+     "w": "menor.",
+     "s": 23.985,
+     "e": 24.34
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "say": "¿Trabajar de pie? Los beneficios no están claros. Zona gris.",
+   "show": "¿Trabajar de pie? Los beneficios no están claros. Zona gris.",
+   "start": 24.62,
+   "end": 27.929,
+   "words": [
+    {
+     "w": "¿Trabajar",
+     "s": 24.62,
+     "e": 25.155
+    },
+    {
+     "w": "de",
+     "s": 25.155,
+     "e": 25.35
+    },
+    {
+     "w": "pie?",
+     "s": 25.35,
+     "e": 25.545
+    },
+    {
+     "w": "Los",
+     "s": 25.545,
+     "e": 25.74
+    },
+    {
+     "w": "beneficios",
+     "s": 25.74,
+     "e": 26.444
+    },
+    {
+     "w": "no",
+     "s": 26.444,
+     "e": 26.639
+    },
+    {
+     "w": "están",
+     "s": 26.639,
+     "e": 27.004
+    },
+    {
+     "w": "claros.",
+     "s": 27.004,
+     "e": 27.369
+    },
+    {
+     "w": "Zona",
+     "s": 27.369,
+     "e": 27.733
+    },
+    {
+     "w": "gris.",
+     "s": 27.733,
+     "e": 27.929
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA SI",
+   "items": [
+    "Dolor de pecho",
+    "Pierna hinchada y dolorosa"
+   ],
+   "icon": "!",
+   "color": "#ffc46b",
+   "say": "Con dolor de pecho o una pierna hinchada y dolorosa, consulta.",
+   "show": "Con dolor de pecho o una pierna hinchada y dolorosa, consulta.",
+   "start": 28.209,
+   "end": 31.622,
+   "words": [
+    {
+     "w": "Con",
+     "s": 28.209,
+     "e": 28.375
+    },
+    {
+     "w": "dolor",
+     "s": 28.375,
+     "e": 28.685
+    },
+    {
+     "w": "de",
+     "s": 28.685,
+     "e": 28.851
+    },
+    {
+     "w": "pecho",
+     "s": 28.851,
+     "e": 29.161
+    },
+    {
+     "w": "o",
+     "s": 29.161,
+     "e": 29.327
+    },
+    {
+     "w": "una",
+     "s": 29.327,
+     "e": 29.637
+    },
+    {
+     "w": "pierna",
+     "s": 29.637,
+     "e": 29.948
+    },
+    {
+     "w": "hinchada",
+     "s": 29.948,
+     "e": 30.402
+    },
+    {
+     "w": "y",
+     "s": 30.402,
+     "e": 30.568
+    },
+    {
+     "w": "dolorosa,",
+     "s": 30.568,
+     "e": 31.167
+    },
+    {
+     "w": "consulta.",
+     "s": 31.167,
+     "e": 31.622
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "¿10.000 PASOS?",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para saber si necesitas diez mil pasos.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para saber si necesitas 10.000 pasos.",
+   "start": 31.902,
+   "end": 37.602,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 31.902,
+     "e": 32.366
+    },
+    {
+     "w": "tu",
+     "s": 32.366,
+     "e": 32.535
+    },
+    {
+     "w": "ventana",
+     "s": 32.535,
+     "e": 32.999
+    },
+    {
+     "w": "de",
+     "s": 32.999,
+     "e": 33.169
+    },
+    {
+     "w": "ayuno",
+     "s": 33.169,
+     "e": 33.633
+    },
+    {
+     "w": "en",
+     "s": 33.633,
+     "e": 33.802
+    },
+    {
+     "w": "el",
+     "s": 33.802,
+     "e": 33.971
+    },
+    {
+     "w": "link",
+     "s": 33.971,
+     "e": 34.141
+    },
+    {
+     "w": "de",
+     "s": 34.141,
+     "e": 34.31
+    },
+    {
+     "w": "mi",
+     "s": 34.31,
+     "e": 34.479
+    },
+    {
+     "w": "perfil.",
+     "s": 34.479,
+     "e": 34.796
+    },
+    {
+     "w": "Sígueme",
+     "s": 34.796,
+     "e": 35.26
+    },
+    {
+     "w": "para",
+     "s": 35.26,
+     "e": 35.577
+    },
+    {
+     "w": "saber",
+     "s": 35.577,
+     "e": 35.893
+    },
+    {
+     "w": "si",
+     "s": 35.893,
+     "e": 36.063
+    },
+    {
+     "w": "necesitas",
+     "s": 36.063,
+     "e": 36.674
+    },
+    {
+     "w": "10.000",
+     "s": 36.674,
+     "e": 37.285
+    },
+    {
+     "w": "pasos.",
+     "s": 37.285,
+     "e": 37.602
+    }
+   ]
+  }
+ ],
+ "total": 39.001958333333334,
+ "scene3d": "cell"
+}

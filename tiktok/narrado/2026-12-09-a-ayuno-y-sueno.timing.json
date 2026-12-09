@@ -1,0 +1,655 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO · SUEÑO",
+   "big": "16h",
+   "sub": "¿Y TU SUEÑO?",
+   "pause": 0.2,
+   "say": "Ayunas dieciséis horas. ¿Y tu sueño?",
+   "show": "Ayunas 16 horas. ¿Y tu sueño?",
+   "start": 0.45,
+   "end": 2.59,
+   "words": [
+    {
+     "w": "Ayunas",
+     "s": 0.45,
+     "e": 0.973
+    },
+    {
+     "w": "16",
+     "s": 0.973,
+     "e": 1.495
+    },
+    {
+     "w": "horas.",
+     "s": 1.495,
+     "e": 1.852
+    },
+    {
+     "w": "¿Y",
+     "s": 1.852,
+     "e": 2.043
+    },
+    {
+     "w": "tu",
+     "s": 2.043,
+     "e": 2.234
+    },
+    {
+     "w": "sueño?",
+     "s": 2.234,
+     "e": 2.59
+    }
+   ]
+  },
+  {
+   "vis": "linea",
+   "h": 16,
+   "label": "8 H DURMIENDO",
+   "label2": "DE 16 H DE AYUNO",
+   "say": "Buena parte de tu ayuno pasa mientras duermes: unas ocho horas.",
+   "show": "Buena parte de tu ayuno pasa mientras duermes: unas 8 horas.",
+   "start": 2.79,
+   "end": 6.335,
+   "words": [
+    {
+     "w": "Buena",
+     "s": 2.79,
+     "e": 3.127
+    },
+    {
+     "w": "parte",
+     "s": 3.127,
+     "e": 3.463
+    },
+    {
+     "w": "de",
+     "s": 3.463,
+     "e": 3.643
+    },
+    {
+     "w": "tu",
+     "s": 3.643,
+     "e": 3.823
+    },
+    {
+     "w": "ayuno",
+     "s": 3.823,
+     "e": 4.316
+    },
+    {
+     "w": "pasa",
+     "s": 4.316,
+     "e": 4.653
+    },
+    {
+     "w": "mientras",
+     "s": 4.653,
+     "e": 4.989
+    },
+    {
+     "w": "duermes:",
+     "s": 4.989,
+     "e": 5.326
+    },
+    {
+     "w": "unas",
+     "s": 5.326,
+     "e": 5.662
+    },
+    {
+     "w": "8",
+     "s": 5.662,
+     "e": 5.999
+    },
+    {
+     "w": "horas.",
+     "s": 5.999,
+     "e": 6.335
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "CENA PESADA = ACIDEZ",
+   "say": "Cenar abundante justo antes de acostarte puede dar acidez y despertarte.",
+   "show": "Cenar abundante justo antes de acostarte puede dar acidez y despertarte.",
+   "start": 6.615,
+   "end": 10.801,
+   "words": [
+    {
+     "w": "Cenar",
+     "s": 6.615,
+     "e": 6.941
+    },
+    {
+     "w": "abundante",
+     "s": 6.941,
+     "e": 7.569
+    },
+    {
+     "w": "justo",
+     "s": 7.569,
+     "e": 7.894
+    },
+    {
+     "w": "antes",
+     "s": 7.894,
+     "e": 8.22
+    },
+    {
+     "w": "de",
+     "s": 8.22,
+     "e": 8.394
+    },
+    {
+     "w": "acostarte",
+     "s": 8.394,
+     "e": 9.022
+    },
+    {
+     "w": "puede",
+     "s": 9.022,
+     "e": 9.347
+    },
+    {
+     "w": "dar",
+     "s": 9.347,
+     "e": 9.521
+    },
+    {
+     "w": "acidez",
+     "s": 9.521,
+     "e": 9.998
+    },
+    {
+     "w": "y",
+     "s": 9.998,
+     "e": 10.172
+    },
+    {
+     "w": "despertarte.",
+     "s": 10.172,
+     "e": 10.801
+    }
+   ]
+  },
+  {
+   "vis": "dato",
+   "label": "ÚLTIMA COMIDA",
+   "value": "2-3",
+   "unit": "HORAS ANTES DE DORMIR",
+   "say": "Lo ideal: termina de comer dos a tres horas antes de dormir.",
+   "show": "Lo ideal: termina de comer 2 a 3 horas antes de dormir.",
+   "start": 11.081,
+   "end": 14.37,
+   "words": [
+    {
+     "w": "Lo",
+     "s": 11.081,
+     "e": 11.246
+    },
+    {
+     "w": "ideal:",
+     "s": 11.246,
+     "e": 11.557
+    },
+    {
+     "w": "termina",
+     "s": 11.557,
+     "e": 12.011
+    },
+    {
+     "w": "de",
+     "s": 12.011,
+     "e": 12.177
+    },
+    {
+     "w": "comer",
+     "s": 12.177,
+     "e": 12.487
+    },
+    {
+     "w": "2",
+     "s": 12.487,
+     "e": 12.797
+    },
+    {
+     "w": "a",
+     "s": 12.797,
+     "e": 12.963
+    },
+    {
+     "w": "3",
+     "s": 12.963,
+     "e": 13.273
+    },
+    {
+     "w": "horas",
+     "s": 13.273,
+     "e": 13.583
+    },
+    {
+     "w": "antes",
+     "s": 13.583,
+     "e": 13.893
+    },
+    {
+     "w": "de",
+     "s": 13.893,
+     "e": 14.059
+    },
+    {
+     "w": "dormir.",
+     "s": 14.059,
+     "e": 14.369
+    }
+   ]
+  },
+  {
+   "vis": "nivel",
+   "label": "SUEÑO CORTO",
+   "from": 0.9,
+   "to": 0.3,
+   "say": "Y al revés: dormir poco sube el hambre y hace más difícil sostener el ayuno.",
+   "show": "Y al revés: dormir poco sube el hambre y hace más difícil sostener el ayuno.",
+   "start": 14.65,
+   "end": 18.749,
+   "words": [
+    {
+     "w": "Y",
+     "s": 14.65,
+     "e": 14.811
+    },
+    {
+     "w": "al",
+     "s": 14.811,
+     "e": 14.972
+    },
+    {
+     "w": "revés:",
+     "s": 14.972,
+     "e": 15.273
+    },
+    {
+     "w": "dormir",
+     "s": 15.273,
+     "e": 15.575
+    },
+    {
+     "w": "poco",
+     "s": 15.575,
+     "e": 15.876
+    },
+    {
+     "w": "sube",
+     "s": 15.876,
+     "e": 16.177
+    },
+    {
+     "w": "el",
+     "s": 16.177,
+     "e": 16.338
+    },
+    {
+     "w": "hambre",
+     "s": 16.338,
+     "e": 16.64
+    },
+    {
+     "w": "y",
+     "s": 16.64,
+     "e": 16.801
+    },
+    {
+     "w": "hace",
+     "s": 16.801,
+     "e": 17.102
+    },
+    {
+     "w": "más",
+     "s": 17.102,
+     "e": 17.263
+    },
+    {
+     "w": "difícil",
+     "s": 17.263,
+     "e": 17.705
+    },
+    {
+     "w": "sostener",
+     "s": 17.705,
+     "e": 18.146
+    },
+    {
+     "w": "el",
+     "s": 18.146,
+     "e": 18.308
+    },
+    {
+     "w": "ayuno.",
+     "s": 18.308,
+     "e": 18.749
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "say": "¿El ayuno mejora el sueño? Los estudios son pocos y mixtos. Zona gris.",
+   "show": "¿El ayuno mejora el sueño? Los estudios son pocos y mixtos. Zona gris.",
+   "start": 19.029,
+   "end": 23.108,
+   "words": [
+    {
+     "w": "¿El",
+     "s": 19.029,
+     "e": 19.217
+    },
+    {
+     "w": "ayuno",
+     "s": 19.217,
+     "e": 19.732
+    },
+    {
+     "w": "mejora",
+     "s": 19.732,
+     "e": 20.247
+    },
+    {
+     "w": "el",
+     "s": 20.247,
+     "e": 20.435
+    },
+    {
+     "w": "sueño?",
+     "s": 20.435,
+     "e": 20.787
+    },
+    {
+     "w": "Los",
+     "s": 20.787,
+     "e": 20.975
+    },
+    {
+     "w": "estudios",
+     "s": 20.975,
+     "e": 21.489
+    },
+    {
+     "w": "son",
+     "s": 21.489,
+     "e": 21.677
+    },
+    {
+     "w": "pocos",
+     "s": 21.677,
+     "e": 22.029
+    },
+    {
+     "w": "y",
+     "s": 22.029,
+     "e": 22.217
+    },
+    {
+     "w": "mixtos.",
+     "s": 22.217,
+     "e": 22.568
+    },
+    {
+     "w": "Zona",
+     "s": 22.568,
+     "e": 22.92
+    },
+    {
+     "w": "gris.",
+     "s": 22.92,
+     "e": 23.108
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "El ayuno cura el insomnio",
+   "say": "Mito: el ayuno cura el insomnio. Si duermes mal por semanas, consulta.",
+   "show": "Mito: el ayuno cura el insomnio. Si duermes mal por semanas, consulta.",
+   "start": 23.388,
+   "end": 27.424,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 23.388,
+     "e": 23.738
+    },
+    {
+     "w": "el",
+     "s": 23.738,
+     "e": 23.925
+    },
+    {
+     "w": "ayuno",
+     "s": 23.925,
+     "e": 24.438
+    },
+    {
+     "w": "cura",
+     "s": 24.438,
+     "e": 24.787
+    },
+    {
+     "w": "el",
+     "s": 24.787,
+     "e": 24.975
+    },
+    {
+     "w": "insomnio.",
+     "s": 24.975,
+     "e": 25.487
+    },
+    {
+     "w": "Si",
+     "s": 25.487,
+     "e": 25.674
+    },
+    {
+     "w": "duermes",
+     "s": 25.674,
+     "e": 26.024
+    },
+    {
+     "w": "mal",
+     "s": 26.024,
+     "e": 26.211
+    },
+    {
+     "w": "por",
+     "s": 26.211,
+     "e": 26.399
+    },
+    {
+     "w": "semanas,",
+     "s": 26.399,
+     "e": 26.911
+    },
+    {
+     "w": "consulta.",
+     "s": 26.911,
+     "e": 27.424
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA ANTES SI",
+   "items": [
+    "Diabetes con medicamentos",
+    "Embarazo o lactancia",
+    "Trastorno alimentario"
+   ],
+   "icon": "!",
+   "color": "#ffc46b",
+   "say": "Consulta antes si tienes diabetes con medicamentos, embarazo o un trastorno alimentario.",
+   "show": "Consulta antes si tienes diabetes con medicamentos, embarazo o un trastorno alimentario.",
+   "start": 27.704,
+   "end": 32.888,
+   "words": [
+    {
+     "w": "Consulta",
+     "s": 27.704,
+     "e": 28.202
+    },
+    {
+     "w": "antes",
+     "s": 28.202,
+     "e": 28.542
+    },
+    {
+     "w": "si",
+     "s": 28.542,
+     "e": 28.723
+    },
+    {
+     "w": "tienes",
+     "s": 28.723,
+     "e": 29.063
+    },
+    {
+     "w": "diabetes",
+     "s": 29.063,
+     "e": 29.561
+    },
+    {
+     "w": "con",
+     "s": 29.561,
+     "e": 29.743
+    },
+    {
+     "w": "medicamentos,",
+     "s": 29.743,
+     "e": 30.557
+    },
+    {
+     "w": "embarazo",
+     "s": 30.557,
+     "e": 31.213
+    },
+    {
+     "w": "o",
+     "s": 31.213,
+     "e": 31.395
+    },
+    {
+     "w": "un",
+     "s": 31.395,
+     "e": 31.576
+    },
+    {
+     "w": "trastorno",
+     "s": 31.576,
+     "e": 32.074
+    },
+    {
+     "w": "alimentario.",
+     "s": 32.074,
+     "e": 32.888
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "AYUNO Y MÚSCULO",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para ayuno y músculo.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para ayuno y músculo.",
+   "start": 33.168,
+   "end": 37.652,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 33.168,
+     "e": 33.604
+    },
+    {
+     "w": "tu",
+     "s": 33.604,
+     "e": 33.763
+    },
+    {
+     "w": "ventana",
+     "s": 33.763,
+     "e": 34.199
+    },
+    {
+     "w": "de",
+     "s": 34.199,
+     "e": 34.358
+    },
+    {
+     "w": "ayuno",
+     "s": 34.358,
+     "e": 34.794
+    },
+    {
+     "w": "en",
+     "s": 34.794,
+     "e": 34.953
+    },
+    {
+     "w": "el",
+     "s": 34.953,
+     "e": 35.113
+    },
+    {
+     "w": "link",
+     "s": 35.113,
+     "e": 35.272
+    },
+    {
+     "w": "de",
+     "s": 35.272,
+     "e": 35.431
+    },
+    {
+     "w": "mi",
+     "s": 35.431,
+     "e": 35.59
+    },
+    {
+     "w": "perfil.",
+     "s": 35.59,
+     "e": 35.888
+    },
+    {
+     "w": "Sígueme",
+     "s": 35.888,
+     "e": 36.324
+    },
+    {
+     "w": "para",
+     "s": 36.324,
+     "e": 36.621
+    },
+    {
+     "w": "ayuno",
+     "s": 36.621,
+     "e": 37.057
+    },
+    {
+     "w": "y",
+     "s": 37.057,
+     "e": 37.216
+    },
+    {
+     "w": "músculo.",
+     "s": 37.216,
+     "e": 37.652
+    }
+   ]
+  }
+ ],
+ "total": 39.052166666666665,
+ "scene3d": "cell"
+}

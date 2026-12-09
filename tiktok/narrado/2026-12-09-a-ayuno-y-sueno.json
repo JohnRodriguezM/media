@@ -1,0 +1,27 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {"vis": "gancho", "kicker": "AYUNO · SUEÑO", "big": "16h", "sub": "¿Y TU SUEÑO?", "pause": 0.2,
+   "say": "Ayunas dieciséis horas. ¿Y tu sueño?", "show": "Ayunas 16 horas. ¿Y tu sueño?"},
+  {"vis": "linea", "h": 16, "label": "8 H DURMIENDO", "label2": "DE 16 H DE AYUNO",
+   "say": "Buena parte de tu ayuno pasa mientras duermes: unas ocho horas.", "show": "Buena parte de tu ayuno pasa mientras duermes: unas 8 horas."},
+  {"vis": "texto", "label": "CENA PESADA = ACIDEZ",
+   "say": "Cenar abundante justo antes de acostarte puede dar acidez y despertarte.", "show": "Cenar abundante justo antes de acostarte puede dar acidez y despertarte."},
+  {"vis": "dato", "label": "ÚLTIMA COMIDA", "value": "2-3", "unit": "HORAS ANTES DE DORMIR",
+   "say": "Lo ideal: termina de comer dos a tres horas antes de dormir.", "show": "Lo ideal: termina de comer 2 a 3 horas antes de dormir."},
+  {"vis": "nivel", "label": "SUEÑO CORTO", "from": 0.9, "to": 0.3,
+   "say": "Y al revés: dormir poco sube el hambre y hace más difícil sostener el ayuno.", "show": "Y al revés: dormir poco sube el hambre y hace más difícil sostener el ayuno."},
+  {"vis": "sello", "mark": "?", "text": "ZONA GRIS", "color": "#b9b9c8",
+   "say": "¿El ayuno mejora el sueño? Los estudios son pocos y mixtos. Zona gris.", "show": "¿El ayuno mejora el sueño? Los estudios son pocos y mixtos. Zona gris."},
+  {"vis": "mito", "text": "El ayuno cura el insomnio",
+   "say": "Mito: el ayuno cura el insomnio. Si duermes mal por semanas, consulta.", "show": "Mito: el ayuno cura el insomnio. Si duermes mal por semanas, consulta."},
+  {"vis": "lista", "title": "CONSULTA ANTES SI", "items": ["Diabetes con medicamentos", "Embarazo o lactancia", "Trastorno alimentario"], "icon": "!", "color": "#ffc46b",
+   "say": "Consulta antes si tienes diabetes con medicamentos, embarazo o un trastorno alimentario.", "show": "Consulta antes si tienes diabetes con medicamentos, embarazo o un trastorno alimentario."},
+  {"vis": "cierre", "next": "AYUNO Y MÚSCULO", "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para ayuno y músculo.", "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para ayuno y músculo."}
+ ],
+ "description": "Ayuno intermitente y sueño: lo que sí sabemos 👇\n\n→ Si ayunas 16 horas, unas 8 de ellas pueden pasar mientras duermes.\n→ Cenar abundante justo antes de acostarte puede dar acidez o reflujo y despertarte.\n→ Lo ideal: termina tu última comida 2 a 3 horas antes de dormir.\n→ Y al revés: dormir poco aumenta el hambre al día siguiente y hace más difícil sostener el ayuno.\n⚠️ ¿El ayuno mejora el sueño? Los estudios son pocos y con resultados mixtos: zona gris.\n❌ Mito: \"el ayuno cura el insomnio\". Si duermes mal por semanas, consulta a tu médico.\n⚠️ Consulta antes de ayunar si tienes diabetes con medicamentos, embarazo o lactancia, o antecedente de trastorno alimentario.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿A qué hora haces tu última comida del día? Te leo en comentarios.\n\nPróximo video: AYUNO Y MÚSCULO\n\n#ayunointermitente #sueño #dormirbien #ayuno #insomnio #salud #medicina #nutricion #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "Ayuno intermitente y sueño: lo que sí sabemos 👇\n\n→ Si ayunas 16 horas, unas 8 de ellas pueden pasar mientras duermes.\n→ Cenar abundante justo antes de acostarte puede dar acidez o reflujo y despertarte.\n→ Lo ideal: termina tu última comida 2 a 3 horas antes de dormir.\n→ Y al revés: dormir poco aumenta el hambre al día siguiente y hace más difícil sostener el ayuno.\n⚠️ ¿El ayuno mejora el sueño? Los estudios son pocos y con resultados mixtos: zona gris.\n❌ Mito: \"el ayuno cura el insomnio\". Si duermes mal por semanas, consulta a tu médico.\n⚠️ Consulta antes de ayunar si tienes diabetes con medicamentos, embarazo o lactancia, o antecedente de trastorno alimentario.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿A qué hora haces tu última comida del día? Te leo en comentarios.\n\nPróximo video: AYUNO Y MÚSCULO\n\n#ayunointermitente #sueño #ayuno #salud #dosisdeciencia"
+}

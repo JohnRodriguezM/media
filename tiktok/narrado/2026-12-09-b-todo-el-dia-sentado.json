@@ -1,0 +1,27 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {"vis": "gancho", "kicker": "EJERCICIO Y MÚSCULO", "big": "8h", "sub": "SENTADO AL DÍA", "pause": 0.2,
+   "say": "Ocho horas sentado al día. ¿Qué te hace?", "show": "8 horas sentado al día. ¿Qué te hace?"},
+  {"vis": "barras", "label": "MÁS RIESGO", "from": 0.35, "to": 0.7, "color": "#ff6b57",
+   "say": "Muchas horas sentado se asocian a más diabetes tipo dos y enfermedad del corazón.", "show": "Muchas horas sentado se asocian a más diabetes tipo 2 y enfermedad del corazón."},
+  {"vis": "compara", "a": {"title": "SENTADO", "text": "La glucosa sube más"}, "b": {"title": "CAMINAR", "text": "Sube menos"},
+   "say": "Después de comer, caminar unos minutos puede bajar el pico de glucosa.", "show": "Después de comer, caminar unos minutos puede bajar el pico de glucosa."},
+  {"vis": "dato", "label": "LEVÁNTATE CADA", "value": "30", "unit": "MINUTOS",
+   "say": "Una idea simple: cada treinta minutos, levántate y muévete dos o tres minutos.", "show": "Una idea simple: cada 30 minutos, levántate y muévete 2 o 3 minutos."},
+  {"vis": "texto", "label": "EL EJERCICIO AYUDA",
+   "say": "Y el ejercicio diario reduce buena parte de ese riesgo.", "show": "Y el ejercicio diario reduce buena parte de ese riesgo."},
+  {"vis": "mito", "text": "Sentarse es el nuevo fumar",
+   "say": "Mito: sentarse es el nuevo fumar. El riesgo es real, pero mucho menor.", "show": "Mito: sentarse es el nuevo fumar. El riesgo es real, pero mucho menor."},
+  {"vis": "sello", "mark": "?", "text": "ZONA GRIS", "color": "#b9b9c8",
+   "say": "¿Trabajar de pie? Los beneficios no están claros. Zona gris.", "show": "¿Trabajar de pie? Los beneficios no están claros. Zona gris."},
+  {"vis": "lista", "title": "CONSULTA SI", "items": ["Dolor de pecho", "Pierna hinchada y dolorosa"], "icon": "!", "color": "#ffc46b",
+   "say": "Con dolor de pecho o una pierna hinchada y dolorosa, consulta.", "show": "Con dolor de pecho o una pierna hinchada y dolorosa, consulta."},
+  {"vis": "cierre", "next": "¿10.000 PASOS?", "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para saber si necesitas diez mil pasos.", "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para saber si necesitas 10.000 pasos."}
+ ],
+ "description": "¿Pasas el día sentado? Esto le hace a tu cuerpo 👇\n\n→ Muchas horas sentado al día se asocian a más riesgo de diabetes tipo 2 y enfermedad del corazón.\n→ Después de comer, caminar unos minutos puede bajar el pico de glucosa.\n→ Idea simple: cada 30 minutos, levántate y muévete 2 o 3 minutos (llamadas de pie, ir por agua, escaleras).\n→ El ejercicio diario reduce buena parte de ese riesgo, y moverte durante el día también suma.\n❌ Mito: \"sentarse es el nuevo fumar\". El riesgo es real, pero mucho menor que el de fumar.\n⚠️ ¿Trabajar de pie todo el día? Los beneficios no están claros: zona gris.\n⚠️ Si tienes dolor de pecho, o una pierna hinchada y dolorosa después de estar mucho tiempo sentado, consulta a tu médico de inmediato.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Cuántas horas pasas sentado al día? Te leo en comentarios.\n\nPróximo video: ¿10.000 PASOS?\n\n#sedentarismo #ejercicio #caminar #salud #glucosa #corazon #trabajodeoficina #medicina #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "¿Pasas el día sentado? Esto le hace a tu cuerpo 👇\n\n→ Muchas horas sentado al día se asocian a más riesgo de diabetes tipo 2 y enfermedad del corazón.\n→ Después de comer, caminar unos minutos puede bajar el pico de glucosa.\n→ Idea simple: cada 30 minutos, levántate y muévete 2 o 3 minutos (llamadas de pie, ir por agua, escaleras).\n→ El ejercicio diario reduce buena parte de ese riesgo, y moverte durante el día también suma.\n❌ Mito: \"sentarse es el nuevo fumar\". El riesgo es real, pero mucho menor que el de fumar.\n⚠️ ¿Trabajar de pie todo el día? Los beneficios no están claros: zona gris.\n⚠️ Si tienes dolor de pecho, o una pierna hinchada y dolorosa después de estar mucho tiempo sentado, consulta a tu médico de inmediato.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Cuántas horas pasas sentado al día? Te leo en comentarios.\n\nPróximo video: ¿10.000 PASOS?\n\n#sedentarismo #ejercicio #salud #corazon #dosisdeciencia"
+}
