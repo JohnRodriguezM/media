@@ -1,0 +1,83 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO · MÚSCULO",
+   "big": "16h",
+   "sub": "¿Y TU MÚSCULO?",
+   "pause": 0.2,
+   "say": "Ayunas dieciséis horas. ¿Pierdes músculo?",
+   "show": "Ayunas 16 horas. ¿Pierdes músculo?"
+  },
+  {
+   "vis": "mito",
+   "text": "El ayuno se come tu músculo",
+   "say": "Mito: ayunar se come tu músculo. En dieciséis horas usas sobre todo glucógeno y grasa.",
+   "show": "Mito: ayunar se come tu músculo. En 16 horas usas sobre todo glucógeno y grasa."
+  },
+  {
+   "vis": "texto",
+   "label": "PARTE ES MÚSCULO",
+   "say": "Pero al bajar de peso, una parte de lo que pierdes suele ser músculo, ayunes o no.",
+   "show": "Pero al bajar de peso, una parte de lo que pierdes suele ser músculo, ayunes o no."
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "say": "¿Pierdes más músculo que solo comiendo menos? Evidencia mixta. Zona gris.",
+   "show": "¿Pierdes más músculo que solo comiendo menos? Evidencia mixta. Zona gris."
+  },
+  {
+   "vis": "dato",
+   "label": "ENTRENA FUERZA",
+   "value": "2",
+   "unit": "DÍAS POR SEMANA",
+   "say": "Lo que más lo protege: entrenar fuerza dos días por semana o más.",
+   "show": "Lo que más lo protege: entrenar fuerza 2 días por semana o más."
+  },
+  {
+   "vis": "barras",
+   "label": "PROTEÍNA EN CADA COMIDA",
+   "from": 0.25,
+   "to": 0.8,
+   "color": "#73eff7",
+   "say": "Y comer proteína en cada comida de tu ventana.",
+   "show": "Y comer proteína en cada comida de tu ventana."
+  },
+  {
+   "vis": "nivel",
+   "label": "MÚSCULO CON LA EDAD",
+   "from": 0.9,
+   "to": 0.55,
+   "say": "Después de los cincuenta, el músculo se pierde más fácil.",
+   "show": "Después de los 50, el músculo se pierde más fácil."
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA ANTES SI",
+   "items": [
+    "Diabetes con medicamentos",
+    "Bajo peso o fragilidad",
+    "Embarazo o TCA"
+   ],
+   "icon": "!",
+   "color": "#ffc46b",
+   "say": "Consulta antes si tienes diabetes con medicamentos, bajo peso, embarazo o un trastorno alimentario.",
+   "show": "Consulta antes si tienes diabetes con medicamentos, bajo peso, embarazo o un trastorno alimentario."
+  },
+  {
+   "vis": "cierre",
+   "next": "AYUNO EN MUJERES",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para ayuno en mujeres.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para ayuno en mujeres."
+  }
+ ],
+ "description": "¿El ayuno te hace perder músculo? Esto dice la ciencia 👇\n\n❌ Mito: \"a las pocas horas de ayuno el cuerpo se come tu músculo\". En un ayuno de 16 horas usa sobre todo glucógeno y grasa.\n→ Pero al bajar de peso, una parte de lo que pierdes suele ser músculo, ayunes o no.\n⚠️ ¿El ayuno hace perder más músculo que solo comer menos? La evidencia es mixta: zona gris.\n→ Lo que más lo protege: entrenar fuerza 2 días por semana o más.\n→ Y comer proteína en cada comida de tu ventana.\n→ Después de los 50, el músculo se pierde más fácil: más cuidado.\n⚠️ Consulta a tu médico antes de ayunar si tienes diabetes con medicamentos, bajo peso o fragilidad, embarazo o lactancia, o un trastorno alimentario.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Entrenas fuerza mientras haces ayuno? Te leo en comentarios.\n\nPróximo video: AYUNO EN MUJERES\n\n#ayunointermitente #ayuno #musculo #fuerza #proteina #sarcopenia #salud #medicina #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "¿El ayuno te hace perder músculo? Esto dice la ciencia 👇\n\n❌ Mito: \"a las pocas horas de ayuno el cuerpo se come tu músculo\". En un ayuno de 16 horas usa sobre todo glucógeno y grasa.\n→ Pero al bajar de peso, una parte de lo que pierdes suele ser músculo, ayunes o no.\n⚠️ ¿El ayuno hace perder más músculo que solo comer menos? La evidencia es mixta: zona gris.\n→ Lo que más lo protege: entrenar fuerza 2 días por semana o más.\n→ Y comer proteína en cada comida de tu ventana.\n→ Después de los 50, el músculo se pierde más fácil: más cuidado.\n⚠️ Consulta a tu médico antes de ayunar si tienes diabetes con medicamentos, bajo peso o fragilidad, embarazo o lactancia, o un trastorno alimentario.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Entrenas fuerza mientras haces ayuno? Te leo en comentarios.\n\nPróximo video: AYUNO EN MUJERES\n\n#ayunointermitente #musculo #fuerza #salud #dosisdeciencia"
+}

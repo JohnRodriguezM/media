@@ -1,0 +1,94 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "INTESTINO-CEREBRO",
+   "big": "6",
+   "sub": "FERMENTADOS AL DÍA",
+   "pause": 0.2,
+   "say": "Seis porciones de fermentados al día. ¿Qué pasa?",
+   "show": "6 porciones de fermentados al día. ¿Qué pasa?"
+  },
+  {
+   "vis": "lista",
+   "title": "FERMENTADOS",
+   "items": [
+    "Yogur",
+    "Kéfir",
+    "Chucrut, kimchi"
+   ],
+   "icon": "✓",
+   "color": "#73eff7",
+   "say": "Yogur, kéfir, chucrut o kimchi: alimentos transformados por microbios.",
+   "show": "Yogur, kéfir, chucrut o kimchi: alimentos transformados por microbios."
+  },
+  {
+   "vis": "dato",
+   "label": "ESTUDIO PEQUEÑO",
+   "value": "10",
+   "unit": "SEMANAS",
+   "say": "Eso probó un estudio pequeño: en diez semanas aumentó la variedad de bacterias del intestino.",
+   "show": "Eso probó un estudio pequeño: en 10 semanas aumentó la variedad de bacterias del intestino."
+  },
+  {
+   "vis": "barras",
+   "label": "INFLAMACIÓN",
+   "from": 0.7,
+   "to": 0.4,
+   "color": "#73eff7",
+   "say": "Y bajaron algunos marcadores de inflamación en la sangre.",
+   "show": "Y bajaron algunos marcadores de inflamación en la sangre."
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "say": "Pero fueron pocas personas. ¿Mejora tu salud a largo plazo? Zona gris.",
+   "show": "Pero fueron pocas personas. ¿Mejora tu salud a largo plazo? Zona gris."
+  },
+  {
+   "vis": "mito",
+   "text": "Todo fermentado trae bacterias vivas",
+   "say": "Mito: todo lo fermentado trae bacterias vivas. Muchos se pasteurizan u hornean después.",
+   "show": "Mito: todo lo fermentado trae bacterias vivas. Muchos se pasteurizan u hornean después."
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "ELIGE",
+    "text": "Sin azúcar"
+   },
+   "b": {
+    "title": "OJO CON",
+    "text": "La sal"
+   },
+   "say": "Elige sin azúcar añadida, y ojo con la sal del chucrut o el kimchi.",
+   "show": "Elige sin azúcar añadida, y ojo con la sal del chucrut o el kimchi."
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA SI",
+   "items": [
+    "Defensas muy bajas",
+    "Te caen mal"
+   ],
+   "icon": "!",
+   "color": "#ffc46b",
+   "say": "Si tienes las defensas muy bajas, o alguno te cae mal, consulta a tu médico.",
+   "show": "Si tienes las defensas muy bajas, o alguno te cae mal, consulta a tu médico."
+  },
+  {
+   "vis": "cierre",
+   "next": "LOS ULTRAPROCESADOS",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para los ultraprocesados.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para los ultraprocesados."
+  }
+ ],
+ "description": "¿Los fermentados cambian tu intestino? Esto dice la ciencia 👇\n\n→ Fermentados: yogur, kéfir, chucrut, kimchi… alimentos transformados por microbios.\n→ En un estudio pequeño, personas que comieron unas 6 porciones al día durante 10 semanas aumentaron la variedad de bacterias de su intestino.\n→ Y bajaron algunos marcadores de inflamación en la sangre.\n⚠️ Fueron pocas personas: si esto mejora tu salud a largo plazo es zona gris.\n❌ Mito: \"todo lo fermentado trae bacterias vivas\". Muchos se pasteurizan u hornean después.\n→ Elige versiones sin azúcar añadida y ojo con la sal del chucrut o el kimchi.\n⚠️ Si tienes las defensas muy bajas, o algún fermentado te cae mal, consulta a tu médico.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Qué fermentado comes tú? Te leo en comentarios.\n\nPróximo video: LOS ULTRAPROCESADOS\n\n#microbiota #intestino #fermentados #yogur #kefir #saluddigestiva #salud #medicina #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "¿Los fermentados cambian tu intestino? Esto dice la ciencia 👇\n\n→ Fermentados: yogur, kéfir, chucrut, kimchi… alimentos transformados por microbios.\n→ En un estudio pequeño, personas que comieron unas 6 porciones al día durante 10 semanas aumentaron la variedad de bacterias de su intestino.\n→ Y bajaron algunos marcadores de inflamación en la sangre.\n⚠️ Fueron pocas personas: si esto mejora tu salud a largo plazo es zona gris.\n❌ Mito: \"todo lo fermentado trae bacterias vivas\". Muchos se pasteurizan u hornean después.\n→ Elige versiones sin azúcar añadida y ojo con la sal del chucrut o el kimchi.\n⚠️ Si tienes las defensas muy bajas, o algún fermentado te cae mal, consulta a tu médico.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Qué fermentado comes tú? Te leo en comentarios.\n\nPróximo video: LOS ULTRAPROCESADOS\n\n#microbiota #intestino #fermentados #salud #dosisdeciencia"
+}

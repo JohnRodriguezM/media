@@ -1,0 +1,677 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "INTESTINO-CEREBRO",
+   "big": "6",
+   "sub": "FERMENTADOS AL DÍA",
+   "pause": 0.2,
+   "say": "Seis porciones de fermentados al día. ¿Qué pasa?",
+   "show": "6 porciones de fermentados al día. ¿Qué pasa?",
+   "start": 0.45,
+   "end": 3.206,
+   "words": [
+    {
+     "w": "6",
+     "s": 0.45,
+     "e": 0.816
+    },
+    {
+     "w": "porciones",
+     "s": 0.816,
+     "e": 1.352
+    },
+    {
+     "w": "de",
+     "s": 1.352,
+     "e": 1.547
+    },
+    {
+     "w": "fermentados",
+     "s": 1.547,
+     "e": 2.253
+    },
+    {
+     "w": "al",
+     "s": 2.253,
+     "e": 2.449
+    },
+    {
+     "w": "día.",
+     "s": 2.449,
+     "e": 2.645
+    },
+    {
+     "w": "¿Qué",
+     "s": 2.645,
+     "e": 2.84
+    },
+    {
+     "w": "pasa?",
+     "s": 2.84,
+     "e": 3.206
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "FERMENTADOS",
+   "items": [
+    "Yogur",
+    "Kéfir",
+    "Chucrut, kimchi"
+   ],
+   "icon": "✓",
+   "color": "#73eff7",
+   "say": "Yogur, kéfir, chucrut o kimchi: alimentos transformados por microbios.",
+   "show": "Yogur, kéfir, chucrut o kimchi: alimentos transformados por microbios.",
+   "start": 3.406,
+   "end": 7.506,
+   "words": [
+    {
+     "w": "Yogur,",
+     "s": 3.406,
+     "e": 3.801
+    },
+    {
+     "w": "kéfir,",
+     "s": 3.801,
+     "e": 4.195
+    },
+    {
+     "w": "chucrut",
+     "s": 4.195,
+     "e": 4.589
+    },
+    {
+     "w": "o",
+     "s": 4.589,
+     "e": 4.8
+    },
+    {
+     "w": "kimchi:",
+     "s": 4.8,
+     "e": 5.195
+    },
+    {
+     "w": "alimentos",
+     "s": 5.195,
+     "e": 5.956
+    },
+    {
+     "w": "transformados",
+     "s": 5.956,
+     "e": 6.717
+    },
+    {
+     "w": "por",
+     "s": 6.717,
+     "e": 6.928
+    },
+    {
+     "w": "microbios.",
+     "s": 6.928,
+     "e": 7.506
+    }
+   ]
+  },
+  {
+   "vis": "dato",
+   "label": "ESTUDIO PEQUEÑO",
+   "value": "10",
+   "unit": "SEMANAS",
+   "say": "Eso probó un estudio pequeño: en diez semanas aumentó la variedad de bacterias del intestino.",
+   "show": "Eso probó un estudio pequeño: en 10 semanas aumentó la variedad de bacterias del intestino.",
+   "start": 7.786,
+   "end": 12.951,
+   "words": [
+    {
+     "w": "Eso",
+     "s": 7.786,
+     "e": 8.093
+    },
+    {
+     "w": "probó",
+     "s": 8.093,
+     "e": 8.399
+    },
+    {
+     "w": "un",
+     "s": 8.399,
+     "e": 8.563
+    },
+    {
+     "w": "estudio",
+     "s": 8.563,
+     "e": 9.012
+    },
+    {
+     "w": "pequeño:",
+     "s": 9.012,
+     "e": 9.46
+    },
+    {
+     "w": "en",
+     "s": 9.46,
+     "e": 9.624
+    },
+    {
+     "w": "10",
+     "s": 9.624,
+     "e": 10.073
+    },
+    {
+     "w": "semanas",
+     "s": 10.073,
+     "e": 10.522
+    },
+    {
+     "w": "aumentó",
+     "s": 10.522,
+     "e": 10.97
+    },
+    {
+     "w": "la",
+     "s": 10.97,
+     "e": 11.134
+    },
+    {
+     "w": "variedad",
+     "s": 11.134,
+     "e": 11.583
+    },
+    {
+     "w": "de",
+     "s": 11.583,
+     "e": 11.747
+    },
+    {
+     "w": "bacterias",
+     "s": 11.747,
+     "e": 12.196
+    },
+    {
+     "w": "del",
+     "s": 12.196,
+     "e": 12.36
+    },
+    {
+     "w": "intestino.",
+     "s": 12.36,
+     "e": 12.951
+    }
+   ]
+  },
+  {
+   "vis": "barras",
+   "label": "INFLAMACIÓN",
+   "from": 0.7,
+   "to": 0.4,
+   "color": "#73eff7",
+   "say": "Y bajaron algunos marcadores de inflamación en la sangre.",
+   "show": "Y bajaron algunos marcadores de inflamación en la sangre.",
+   "start": 13.231,
+   "end": 16.328,
+   "words": [
+    {
+     "w": "Y",
+     "s": 13.231,
+     "e": 13.398
+    },
+    {
+     "w": "bajaron",
+     "s": 13.398,
+     "e": 13.855
+    },
+    {
+     "w": "algunos",
+     "s": 13.855,
+     "e": 14.311
+    },
+    {
+     "w": "marcadores",
+     "s": 14.311,
+     "e": 14.913
+    },
+    {
+     "w": "de",
+     "s": 14.913,
+     "e": 15.08
+    },
+    {
+     "w": "inflamación",
+     "s": 15.08,
+     "e": 15.682
+    },
+    {
+     "w": "en",
+     "s": 15.682,
+     "e": 15.849
+    },
+    {
+     "w": "la",
+     "s": 15.849,
+     "e": 16.016
+    },
+    {
+     "w": "sangre.",
+     "s": 16.016,
+     "e": 16.328
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "say": "Pero fueron pocas personas. ¿Mejora tu salud a largo plazo? Zona gris.",
+   "show": "Pero fueron pocas personas. ¿Mejora tu salud a largo plazo? Zona gris.",
+   "start": 16.608,
+   "end": 20.687,
+   "words": [
+    {
+     "w": "Pero",
+     "s": 16.608,
+     "e": 16.961
+    },
+    {
+     "w": "fueron",
+     "s": 16.961,
+     "e": 17.315
+    },
+    {
+     "w": "pocas",
+     "s": 17.315,
+     "e": 17.669
+    },
+    {
+     "w": "personas.",
+     "s": 17.669,
+     "e": 18.187
+    },
+    {
+     "w": "¿Mejora",
+     "s": 18.187,
+     "e": 18.705
+    },
+    {
+     "w": "tu",
+     "s": 18.705,
+     "e": 18.894
+    },
+    {
+     "w": "salud",
+     "s": 18.894,
+     "e": 19.247
+    },
+    {
+     "w": "a",
+     "s": 19.247,
+     "e": 19.437
+    },
+    {
+     "w": "largo",
+     "s": 19.437,
+     "e": 19.79
+    },
+    {
+     "w": "plazo?",
+     "s": 19.79,
+     "e": 20.144
+    },
+    {
+     "w": "Zona",
+     "s": 20.144,
+     "e": 20.497
+    },
+    {
+     "w": "gris.",
+     "s": 20.497,
+     "e": 20.687
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "Todo fermentado trae bacterias vivas",
+   "say": "Mito: todo lo fermentado trae bacterias vivas. Muchos se pasteurizan u hornean después.",
+   "show": "Mito: todo lo fermentado trae bacterias vivas. Muchos se pasteurizan u hornean después.",
+   "start": 20.967,
+   "end": 26.025,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 20.967,
+     "e": 21.342
+    },
+    {
+     "w": "todo",
+     "s": 21.342,
+     "e": 21.718
+    },
+    {
+     "w": "lo",
+     "s": 21.718,
+     "e": 21.919
+    },
+    {
+     "w": "fermentado",
+     "s": 21.919,
+     "e": 22.644
+    },
+    {
+     "w": "trae",
+     "s": 22.644,
+     "e": 22.845
+    },
+    {
+     "w": "bacterias",
+     "s": 22.845,
+     "e": 23.395
+    },
+    {
+     "w": "vivas.",
+     "s": 23.395,
+     "e": 23.771
+    },
+    {
+     "w": "Muchos",
+     "s": 23.771,
+     "e": 24.147
+    },
+    {
+     "w": "se",
+     "s": 24.147,
+     "e": 24.348
+    },
+    {
+     "w": "pasteurizan",
+     "s": 24.348,
+     "e": 25.073
+    },
+    {
+     "w": "u",
+     "s": 25.073,
+     "e": 25.274
+    },
+    {
+     "w": "hornean",
+     "s": 25.274,
+     "e": 25.649
+    },
+    {
+     "w": "después.",
+     "s": 25.649,
+     "e": 26.025
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "ELIGE",
+    "text": "Sin azúcar"
+   },
+   "b": {
+    "title": "OJO CON",
+    "text": "La sal"
+   },
+   "say": "Elige sin azúcar añadida, y ojo con la sal del chucrut o el kimchi.",
+   "show": "Elige sin azúcar añadida, y ojo con la sal del chucrut o el kimchi.",
+   "start": 26.305,
+   "end": 30.234,
+   "words": [
+    {
+     "w": "Elige",
+     "s": 26.305,
+     "e": 26.779
+    },
+    {
+     "w": "sin",
+     "s": 26.779,
+     "e": 26.953
+    },
+    {
+     "w": "azúcar",
+     "s": 26.953,
+     "e": 27.427
+    },
+    {
+     "w": "añadida,",
+     "s": 27.427,
+     "e": 28.052
+    },
+    {
+     "w": "y",
+     "s": 28.052,
+     "e": 28.225
+    },
+    {
+     "w": "ojo",
+     "s": 28.225,
+     "e": 28.548
+    },
+    {
+     "w": "con",
+     "s": 28.548,
+     "e": 28.721
+    },
+    {
+     "w": "la",
+     "s": 28.721,
+     "e": 28.895
+    },
+    {
+     "w": "sal",
+     "s": 28.895,
+     "e": 29.068
+    },
+    {
+     "w": "del",
+     "s": 29.068,
+     "e": 29.241
+    },
+    {
+     "w": "chucrut",
+     "s": 29.241,
+     "e": 29.565
+    },
+    {
+     "w": "o",
+     "s": 29.565,
+     "e": 29.738
+    },
+    {
+     "w": "el",
+     "s": 29.738,
+     "e": 29.911
+    },
+    {
+     "w": "kimchi.",
+     "s": 29.911,
+     "e": 30.234
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA SI",
+   "items": [
+    "Defensas muy bajas",
+    "Te caen mal"
+   ],
+   "icon": "!",
+   "color": "#ffc46b",
+   "say": "Si tienes las defensas muy bajas, o alguno te cae mal, consulta a tu médico.",
+   "show": "Si tienes las defensas muy bajas, o alguno te cae mal, consulta a tu médico.",
+   "start": 30.514,
+   "end": 34.763,
+   "words": [
+    {
+     "w": "Si",
+     "s": 30.514,
+     "e": 30.694
+    },
+    {
+     "w": "tienes",
+     "s": 30.694,
+     "e": 31.029
+    },
+    {
+     "w": "las",
+     "s": 31.029,
+     "e": 31.208
+    },
+    {
+     "w": "defensas",
+     "s": 31.208,
+     "e": 31.7
+    },
+    {
+     "w": "muy",
+     "s": 31.7,
+     "e": 31.879
+    },
+    {
+     "w": "bajas,",
+     "s": 31.879,
+     "e": 32.214
+    },
+    {
+     "w": "o",
+     "s": 32.214,
+     "e": 32.393
+    },
+    {
+     "w": "alguno",
+     "s": 32.393,
+     "e": 32.885
+    },
+    {
+     "w": "te",
+     "s": 32.885,
+     "e": 33.064
+    },
+    {
+     "w": "cae",
+     "s": 33.064,
+     "e": 33.243
+    },
+    {
+     "w": "mal,",
+     "s": 33.243,
+     "e": 33.422
+    },
+    {
+     "w": "consulta",
+     "s": 33.422,
+     "e": 33.914
+    },
+    {
+     "w": "a",
+     "s": 33.914,
+     "e": 34.093
+    },
+    {
+     "w": "tu",
+     "s": 34.093,
+     "e": 34.272
+    },
+    {
+     "w": "médico.",
+     "s": 34.272,
+     "e": 34.763
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "LOS ULTRAPROCESADOS",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para los ultraprocesados.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para los ultraprocesados.",
+   "start": 35.043,
+   "end": 39.762,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 35.043,
+     "e": 35.504
+    },
+    {
+     "w": "tu",
+     "s": 35.504,
+     "e": 35.673
+    },
+    {
+     "w": "ventana",
+     "s": 35.673,
+     "e": 36.134
+    },
+    {
+     "w": "de",
+     "s": 36.134,
+     "e": 36.302
+    },
+    {
+     "w": "ayuno",
+     "s": 36.302,
+     "e": 36.763
+    },
+    {
+     "w": "en",
+     "s": 36.763,
+     "e": 36.931
+    },
+    {
+     "w": "el",
+     "s": 36.931,
+     "e": 37.099
+    },
+    {
+     "w": "link",
+     "s": 37.099,
+     "e": 37.267
+    },
+    {
+     "w": "de",
+     "s": 37.267,
+     "e": 37.436
+    },
+    {
+     "w": "mi",
+     "s": 37.436,
+     "e": 37.604
+    },
+    {
+     "w": "perfil.",
+     "s": 37.604,
+     "e": 37.919
+    },
+    {
+     "w": "Sígueme",
+     "s": 37.919,
+     "e": 38.379
+    },
+    {
+     "w": "para",
+     "s": 38.379,
+     "e": 38.694
+    },
+    {
+     "w": "los",
+     "s": 38.694,
+     "e": 38.862
+    },
+    {
+     "w": "ultraprocesados.",
+     "s": 38.862,
+     "e": 39.762
+    }
+   ]
+  }
+ ],
+ "total": 41.162166666666664,
+ "scene3d": "cell"
+}

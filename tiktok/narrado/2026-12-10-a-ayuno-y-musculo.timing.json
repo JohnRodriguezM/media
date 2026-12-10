@@ -1,0 +1,666 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO · MÚSCULO",
+   "big": "16h",
+   "sub": "¿Y TU MÚSCULO?",
+   "pause": 0.2,
+   "say": "Ayunas dieciséis horas. ¿Pierdes músculo?",
+   "show": "Ayunas 16 horas. ¿Pierdes músculo?",
+   "start": 0.45,
+   "end": 2.74,
+   "words": [
+    {
+     "w": "Ayunas",
+     "s": 0.45,
+     "e": 0.975
+    },
+    {
+     "w": "16",
+     "s": 0.975,
+     "e": 1.499
+    },
+    {
+     "w": "horas.",
+     "s": 1.499,
+     "e": 1.857
+    },
+    {
+     "w": "¿Pierdes",
+     "s": 1.857,
+     "e": 2.215
+    },
+    {
+     "w": "músculo?",
+     "s": 2.215,
+     "e": 2.74
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "El ayuno se come tu músculo",
+   "say": "Mito: ayunar se come tu músculo. En dieciséis horas usas sobre todo glucógeno y grasa.",
+   "show": "Mito: ayunar se come tu músculo. En 16 horas usas sobre todo glucógeno y grasa.",
+   "start": 2.94,
+   "end": 8.0,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 2.94,
+     "e": 3.267
+    },
+    {
+     "w": "ayunar",
+     "s": 3.267,
+     "e": 3.746
+    },
+    {
+     "w": "se",
+     "s": 3.746,
+     "e": 3.921
+    },
+    {
+     "w": "come",
+     "s": 3.921,
+     "e": 4.248
+    },
+    {
+     "w": "tu",
+     "s": 4.248,
+     "e": 4.423
+    },
+    {
+     "w": "músculo.",
+     "s": 4.423,
+     "e": 4.903
+    },
+    {
+     "w": "En",
+     "s": 4.903,
+     "e": 5.078
+    },
+    {
+     "w": "16",
+     "s": 5.078,
+     "e": 5.557
+    },
+    {
+     "w": "horas",
+     "s": 5.557,
+     "e": 5.884
+    },
+    {
+     "w": "usas",
+     "s": 5.884,
+     "e": 6.212
+    },
+    {
+     "w": "sobre",
+     "s": 6.212,
+     "e": 6.539
+    },
+    {
+     "w": "todo",
+     "s": 6.539,
+     "e": 6.866
+    },
+    {
+     "w": "glucógeno",
+     "s": 6.866,
+     "e": 7.498
+    },
+    {
+     "w": "y",
+     "s": 7.498,
+     "e": 7.673
+    },
+    {
+     "w": "grasa.",
+     "s": 7.673,
+     "e": 8.0
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "PARTE ES MÚSCULO",
+   "say": "Pero al bajar de peso, una parte de lo que pierdes suele ser músculo, ayunes o no.",
+   "show": "Pero al bajar de peso, una parte de lo que pierdes suele ser músculo, ayunes o no.",
+   "start": 8.28,
+   "end": 12.486,
+   "words": [
+    {
+     "w": "Pero",
+     "s": 8.28,
+     "e": 8.576
+    },
+    {
+     "w": "al",
+     "s": 8.576,
+     "e": 8.734
+    },
+    {
+     "w": "bajar",
+     "s": 8.734,
+     "e": 9.03
+    },
+    {
+     "w": "de",
+     "s": 9.03,
+     "e": 9.189
+    },
+    {
+     "w": "peso,",
+     "s": 9.189,
+     "e": 9.485
+    },
+    {
+     "w": "una",
+     "s": 9.485,
+     "e": 9.781
+    },
+    {
+     "w": "parte",
+     "s": 9.781,
+     "e": 10.077
+    },
+    {
+     "w": "de",
+     "s": 10.077,
+     "e": 10.235
+    },
+    {
+     "w": "lo",
+     "s": 10.235,
+     "e": 10.393
+    },
+    {
+     "w": "que",
+     "s": 10.393,
+     "e": 10.552
+    },
+    {
+     "w": "pierdes",
+     "s": 10.552,
+     "e": 10.848
+    },
+    {
+     "w": "suele",
+     "s": 10.848,
+     "e": 11.144
+    },
+    {
+     "w": "ser",
+     "s": 11.144,
+     "e": 11.302
+    },
+    {
+     "w": "músculo,",
+     "s": 11.302,
+     "e": 11.736
+    },
+    {
+     "w": "ayunes",
+     "s": 11.736,
+     "e": 12.17
+    },
+    {
+     "w": "o",
+     "s": 12.17,
+     "e": 12.328
+    },
+    {
+     "w": "no.",
+     "s": 12.328,
+     "e": 12.486
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "say": "¿Pierdes más músculo que solo comiendo menos? Evidencia mixta. Zona gris.",
+   "show": "¿Pierdes más músculo que solo comiendo menos? Evidencia mixta. Zona gris.",
+   "start": 12.766,
+   "end": 16.845,
+   "words": [
+    {
+     "w": "¿Pierdes",
+     "s": 12.766,
+     "e": 13.122
+    },
+    {
+     "w": "más",
+     "s": 13.122,
+     "e": 13.312
+    },
+    {
+     "w": "músculo",
+     "s": 13.312,
+     "e": 13.833
+    },
+    {
+     "w": "que",
+     "s": 13.833,
+     "e": 14.024
+    },
+    {
+     "w": "solo",
+     "s": 14.024,
+     "e": 14.379
+    },
+    {
+     "w": "comiendo",
+     "s": 14.379,
+     "e": 14.901
+    },
+    {
+     "w": "menos?",
+     "s": 14.901,
+     "e": 15.256
+    },
+    {
+     "w": "Evidencia",
+     "s": 15.256,
+     "e": 15.943
+    },
+    {
+     "w": "mixta.",
+     "s": 15.943,
+     "e": 16.299
+    },
+    {
+     "w": "Zona",
+     "s": 16.299,
+     "e": 16.654
+    },
+    {
+     "w": "gris.",
+     "s": 16.654,
+     "e": 16.845
+    }
+   ]
+  },
+  {
+   "vis": "dato",
+   "label": "ENTRENA FUERZA",
+   "value": "2",
+   "unit": "DÍAS POR SEMANA",
+   "say": "Lo que más lo protege: entrenar fuerza dos días por semana o más.",
+   "show": "Lo que más lo protege: entrenar fuerza 2 días por semana o más.",
+   "start": 17.125,
+   "end": 20.883,
+   "words": [
+    {
+     "w": "Lo",
+     "s": 17.125,
+     "e": 17.313
+    },
+    {
+     "w": "que",
+     "s": 17.313,
+     "e": 17.501
+    },
+    {
+     "w": "más",
+     "s": 17.501,
+     "e": 17.69
+    },
+    {
+     "w": "lo",
+     "s": 17.69,
+     "e": 17.878
+    },
+    {
+     "w": "protege:",
+     "s": 17.878,
+     "e": 18.394
+    },
+    {
+     "w": "entrenar",
+     "s": 18.394,
+     "e": 18.91
+    },
+    {
+     "w": "fuerza",
+     "s": 18.91,
+     "e": 19.262
+    },
+    {
+     "w": "2",
+     "s": 19.262,
+     "e": 19.614
+    },
+    {
+     "w": "días",
+     "s": 19.614,
+     "e": 19.802
+    },
+    {
+     "w": "por",
+     "s": 19.802,
+     "e": 19.991
+    },
+    {
+     "w": "semana",
+     "s": 19.991,
+     "e": 20.507
+    },
+    {
+     "w": "o",
+     "s": 20.507,
+     "e": 20.695
+    },
+    {
+     "w": "más.",
+     "s": 20.695,
+     "e": 20.883
+    }
+   ]
+  },
+  {
+   "vis": "barras",
+   "label": "PROTEÍNA EN CADA COMIDA",
+   "from": 0.25,
+   "to": 0.8,
+   "color": "#73eff7",
+   "say": "Y comer proteína en cada comida de tu ventana.",
+   "show": "Y comer proteína en cada comida de tu ventana.",
+   "start": 21.163,
+   "end": 23.837,
+   "words": [
+    {
+     "w": "Y",
+     "s": 21.163,
+     "e": 21.331
+    },
+    {
+     "w": "comer",
+     "s": 21.331,
+     "e": 21.644
+    },
+    {
+     "w": "proteína",
+     "s": 21.644,
+     "e": 22.103
+    },
+    {
+     "w": "en",
+     "s": 22.103,
+     "e": 22.271
+    },
+    {
+     "w": "cada",
+     "s": 22.271,
+     "e": 22.584
+    },
+    {
+     "w": "comida",
+     "s": 22.584,
+     "e": 23.043
+    },
+    {
+     "w": "de",
+     "s": 23.043,
+     "e": 23.211
+    },
+    {
+     "w": "tu",
+     "s": 23.211,
+     "e": 23.378
+    },
+    {
+     "w": "ventana.",
+     "s": 23.378,
+     "e": 23.837
+    }
+   ]
+  },
+  {
+   "vis": "nivel",
+   "label": "MÚSCULO CON LA EDAD",
+   "from": 0.9,
+   "to": 0.55,
+   "say": "Después de los cincuenta, el músculo se pierde más fácil.",
+   "show": "Después de los 50, el músculo se pierde más fácil.",
+   "start": 24.117,
+   "end": 27.256,
+   "words": [
+    {
+     "w": "Después",
+     "s": 24.117,
+     "e": 24.482
+    },
+    {
+     "w": "de",
+     "s": 24.482,
+     "e": 24.677
+    },
+    {
+     "w": "los",
+     "s": 24.677,
+     "e": 24.872
+    },
+    {
+     "w": "50,",
+     "s": 24.872,
+     "e": 25.407
+    },
+    {
+     "w": "el",
+     "s": 25.407,
+     "e": 25.602
+    },
+    {
+     "w": "músculo",
+     "s": 25.602,
+     "e": 26.136
+    },
+    {
+     "w": "se",
+     "s": 26.136,
+     "e": 26.332
+    },
+    {
+     "w": "pierde",
+     "s": 26.332,
+     "e": 26.696
+    },
+    {
+     "w": "más",
+     "s": 26.696,
+     "e": 26.892
+    },
+    {
+     "w": "fácil.",
+     "s": 26.892,
+     "e": 27.256
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA ANTES SI",
+   "items": [
+    "Diabetes con medicamentos",
+    "Bajo peso o fragilidad",
+    "Embarazo o TCA"
+   ],
+   "icon": "!",
+   "color": "#ffc46b",
+   "say": "Consulta antes si tienes diabetes con medicamentos, bajo peso, embarazo o un trastorno alimentario.",
+   "show": "Consulta antes si tienes diabetes con medicamentos, bajo peso, embarazo o un trastorno alimentario.",
+   "start": 27.536,
+   "end": 33.386,
+   "words": [
+    {
+     "w": "Consulta",
+     "s": 27.536,
+     "e": 28.033
+    },
+    {
+     "w": "antes",
+     "s": 28.033,
+     "e": 28.372
+    },
+    {
+     "w": "si",
+     "s": 28.372,
+     "e": 28.553
+    },
+    {
+     "w": "tienes",
+     "s": 28.553,
+     "e": 28.892
+    },
+    {
+     "w": "diabetes",
+     "s": 28.892,
+     "e": 29.389
+    },
+    {
+     "w": "con",
+     "s": 29.389,
+     "e": 29.57
+    },
+    {
+     "w": "medicamentos,",
+     "s": 29.57,
+     "e": 30.382
+    },
+    {
+     "w": "bajo",
+     "s": 30.382,
+     "e": 30.721
+    },
+    {
+     "w": "peso,",
+     "s": 30.721,
+     "e": 31.06
+    },
+    {
+     "w": "embarazo",
+     "s": 31.06,
+     "e": 31.714
+    },
+    {
+     "w": "o",
+     "s": 31.714,
+     "e": 31.896
+    },
+    {
+     "w": "un",
+     "s": 31.896,
+     "e": 32.077
+    },
+    {
+     "w": "trastorno",
+     "s": 32.077,
+     "e": 32.574
+    },
+    {
+     "w": "alimentario.",
+     "s": 32.574,
+     "e": 33.386
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "AYUNO EN MUJERES",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para ayuno en mujeres.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para ayuno en mujeres.",
+   "start": 33.666,
+   "end": 38.128,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 33.666,
+     "e": 34.099
+    },
+    {
+     "w": "tu",
+     "s": 34.099,
+     "e": 34.258
+    },
+    {
+     "w": "ventana",
+     "s": 34.258,
+     "e": 34.692
+    },
+    {
+     "w": "de",
+     "s": 34.692,
+     "e": 34.85
+    },
+    {
+     "w": "ayuno",
+     "s": 34.85,
+     "e": 35.284
+    },
+    {
+     "w": "en",
+     "s": 35.284,
+     "e": 35.442
+    },
+    {
+     "w": "el",
+     "s": 35.442,
+     "e": 35.601
+    },
+    {
+     "w": "link",
+     "s": 35.601,
+     "e": 35.759
+    },
+    {
+     "w": "de",
+     "s": 35.759,
+     "e": 35.918
+    },
+    {
+     "w": "mi",
+     "s": 35.918,
+     "e": 36.076
+    },
+    {
+     "w": "perfil.",
+     "s": 36.076,
+     "e": 36.372
+    },
+    {
+     "w": "Sígueme",
+     "s": 36.372,
+     "e": 36.806
+    },
+    {
+     "w": "para",
+     "s": 36.806,
+     "e": 37.102
+    },
+    {
+     "w": "ayuno",
+     "s": 37.102,
+     "e": 37.536
+    },
+    {
+     "w": "en",
+     "s": 37.536,
+     "e": 37.694
+    },
+    {
+     "w": "mujeres.",
+     "s": 37.694,
+     "e": 38.128
+    }
+   ]
+  }
+ ],
+ "total": 39.528333333333336,
+ "scene3d": "cell"
+}
