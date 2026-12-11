@@ -1,0 +1,638 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO · MUJERES",
+   "big": "16h",
+   "sub": "¿FUNCIONA IGUAL?",
+   "pause": 0.2,
+   "say": "Eres mujer y ayunas dieciséis horas.",
+   "show": "Eres mujer y ayunas 16 horas.",
+   "start": 0.45,
+   "end": 2.779,
+   "words": [
+    {
+     "w": "Eres",
+     "s": 0.45,
+     "e": 0.81
+    },
+    {
+     "w": "mujer",
+     "s": 0.81,
+     "e": 1.171
+    },
+    {
+     "w": "y",
+     "s": 1.171,
+     "e": 1.363
+    },
+    {
+     "w": "ayunas",
+     "s": 1.363,
+     "e": 1.891
+    },
+    {
+     "w": "16",
+     "s": 1.891,
+     "e": 2.419
+    },
+    {
+     "w": "horas.",
+     "s": 2.419,
+     "e": 2.779
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "AYUNO",
+    "text": "Bajan de peso"
+   },
+   "b": {
+    "title": "COMER MENOS",
+    "text": "Resultado parecido"
+   },
+   "say": "Muchos estudios de ayuno incluyeron sobre todo mujeres, y bajaron de peso parecido a comer menos.",
+   "show": "Muchos estudios de ayuno incluyeron sobre todo mujeres, y bajaron de peso parecido a comer menos.",
+   "start": 2.979,
+   "end": 8.61,
+   "words": [
+    {
+     "w": "Muchos",
+     "s": 2.979,
+     "e": 3.295
+    },
+    {
+     "w": "estudios",
+     "s": 3.295,
+     "e": 3.757
+    },
+    {
+     "w": "de",
+     "s": 3.757,
+     "e": 3.925
+    },
+    {
+     "w": "ayuno",
+     "s": 3.925,
+     "e": 4.387
+    },
+    {
+     "w": "incluyeron",
+     "s": 4.387,
+     "e": 4.996
+    },
+    {
+     "w": "sobre",
+     "s": 4.996,
+     "e": 5.311
+    },
+    {
+     "w": "todo",
+     "s": 5.311,
+     "e": 5.626
+    },
+    {
+     "w": "mujeres,",
+     "s": 5.626,
+     "e": 6.088
+    },
+    {
+     "w": "y",
+     "s": 6.088,
+     "e": 6.257
+    },
+    {
+     "w": "bajaron",
+     "s": 6.257,
+     "e": 6.719
+    },
+    {
+     "w": "de",
+     "s": 6.719,
+     "e": 6.887
+    },
+    {
+     "w": "peso",
+     "s": 6.887,
+     "e": 7.202
+    },
+    {
+     "w": "parecido",
+     "s": 7.202,
+     "e": 7.811
+    },
+    {
+     "w": "a",
+     "s": 7.811,
+     "e": 7.98
+    },
+    {
+     "w": "comer",
+     "s": 7.98,
+     "e": 8.295
+    },
+    {
+     "w": "menos.",
+     "s": 8.295,
+     "e": 8.61
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "ESTUDIOS EN RATAS",
+   "say": "Muchos miedos sobre ayuno y hormonas femeninas vienen de estudios en ratas.",
+   "show": "Muchos miedos sobre ayuno y hormonas femeninas vienen de estudios en ratas.",
+   "start": 8.89,
+   "end": 13.224,
+   "words": [
+    {
+     "w": "Muchos",
+     "s": 8.89,
+     "e": 9.225
+    },
+    {
+     "w": "miedos",
+     "s": 9.225,
+     "e": 9.561
+    },
+    {
+     "w": "sobre",
+     "s": 9.561,
+     "e": 9.896
+    },
+    {
+     "w": "ayuno",
+     "s": 9.896,
+     "e": 10.387
+    },
+    {
+     "w": "y",
+     "s": 10.387,
+     "e": 10.566
+    },
+    {
+     "w": "hormonas",
+     "s": 10.566,
+     "e": 11.057
+    },
+    {
+     "w": "femeninas",
+     "s": 11.057,
+     "e": 11.704
+    },
+    {
+     "w": "vienen",
+     "s": 11.704,
+     "e": 12.039
+    },
+    {
+     "w": "de",
+     "s": 12.039,
+     "e": 12.219
+    },
+    {
+     "w": "estudios",
+     "s": 12.219,
+     "e": 12.71
+    },
+    {
+     "w": "en",
+     "s": 12.71,
+     "e": 12.889
+    },
+    {
+     "w": "ratas.",
+     "s": 12.889,
+     "e": 13.224
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "say": "En mujeres, pocos estudios, sin cambios grandes en el estrógeno. Zona gris.",
+   "show": "En mujeres, pocos estudios, sin cambios grandes en el estrógeno. Zona gris.",
+   "start": 13.504,
+   "end": 17.711,
+   "words": [
+    {
+     "w": "En",
+     "s": 13.504,
+     "e": 13.699
+    },
+    {
+     "w": "mujeres,",
+     "s": 13.699,
+     "e": 14.233
+    },
+    {
+     "w": "pocos",
+     "s": 14.233,
+     "e": 14.598
+    },
+    {
+     "w": "estudios,",
+     "s": 14.598,
+     "e": 15.132
+    },
+    {
+     "w": "sin",
+     "s": 15.132,
+     "e": 15.328
+    },
+    {
+     "w": "cambios",
+     "s": 15.328,
+     "e": 15.692
+    },
+    {
+     "w": "grandes",
+     "s": 15.692,
+     "e": 16.057
+    },
+    {
+     "w": "en",
+     "s": 16.057,
+     "e": 16.252
+    },
+    {
+     "w": "el",
+     "s": 16.252,
+     "e": 16.447
+    },
+    {
+     "w": "estrógeno.",
+     "s": 16.447,
+     "e": 17.151
+    },
+    {
+     "w": "Zona",
+     "s": 17.151,
+     "e": 17.516
+    },
+    {
+     "w": "gris.",
+     "s": 17.516,
+     "e": 17.711
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "Ayunar según tu ciclo",
+   "say": "Mito: hay que ajustar el ayuno a tu ciclo. No hay estudios que lo respalden.",
+   "show": "Mito: hay que ajustar el ayuno a tu ciclo. No hay estudios que lo respalden.",
+   "start": 17.991,
+   "end": 21.941,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 17.991,
+     "e": 18.302
+    },
+    {
+     "w": "hay",
+     "s": 18.302,
+     "e": 18.469
+    },
+    {
+     "w": "que",
+     "s": 18.469,
+     "e": 18.636
+    },
+    {
+     "w": "ajustar",
+     "s": 18.636,
+     "e": 19.093
+    },
+    {
+     "w": "el",
+     "s": 19.093,
+     "e": 19.259
+    },
+    {
+     "w": "ayuno",
+     "s": 19.259,
+     "e": 19.716
+    },
+    {
+     "w": "a",
+     "s": 19.716,
+     "e": 19.883
+    },
+    {
+     "w": "tu",
+     "s": 19.883,
+     "e": 20.049
+    },
+    {
+     "w": "ciclo.",
+     "s": 20.049,
+     "e": 20.361
+    },
+    {
+     "w": "No",
+     "s": 20.361,
+     "e": 20.528
+    },
+    {
+     "w": "hay",
+     "s": 20.528,
+     "e": 20.695
+    },
+    {
+     "w": "estudios",
+     "s": 20.695,
+     "e": 21.151
+    },
+    {
+     "w": "que",
+     "s": 21.151,
+     "e": 21.318
+    },
+    {
+     "w": "lo",
+     "s": 21.318,
+     "e": 21.485
+    },
+    {
+     "w": "respalden.",
+     "s": 21.485,
+     "e": 21.941
+    }
+   ]
+  },
+  {
+   "vis": "nivel",
+   "label": "TU REGLA ES UNA SEÑAL",
+   "from": 0.9,
+   "to": 0.3,
+   "say": "Alarma: si tu regla se altera o desaparece, suspende y consulta.",
+   "show": "Alarma: si tu regla se altera o desaparece, suspende y consulta.",
+   "start": 22.221,
+   "end": 25.935,
+   "words": [
+    {
+     "w": "Alarma:",
+     "s": 22.221,
+     "e": 22.677
+    },
+    {
+     "w": "si",
+     "s": 22.677,
+     "e": 22.844
+    },
+    {
+     "w": "tu",
+     "s": 22.844,
+     "e": 23.01
+    },
+    {
+     "w": "regla",
+     "s": 23.01,
+     "e": 23.322
+    },
+    {
+     "w": "se",
+     "s": 23.322,
+     "e": 23.488
+    },
+    {
+     "w": "altera",
+     "s": 23.488,
+     "e": 23.944
+    },
+    {
+     "w": "o",
+     "s": 23.944,
+     "e": 24.111
+    },
+    {
+     "w": "desaparece,",
+     "s": 24.111,
+     "e": 24.856
+    },
+    {
+     "w": "suspende",
+     "s": 24.856,
+     "e": 25.312
+    },
+    {
+     "w": "y",
+     "s": 25.312,
+     "e": 25.479
+    },
+    {
+     "w": "consulta.",
+     "s": 25.479,
+     "e": 25.935
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA ANTES SI",
+   "items": [
+    "Embarazo o lactancia",
+    "Buscas embarazo",
+    "Diabetes o TCA"
+   ],
+   "icon": "!",
+   "color": "#ffc46b",
+   "say": "Consulta antes si estás embarazada, lactando o buscando embarazo, o tienes diabetes o un trastorno alimentario.",
+   "show": "Consulta antes si estás embarazada, lactando o buscando embarazo, o tienes diabetes o un trastorno alimentario.",
+   "start": 26.215,
+   "end": 32.724,
+   "words": [
+    {
+     "w": "Consulta",
+     "s": 26.215,
+     "e": 26.698
+    },
+    {
+     "w": "antes",
+     "s": 26.698,
+     "e": 27.028
+    },
+    {
+     "w": "si",
+     "s": 27.028,
+     "e": 27.205
+    },
+    {
+     "w": "estás",
+     "s": 27.205,
+     "e": 27.535
+    },
+    {
+     "w": "embarazada,",
+     "s": 27.535,
+     "e": 28.326
+    },
+    {
+     "w": "lactando",
+     "s": 28.326,
+     "e": 28.809
+    },
+    {
+     "w": "o",
+     "s": 28.809,
+     "e": 28.986
+    },
+    {
+     "w": "buscando",
+     "s": 28.986,
+     "e": 29.469
+    },
+    {
+     "w": "embarazo,",
+     "s": 29.469,
+     "e": 30.107
+    },
+    {
+     "w": "o",
+     "s": 30.107,
+     "e": 30.283
+    },
+    {
+     "w": "tienes",
+     "s": 30.283,
+     "e": 30.613
+    },
+    {
+     "w": "diabetes",
+     "s": 30.613,
+     "e": 31.097
+    },
+    {
+     "w": "o",
+     "s": 31.097,
+     "e": 31.273
+    },
+    {
+     "w": "un",
+     "s": 31.273,
+     "e": 31.45
+    },
+    {
+     "w": "trastorno",
+     "s": 31.45,
+     "e": 31.933
+    },
+    {
+     "w": "alimentario.",
+     "s": 31.933,
+     "e": 32.724
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "QUÉ ROMPE EL AYUNO",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para saber qué rompe el ayuno.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para saber qué rompe el ayuno.",
+   "start": 33.004,
+   "end": 37.979,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 33.004,
+     "e": 33.456
+    },
+    {
+     "w": "tu",
+     "s": 33.456,
+     "e": 33.621
+    },
+    {
+     "w": "ventana",
+     "s": 33.621,
+     "e": 34.072
+    },
+    {
+     "w": "de",
+     "s": 34.072,
+     "e": 34.237
+    },
+    {
+     "w": "ayuno",
+     "s": 34.237,
+     "e": 34.689
+    },
+    {
+     "w": "en",
+     "s": 34.689,
+     "e": 34.853
+    },
+    {
+     "w": "el",
+     "s": 34.853,
+     "e": 35.018
+    },
+    {
+     "w": "link",
+     "s": 35.018,
+     "e": 35.183
+    },
+    {
+     "w": "de",
+     "s": 35.183,
+     "e": 35.348
+    },
+    {
+     "w": "mi",
+     "s": 35.348,
+     "e": 35.513
+    },
+    {
+     "w": "perfil.",
+     "s": 35.513,
+     "e": 35.821
+    },
+    {
+     "w": "Sígueme",
+     "s": 35.821,
+     "e": 36.273
+    },
+    {
+     "w": "para",
+     "s": 36.273,
+     "e": 36.581
+    },
+    {
+     "w": "saber",
+     "s": 36.581,
+     "e": 36.889
+    },
+    {
+     "w": "qué",
+     "s": 36.889,
+     "e": 37.054
+    },
+    {
+     "w": "rompe",
+     "s": 37.054,
+     "e": 37.362
+    },
+    {
+     "w": "el",
+     "s": 37.362,
+     "e": 37.527
+    },
+    {
+     "w": "ayuno.",
+     "s": 37.527,
+     "e": 37.979
+    }
+   ]
+  }
+ ],
+ "total": 39.37875,
+ "scene3d": "cell"
+}

@@ -1,0 +1,671 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "HORMONAS · TIROIDES",
+   "big": "20g",
+   "sub": "Y MARCA TU RITMO",
+   "pause": 0.2,
+   "say": "Tu tiroides pesa unos veinte gramos.",
+   "show": "Tu tiroides pesa unos 20 gramos.",
+   "start": 0.45,
+   "end": 2.642,
+   "words": [
+    {
+     "w": "Tu",
+     "s": 0.45,
+     "e": 0.631
+    },
+    {
+     "w": "tiroides",
+     "s": 0.631,
+     "e": 1.128
+    },
+    {
+     "w": "pesa",
+     "s": 1.128,
+     "e": 1.467
+    },
+    {
+     "w": "unos",
+     "s": 1.467,
+     "e": 1.806
+    },
+    {
+     "w": "20",
+     "s": 1.806,
+     "e": 2.303
+    },
+    {
+     "w": "gramos.",
+     "s": 2.303,
+     "e": 2.642
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "HORMONAS T3 Y T4",
+   "say": "Sus hormonas marcan el ritmo de tu metabolismo: corazón, temperatura, energía.",
+   "show": "Sus hormonas marcan el ritmo de tu metabolismo: corazón, temperatura, energía.",
+   "start": 2.842,
+   "end": 7.427,
+   "words": [
+    {
+     "w": "Sus",
+     "s": 2.842,
+     "e": 3.026
+    },
+    {
+     "w": "hormonas",
+     "s": 3.026,
+     "e": 3.53
+    },
+    {
+     "w": "marcan",
+     "s": 3.53,
+     "e": 3.874
+    },
+    {
+     "w": "el",
+     "s": 3.874,
+     "e": 4.058
+    },
+    {
+     "w": "ritmo",
+     "s": 4.058,
+     "e": 4.403
+    },
+    {
+     "w": "de",
+     "s": 4.403,
+     "e": 4.587
+    },
+    {
+     "w": "tu",
+     "s": 4.587,
+     "e": 4.771
+    },
+    {
+     "w": "metabolismo:",
+     "s": 4.771,
+     "e": 5.595
+    },
+    {
+     "w": "corazón,",
+     "s": 5.595,
+     "e": 6.099
+    },
+    {
+     "w": "temperatura,",
+     "s": 6.099,
+     "e": 6.923
+    },
+    {
+     "w": "energía.",
+     "s": 6.923,
+     "e": 7.427
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "POCA",
+    "text": "Todo va lento"
+   },
+   "b": {
+    "title": "MUCHA",
+    "text": "Todo se acelera"
+   },
+   "say": "Si fabrica poca, todo va lento: cansancio y frío. Si fabrica mucha, todo se acelera: palpitaciones.",
+   "show": "Si fabrica poca, todo va lento: cansancio y frío. Si fabrica mucha, todo se acelera: palpitaciones.",
+   "start": 7.707,
+   "end": 13.535,
+   "words": [
+    {
+     "w": "Si",
+     "s": 7.707,
+     "e": 7.891
+    },
+    {
+     "w": "fabrica",
+     "s": 7.891,
+     "e": 8.396
+    },
+    {
+     "w": "poca,",
+     "s": 8.396,
+     "e": 8.74
+    },
+    {
+     "w": "todo",
+     "s": 8.74,
+     "e": 9.084
+    },
+    {
+     "w": "va",
+     "s": 9.084,
+     "e": 9.268
+    },
+    {
+     "w": "lento:",
+     "s": 9.268,
+     "e": 9.612
+    },
+    {
+     "w": "cansancio",
+     "s": 9.612,
+     "e": 10.117
+    },
+    {
+     "w": "y",
+     "s": 10.117,
+     "e": 10.301
+    },
+    {
+     "w": "frío.",
+     "s": 10.301,
+     "e": 10.485
+    },
+    {
+     "w": "Si",
+     "s": 10.485,
+     "e": 10.669
+    },
+    {
+     "w": "fabrica",
+     "s": 10.669,
+     "e": 11.173
+    },
+    {
+     "w": "mucha,",
+     "s": 11.173,
+     "e": 11.518
+    },
+    {
+     "w": "todo",
+     "s": 11.518,
+     "e": 11.862
+    },
+    {
+     "w": "se",
+     "s": 11.862,
+     "e": 12.046
+    },
+    {
+     "w": "acelera:",
+     "s": 12.046,
+     "e": 12.71
+    },
+    {
+     "w": "palpitaciones.",
+     "s": 12.71,
+     "e": 13.535
+    }
+   ]
+  },
+  {
+   "vis": "barras",
+   "label": "MÁS FRECUENTE EN MUJERES",
+   "from": 0.25,
+   "to": 0.85,
+   "color": "#ffc46b",
+   "say": "Sus problemas son varias veces más frecuentes en mujeres.",
+   "show": "Sus problemas son varias veces más frecuentes en mujeres.",
+   "start": 13.815,
+   "end": 17.168,
+   "words": [
+    {
+     "w": "Sus",
+     "s": 13.815,
+     "e": 14.025
+    },
+    {
+     "w": "problemas",
+     "s": 14.025,
+     "e": 14.601
+    },
+    {
+     "w": "son",
+     "s": 14.601,
+     "e": 14.811
+    },
+    {
+     "w": "varias",
+     "s": 14.811,
+     "e": 15.204
+    },
+    {
+     "w": "veces",
+     "s": 15.204,
+     "e": 15.597
+    },
+    {
+     "w": "más",
+     "s": 15.597,
+     "e": 15.807
+    },
+    {
+     "w": "frecuentes",
+     "s": 15.807,
+     "e": 16.382
+    },
+    {
+     "w": "en",
+     "s": 16.382,
+     "e": 16.593
+    },
+    {
+     "w": "mujeres.",
+     "s": 16.593,
+     "e": 17.168
+    }
+   ]
+  },
+  {
+   "vis": "dato",
+   "label": "SE MIDE CON",
+   "value": "TSH",
+   "unit": "ANÁLISIS DE SANGRE",
+   "say": "Se revisa con un análisis de sangre: la TSH.",
+   "show": "Se revisa con un análisis de sangre: la TSH.",
+   "start": 17.448,
+   "end": 20.413,
+   "words": [
+    {
+     "w": "Se",
+     "s": 17.448,
+     "e": 17.657
+    },
+    {
+     "w": "revisa",
+     "s": 17.657,
+     "e": 18.228
+    },
+    {
+     "w": "con",
+     "s": 18.228,
+     "e": 18.436
+    },
+    {
+     "w": "un",
+     "s": 18.436,
+     "e": 18.645
+    },
+    {
+     "w": "análisis",
+     "s": 18.645,
+     "e": 19.397
+    },
+    {
+     "w": "de",
+     "s": 19.397,
+     "e": 19.606
+    },
+    {
+     "w": "sangre:",
+     "s": 19.606,
+     "e": 19.996
+    },
+    {
+     "w": "la",
+     "s": 19.996,
+     "e": 20.204
+    },
+    {
+     "w": "TSH.",
+     "s": 20.204,
+     "e": 20.413
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "No bajo de peso: es la tiroides",
+   "say": "Mito: si no bajo de peso, es la tiroides. El hipotiroidismo suele sumar pocos kilos.",
+   "show": "Mito: si no bajo de peso, es la tiroides. El hipotiroidismo suele sumar pocos kilos.",
+   "start": 20.692,
+   "end": 25.411,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 20.692,
+     "e": 21.017
+    },
+    {
+     "w": "si",
+     "s": 21.017,
+     "e": 21.191
+    },
+    {
+     "w": "no",
+     "s": 21.191,
+     "e": 21.364
+    },
+    {
+     "w": "bajo",
+     "s": 21.364,
+     "e": 21.689
+    },
+    {
+     "w": "de",
+     "s": 21.689,
+     "e": 21.863
+    },
+    {
+     "w": "peso,",
+     "s": 21.863,
+     "e": 22.187
+    },
+    {
+     "w": "es",
+     "s": 22.187,
+     "e": 22.361
+    },
+    {
+     "w": "la",
+     "s": 22.361,
+     "e": 22.535
+    },
+    {
+     "w": "tiroides.",
+     "s": 22.535,
+     "e": 23.01
+    },
+    {
+     "w": "El",
+     "s": 23.01,
+     "e": 23.184
+    },
+    {
+     "w": "hipotiroidismo",
+     "s": 23.184,
+     "e": 24.113
+    },
+    {
+     "w": "suele",
+     "s": 24.113,
+     "e": 24.437
+    },
+    {
+     "w": "sumar",
+     "s": 24.437,
+     "e": 24.762
+    },
+    {
+     "w": "pocos",
+     "s": 24.762,
+     "e": 25.087
+    },
+    {
+     "w": "kilos.",
+     "s": 25.087,
+     "e": 25.411
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "!",
+   "text": "NO LA CAMBIES SOLO",
+   "color": "#ff8a8a",
+   "say": "Si tomas pastilla para la tiroides, no cambies la dosis solo.",
+   "show": "Si tomas pastilla para la tiroides, no cambies la dosis solo.",
+   "start": 25.691,
+   "end": 29.044,
+   "words": [
+    {
+     "w": "Si",
+     "s": 25.691,
+     "e": 25.869
+    },
+    {
+     "w": "tomas",
+     "s": 25.869,
+     "e": 26.202
+    },
+    {
+     "w": "pastilla",
+     "s": 26.202,
+     "e": 26.69
+    },
+    {
+     "w": "para",
+     "s": 26.69,
+     "e": 27.023
+    },
+    {
+     "w": "la",
+     "s": 27.023,
+     "e": 27.201
+    },
+    {
+     "w": "tiroides,",
+     "s": 27.201,
+     "e": 27.689
+    },
+    {
+     "w": "no",
+     "s": 27.689,
+     "e": 27.867
+    },
+    {
+     "w": "cambies",
+     "s": 27.867,
+     "e": 28.2
+    },
+    {
+     "w": "la",
+     "s": 28.2,
+     "e": 28.378
+    },
+    {
+     "w": "dosis",
+     "s": 28.378,
+     "e": 28.711
+    },
+    {
+     "w": "solo.",
+     "s": 28.711,
+     "e": 29.044
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA SI",
+   "items": [
+    "Cansancio que no se va",
+    "Frío constante",
+    "Bulto en el cuello"
+   ],
+   "icon": "!",
+   "color": "#ffc46b",
+   "say": "Consulta si el cansancio y el frío no se van, o notas un bulto en el cuello.",
+   "show": "Consulta si el cansancio y el frío no se van, o notas un bulto en el cuello.",
+   "start": 29.324,
+   "end": 33.36,
+   "words": [
+    {
+     "w": "Consulta",
+     "s": 29.324,
+     "e": 29.803
+    },
+    {
+     "w": "si",
+     "s": 29.803,
+     "e": 29.978
+    },
+    {
+     "w": "el",
+     "s": 29.978,
+     "e": 30.153
+    },
+    {
+     "w": "cansancio",
+     "s": 30.153,
+     "e": 30.632
+    },
+    {
+     "w": "y",
+     "s": 30.632,
+     "e": 30.807
+    },
+    {
+     "w": "el",
+     "s": 30.807,
+     "e": 30.981
+    },
+    {
+     "w": "frío",
+     "s": 30.981,
+     "e": 31.156
+    },
+    {
+     "w": "no",
+     "s": 31.156,
+     "e": 31.331
+    },
+    {
+     "w": "se",
+     "s": 31.331,
+     "e": 31.506
+    },
+    {
+     "w": "van,",
+     "s": 31.506,
+     "e": 31.681
+    },
+    {
+     "w": "o",
+     "s": 31.681,
+     "e": 31.855
+    },
+    {
+     "w": "notas",
+     "s": 31.855,
+     "e": 32.182
+    },
+    {
+     "w": "un",
+     "s": 32.182,
+     "e": 32.357
+    },
+    {
+     "w": "bulto",
+     "s": 32.357,
+     "e": 32.684
+    },
+    {
+     "w": "en",
+     "s": 32.684,
+     "e": 32.859
+    },
+    {
+     "w": "el",
+     "s": 32.859,
+     "e": 33.034
+    },
+    {
+     "w": "cuello.",
+     "s": 33.034,
+     "e": 33.36
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "LA TESTOSTERONA",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para entender la testosterona.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para entender la testosterona.",
+   "start": 33.64,
+   "end": 38.466,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 33.64,
+     "e": 34.082
+    },
+    {
+     "w": "tu",
+     "s": 34.082,
+     "e": 34.244
+    },
+    {
+     "w": "ventana",
+     "s": 34.244,
+     "e": 34.685
+    },
+    {
+     "w": "de",
+     "s": 34.685,
+     "e": 34.847
+    },
+    {
+     "w": "ayuno",
+     "s": 34.847,
+     "e": 35.289
+    },
+    {
+     "w": "en",
+     "s": 35.289,
+     "e": 35.45
+    },
+    {
+     "w": "el",
+     "s": 35.45,
+     "e": 35.611
+    },
+    {
+     "w": "link",
+     "s": 35.611,
+     "e": 35.772
+    },
+    {
+     "w": "de",
+     "s": 35.772,
+     "e": 35.934
+    },
+    {
+     "w": "mi",
+     "s": 35.934,
+     "e": 36.095
+    },
+    {
+     "w": "perfil.",
+     "s": 36.095,
+     "e": 36.397
+    },
+    {
+     "w": "Sígueme",
+     "s": 36.397,
+     "e": 36.839
+    },
+    {
+     "w": "para",
+     "s": 36.839,
+     "e": 37.14
+    },
+    {
+     "w": "entender",
+     "s": 37.14,
+     "e": 37.582
+    },
+    {
+     "w": "la",
+     "s": 37.582,
+     "e": 37.743
+    },
+    {
+     "w": "testosterona.",
+     "s": 37.743,
+     "e": 38.466
+    }
+   ]
+  }
+ ],
+ "total": 39.86570833333333,
+ "scene3d": "molecule"
+}

@@ -1,0 +1,88 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "molecule",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "HORMONAS · TIROIDES",
+   "big": "20g",
+   "sub": "Y MARCA TU RITMO",
+   "pause": 0.2,
+   "say": "Tu tiroides pesa unos veinte gramos.",
+   "show": "Tu tiroides pesa unos 20 gramos."
+  },
+  {
+   "vis": "texto",
+   "label": "HORMONAS T3 Y T4",
+   "say": "Sus hormonas marcan el ritmo de tu metabolismo: corazón, temperatura, energía.",
+   "show": "Sus hormonas marcan el ritmo de tu metabolismo: corazón, temperatura, energía."
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "POCA",
+    "text": "Todo va lento"
+   },
+   "b": {
+    "title": "MUCHA",
+    "text": "Todo se acelera"
+   },
+   "say": "Si fabrica poca, todo va lento: cansancio y frío. Si fabrica mucha, todo se acelera: palpitaciones.",
+   "show": "Si fabrica poca, todo va lento: cansancio y frío. Si fabrica mucha, todo se acelera: palpitaciones."
+  },
+  {
+   "vis": "barras",
+   "label": "MÁS FRECUENTE EN MUJERES",
+   "from": 0.25,
+   "to": 0.85,
+   "color": "#ffc46b",
+   "say": "Sus problemas son varias veces más frecuentes en mujeres.",
+   "show": "Sus problemas son varias veces más frecuentes en mujeres."
+  },
+  {
+   "vis": "dato",
+   "label": "SE MIDE CON",
+   "value": "TSH",
+   "unit": "ANÁLISIS DE SANGRE",
+   "say": "Se revisa con un análisis de sangre: la TSH.",
+   "show": "Se revisa con un análisis de sangre: la TSH."
+  },
+  {
+   "vis": "mito",
+   "text": "No bajo de peso: es la tiroides",
+   "say": "Mito: si no bajo de peso, es la tiroides. El hipotiroidismo suele sumar pocos kilos.",
+   "show": "Mito: si no bajo de peso, es la tiroides. El hipotiroidismo suele sumar pocos kilos."
+  },
+  {
+   "vis": "sello",
+   "mark": "!",
+   "text": "NO LA CAMBIES SOLO",
+   "color": "#ff8a8a",
+   "say": "Si tomas pastilla para la tiroides, no cambies la dosis solo.",
+   "show": "Si tomas pastilla para la tiroides, no cambies la dosis solo."
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA SI",
+   "items": [
+    "Cansancio que no se va",
+    "Frío constante",
+    "Bulto en el cuello"
+   ],
+   "icon": "!",
+   "color": "#ffc46b",
+   "say": "Consulta si el cansancio y el frío no se van, o notas un bulto en el cuello.",
+   "show": "Consulta si el cansancio y el frío no se van, o notas un bulto en el cuello."
+  },
+  {
+   "vis": "cierre",
+   "next": "LA TESTOSTERONA",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para entender la testosterona.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para entender la testosterona."
+  }
+ ],
+ "description": "Tu tiroides pesa unos 20 gramos y marca el ritmo de todo tu cuerpo 👇\n\n→ Sus hormonas (T3 y T4) marcan el ritmo de tu metabolismo: corazón, temperatura, energía.\n→ Si fabrica poca (hipotiroidismo), todo va lento: cansancio, frío, estreñimiento.\n→ Si fabrica mucha (hipertiroidismo), todo se acelera: palpitaciones, temblor.\n→ Sus problemas son varias veces más frecuentes en mujeres y aumentan con la edad.\n→ Se revisa con un análisis de sangre sencillo: la TSH.\n❌ Mito: \"si no bajo de peso, es la tiroides\". El hipotiroidismo suele subir pocos kilos, en buena parte líquido.\n⚠️ Si tomas pastilla para la tiroides, no cambies la dosis por tu cuenta.\n⚠️ Consulta si tienes cansancio y frío que no se van, palpitaciones o temblor, o un bulto en el cuello.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Te han revisado la tiroides alguna vez? Te leo en comentarios.\n\nPróximo video: LA TESTOSTERONA\n\n#tiroides #hipotiroidismo #hormonas #metabolismo #saludfemenina #salud #medicina #ayunointermitente #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "Tu tiroides pesa unos 20 gramos y marca el ritmo de todo tu cuerpo 👇\n\n→ Sus hormonas (T3 y T4) marcan el ritmo de tu metabolismo: corazón, temperatura, energía.\n→ Si fabrica poca (hipotiroidismo), todo va lento: cansancio, frío, estreñimiento.\n→ Si fabrica mucha (hipertiroidismo), todo se acelera: palpitaciones, temblor.\n→ Sus problemas son varias veces más frecuentes en mujeres y aumentan con la edad.\n→ Se revisa con un análisis de sangre sencillo: la TSH.\n❌ Mito: \"si no bajo de peso, es la tiroides\". El hipotiroidismo suele subir pocos kilos, en buena parte líquido.\n⚠️ Si tomas pastilla para la tiroides, no cambies la dosis por tu cuenta.\n⚠️ Consulta si tienes cansancio y frío que no se van, palpitaciones o temblor, o un bulto en el cuello.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Te han revisado la tiroides alguna vez? Te leo en comentarios.\n\nPróximo video: LA TESTOSTERONA\n\n#tiroides #hormonas #metabolismo #salud #dosisdeciencia"
+}

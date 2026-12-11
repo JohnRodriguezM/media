@@ -1,0 +1,79 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO · MUJERES",
+   "big": "16h",
+   "sub": "¿FUNCIONA IGUAL?",
+   "pause": 0.2,
+   "say": "Eres mujer y ayunas dieciséis horas.",
+   "show": "Eres mujer y ayunas 16 horas."
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "AYUNO",
+    "text": "Bajan de peso"
+   },
+   "b": {
+    "title": "COMER MENOS",
+    "text": "Resultado parecido"
+   },
+   "say": "Muchos estudios de ayuno incluyeron sobre todo mujeres, y bajaron de peso parecido a comer menos.",
+   "show": "Muchos estudios de ayuno incluyeron sobre todo mujeres, y bajaron de peso parecido a comer menos."
+  },
+  {
+   "vis": "texto",
+   "label": "ESTUDIOS EN RATAS",
+   "say": "Muchos miedos sobre ayuno y hormonas femeninas vienen de estudios en ratas.",
+   "show": "Muchos miedos sobre ayuno y hormonas femeninas vienen de estudios en ratas."
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "say": "En mujeres, pocos estudios, sin cambios grandes en el estrógeno. Zona gris.",
+   "show": "En mujeres, pocos estudios, sin cambios grandes en el estrógeno. Zona gris."
+  },
+  {
+   "vis": "mito",
+   "text": "Ayunar según tu ciclo",
+   "say": "Mito: hay que ajustar el ayuno a tu ciclo. No hay estudios que lo respalden.",
+   "show": "Mito: hay que ajustar el ayuno a tu ciclo. No hay estudios que lo respalden."
+  },
+  {
+   "vis": "nivel",
+   "label": "TU REGLA ES UNA SEÑAL",
+   "from": 0.9,
+   "to": 0.3,
+   "say": "Alarma: si tu regla se altera o desaparece, suspende y consulta.",
+   "show": "Alarma: si tu regla se altera o desaparece, suspende y consulta."
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA ANTES SI",
+   "items": [
+    "Embarazo o lactancia",
+    "Buscas embarazo",
+    "Diabetes o TCA"
+   ],
+   "icon": "!",
+   "color": "#ffc46b",
+   "say": "Consulta antes si estás embarazada, lactando o buscando embarazo, o tienes diabetes o un trastorno alimentario.",
+   "show": "Consulta antes si estás embarazada, lactando o buscando embarazo, o tienes diabetes o un trastorno alimentario."
+  },
+  {
+   "vis": "cierre",
+   "next": "QUÉ ROMPE EL AYUNO",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para saber qué rompe el ayuno.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para saber qué rompe el ayuno."
+  }
+ ],
+ "description": "¿El ayuno funciona igual en mujeres? Esto dice la ciencia 👇\n\n→ Muchos estudios de ayuno de 16 horas incluyeron sobre todo mujeres: bajaron de peso, de forma parecida a solo comer menos.\n→ Muchos miedos sobre ayuno y hormonas femeninas vienen de estudios en ratas, con restricciones mucho más fuertes.\n⚠️ En mujeres, pocos estudios, sin cambios grandes en el estrógeno. Zona gris.\n❌ Mito: \"hay que ajustar el ayuno a tu ciclo menstrual\". Se dice mucho, pero no hay estudios que lo respalden.\n⚠️ Señal de alarma: si tu regla se vuelve irregular o desaparece, suspende el ayuno y consulta a tu médico.\n⚠️ Consulta antes de ayunar si estás embarazada, lactando o buscando embarazo, o si tienes diabetes con medicamentos o un trastorno alimentario.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Has notado algún cambio en tu ciclo con el ayuno? Te leo en comentarios.\n\nPróximo video: QUÉ ROMPE EL AYUNO\n\n#ayunointermitente #ayuno #mujeres #saludfemenina #hormonas #ciclomenstrual #salud #medicina #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "¿El ayuno funciona igual en mujeres? Esto dice la ciencia 👇\n\n→ Muchos estudios de ayuno de 16 horas incluyeron sobre todo mujeres: bajaron de peso, de forma parecida a solo comer menos.\n→ Muchos miedos sobre ayuno y hormonas femeninas vienen de estudios en ratas, con restricciones mucho más fuertes.\n⚠️ En mujeres, pocos estudios, sin cambios grandes en el estrógeno. Zona gris.\n❌ Mito: \"hay que ajustar el ayuno a tu ciclo menstrual\". Se dice mucho, pero no hay estudios que lo respalden.\n⚠️ Señal de alarma: si tu regla se vuelve irregular o desaparece, suspende el ayuno y consulta a tu médico.\n⚠️ Consulta antes de ayunar si estás embarazada, lactando o buscando embarazo, o si tienes diabetes con medicamentos o un trastorno alimentario.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Has notado algún cambio en tu ciclo con el ayuno? Te leo en comentarios.\n\nPróximo video: QUÉ ROMPE EL AYUNO\n\n#ayunointermitente #mujeres #saludfemenina #salud #dosisdeciencia"
+}
