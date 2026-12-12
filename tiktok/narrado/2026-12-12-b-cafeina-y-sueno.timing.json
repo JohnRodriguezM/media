@@ -1,0 +1,665 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "SUEÑO · CAFEÍNA",
+   "big": "3pm",
+   "sub": "¿Y A LAS 8 DE LA NOCHE?",
+   "pause": 0.2,
+   "say": "Tomas café a las tres de la tarde.",
+   "show": "Tomas café a las 3 de la tarde.",
+   "start": 0.45,
+   "end": 2.391,
+   "words": [
+    {
+     "w": "Tomas",
+     "s": 0.45,
+     "e": 0.766
+    },
+    {
+     "w": "café",
+     "s": 0.766,
+     "e": 1.082
+    },
+    {
+     "w": "a",
+     "s": 1.082,
+     "e": 1.251
+    },
+    {
+     "w": "las",
+     "s": 1.251,
+     "e": 1.42
+    },
+    {
+     "w": "3",
+     "s": 1.42,
+     "e": 1.736
+    },
+    {
+     "w": "de",
+     "s": 1.736,
+     "e": 1.906
+    },
+    {
+     "w": "la",
+     "s": 1.906,
+     "e": 2.075
+    },
+    {
+     "w": "tarde.",
+     "s": 2.075,
+     "e": 2.391
+    }
+   ]
+  },
+  {
+   "vis": "dato",
+   "label": "VIDA MEDIA",
+   "value": "≈5",
+   "unit": "HORAS",
+   "say": "La cafeína tarda unas cinco horas en bajar a la mitad.",
+   "show": "La cafeína tarda unas 5 horas en bajar a la mitad.",
+   "start": 2.591,
+   "end": 5.539,
+   "words": [
+    {
+     "w": "La",
+     "s": 2.591,
+     "e": 2.755
+    },
+    {
+     "w": "cafeína",
+     "s": 2.755,
+     "e": 3.205
+    },
+    {
+     "w": "tarda",
+     "s": 3.205,
+     "e": 3.512
+    },
+    {
+     "w": "unas",
+     "s": 3.512,
+     "e": 3.819
+    },
+    {
+     "w": "5",
+     "s": 3.819,
+     "e": 4.125
+    },
+    {
+     "w": "horas",
+     "s": 4.125,
+     "e": 4.432
+    },
+    {
+     "w": "en",
+     "s": 4.432,
+     "e": 4.597
+    },
+    {
+     "w": "bajar",
+     "s": 4.597,
+     "e": 4.903
+    },
+    {
+     "w": "a",
+     "s": 4.903,
+     "e": 5.068
+    },
+    {
+     "w": "la",
+     "s": 5.068,
+     "e": 5.232
+    },
+    {
+     "w": "mitad.",
+     "s": 5.232,
+     "e": 5.539
+    }
+   ]
+  },
+  {
+   "vis": "nivel",
+   "label": "CAFEÍNA A LAS 8 PM",
+   "from": 1.0,
+   "to": 0.5,
+   "say": "A las ocho de la noche, puede quedar la mitad.",
+   "show": "A las 8 de la noche, puede quedar la mitad.",
+   "start": 5.819,
+   "end": 8.186,
+   "words": [
+    {
+     "w": "A",
+     "s": 5.819,
+     "e": 5.984
+    },
+    {
+     "w": "las",
+     "s": 5.984,
+     "e": 6.149
+    },
+    {
+     "w": "8",
+     "s": 6.149,
+     "e": 6.457
+    },
+    {
+     "w": "de",
+     "s": 6.457,
+     "e": 6.622
+    },
+    {
+     "w": "la",
+     "s": 6.622,
+     "e": 6.787
+    },
+    {
+     "w": "noche,",
+     "s": 6.787,
+     "e": 7.096
+    },
+    {
+     "w": "puede",
+     "s": 7.096,
+     "e": 7.404
+    },
+    {
+     "w": "quedar",
+     "s": 7.404,
+     "e": 7.713
+    },
+    {
+     "w": "la",
+     "s": 7.713,
+     "e": 7.878
+    },
+    {
+     "w": "mitad.",
+     "s": 7.878,
+     "e": 8.186
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "BLOQUEA LA ADENOSINA",
+   "say": "Bloquea la adenosina, la señal que acumula sueño durante el día.",
+   "show": "Bloquea la adenosina, la señal que acumula sueño durante el día.",
+   "start": 8.466,
+   "end": 12.225,
+   "words": [
+    {
+     "w": "Bloquea",
+     "s": 8.466,
+     "e": 8.794
+    },
+    {
+     "w": "la",
+     "s": 8.794,
+     "e": 8.969
+    },
+    {
+     "w": "adenosina,",
+     "s": 8.969,
+     "e": 9.755
+    },
+    {
+     "w": "la",
+     "s": 9.755,
+     "e": 9.93
+    },
+    {
+     "w": "señal",
+     "s": 9.93,
+     "e": 10.258
+    },
+    {
+     "w": "que",
+     "s": 10.258,
+     "e": 10.433
+    },
+    {
+     "w": "acumula",
+     "s": 10.433,
+     "e": 11.066
+    },
+    {
+     "w": "sueño",
+     "s": 11.066,
+     "e": 11.394
+    },
+    {
+     "w": "durante",
+     "s": 11.394,
+     "e": 11.874
+    },
+    {
+     "w": "el",
+     "s": 11.874,
+     "e": 12.049
+    },
+    {
+     "w": "día.",
+     "s": 12.049,
+     "e": 12.225
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "Me duermo igual",
+   "say": "Mito: si me duermo igual, no me afecta. Puede quitarte sueño profundo sin notarlo.",
+   "show": "Mito: si me duermo igual, no me afecta. Puede quitarte sueño profundo sin notarlo.",
+   "start": 12.505,
+   "end": 17.01,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 12.505,
+     "e": 12.838
+    },
+    {
+     "w": "si",
+     "s": 12.838,
+     "e": 13.016
+    },
+    {
+     "w": "me",
+     "s": 13.016,
+     "e": 13.194
+    },
+    {
+     "w": "duermo",
+     "s": 13.194,
+     "e": 13.527
+    },
+    {
+     "w": "igual,",
+     "s": 13.527,
+     "e": 13.859
+    },
+    {
+     "w": "no",
+     "s": 13.859,
+     "e": 14.038
+    },
+    {
+     "w": "me",
+     "s": 14.038,
+     "e": 14.216
+    },
+    {
+     "w": "afecta.",
+     "s": 14.216,
+     "e": 14.703
+    },
+    {
+     "w": "Puede",
+     "s": 14.703,
+     "e": 15.036
+    },
+    {
+     "w": "quitarte",
+     "s": 15.036,
+     "e": 15.524
+    },
+    {
+     "w": "sueño",
+     "s": 15.524,
+     "e": 15.857
+    },
+    {
+     "w": "profundo",
+     "s": 15.857,
+     "e": 16.344
+    },
+    {
+     "w": "sin",
+     "s": 16.344,
+     "e": 16.522
+    },
+    {
+     "w": "notarlo.",
+     "s": 16.522,
+     "e": 17.01
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "TAMBIÉN TIENEN",
+   "items": [
+    "Té negro o verde",
+    "Mate",
+    "Gaseosas de cola"
+   ],
+   "icon": "!",
+   "color": "#ffc46b",
+   "say": "También tienen cafeína: el té, el mate y las gaseosas de cola.",
+   "show": "También tienen cafeína: el té, el mate y las gaseosas de cola.",
+   "start": 17.29,
+   "end": 20.942,
+   "words": [
+    {
+     "w": "También",
+     "s": 17.29,
+     "e": 17.65
+    },
+    {
+     "w": "tienen",
+     "s": 17.65,
+     "e": 18.01
+    },
+    {
+     "w": "cafeína:",
+     "s": 18.01,
+     "e": 18.538
+    },
+    {
+     "w": "el",
+     "s": 18.538,
+     "e": 18.731
+    },
+    {
+     "w": "té,",
+     "s": 18.731,
+     "e": 18.923
+    },
+    {
+     "w": "el",
+     "s": 18.923,
+     "e": 19.116
+    },
+    {
+     "w": "mate",
+     "s": 19.116,
+     "e": 19.476
+    },
+    {
+     "w": "y",
+     "s": 19.476,
+     "e": 19.669
+    },
+    {
+     "w": "las",
+     "s": 19.669,
+     "e": 19.862
+    },
+    {
+     "w": "gaseosas",
+     "s": 19.862,
+     "e": 20.389
+    },
+    {
+     "w": "de",
+     "s": 20.389,
+     "e": 20.582
+    },
+    {
+     "w": "cola.",
+     "s": 20.582,
+     "e": 20.942
+    }
+   ]
+  },
+  {
+   "vis": "linea",
+   "h": 14,
+   "label": "ÚLTIMO CAFÉ",
+   "label2": "≈8 H ANTES DE DORMIR",
+   "say": "Guía prudente: último café unas ocho horas antes de dormir. ¿Hora exacta? Zona gris.",
+   "show": "Guía prudente: último café unas 8 horas antes de dormir. ¿Hora exacta? Zona gris.",
+   "start": 21.222,
+   "end": 26.133,
+   "words": [
+    {
+     "w": "Guía",
+     "s": 21.222,
+     "e": 21.41
+    },
+    {
+     "w": "prudente:",
+     "s": 21.41,
+     "e": 21.924
+    },
+    {
+     "w": "último",
+     "s": 21.924,
+     "e": 22.438
+    },
+    {
+     "w": "café",
+     "s": 22.438,
+     "e": 22.788
+    },
+    {
+     "w": "unas",
+     "s": 22.788,
+     "e": 23.139
+    },
+    {
+     "w": "8",
+     "s": 23.139,
+     "e": 23.49
+    },
+    {
+     "w": "horas",
+     "s": 23.49,
+     "e": 23.84
+    },
+    {
+     "w": "antes",
+     "s": 23.84,
+     "e": 24.191
+    },
+    {
+     "w": "de",
+     "s": 24.191,
+     "e": 24.379
+    },
+    {
+     "w": "dormir.",
+     "s": 24.379,
+     "e": 24.73
+    },
+    {
+     "w": "¿Hora",
+     "s": 24.73,
+     "e": 25.08
+    },
+    {
+     "w": "exacta?",
+     "s": 25.08,
+     "e": 25.594
+    },
+    {
+     "w": "Zona",
+     "s": 25.594,
+     "e": 25.945
+    },
+    {
+     "w": "gris.",
+     "s": 25.945,
+     "e": 26.133
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "!",
+   "text": "CONSULTA",
+   "color": "#ff8a8a",
+   "say": "Si duermes mal aunque dejes el café, o roncas fuerte, consulta.",
+   "show": "Si duermes mal aunque dejes el café, o roncas fuerte, consulta.",
+   "start": 26.413,
+   "end": 29.915,
+   "words": [
+    {
+     "w": "Si",
+     "s": 26.413,
+     "e": 26.608
+    },
+    {
+     "w": "duermes",
+     "s": 26.608,
+     "e": 26.972
+    },
+    {
+     "w": "mal",
+     "s": 26.972,
+     "e": 27.167
+    },
+    {
+     "w": "aunque",
+     "s": 27.167,
+     "e": 27.532
+    },
+    {
+     "w": "dejes",
+     "s": 27.532,
+     "e": 27.897
+    },
+    {
+     "w": "el",
+     "s": 27.897,
+     "e": 28.092
+    },
+    {
+     "w": "café,",
+     "s": 28.092,
+     "e": 28.456
+    },
+    {
+     "w": "o",
+     "s": 28.456,
+     "e": 28.651
+    },
+    {
+     "w": "roncas",
+     "s": 28.651,
+     "e": 29.016
+    },
+    {
+     "w": "fuerte,",
+     "s": 29.016,
+     "e": 29.381
+    },
+    {
+     "w": "consulta.",
+     "s": 29.381,
+     "e": 29.915
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "LAS PANTALLAS",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para entender las pantallas y el sueño.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para entender las pantallas y el sueño.",
+   "start": 30.195,
+   "end": 35.618,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 30.195,
+     "e": 30.659
+    },
+    {
+     "w": "tu",
+     "s": 30.659,
+     "e": 30.828
+    },
+    {
+     "w": "ventana",
+     "s": 30.828,
+     "e": 31.291
+    },
+    {
+     "w": "de",
+     "s": 31.291,
+     "e": 31.461
+    },
+    {
+     "w": "ayuno",
+     "s": 31.461,
+     "e": 31.924
+    },
+    {
+     "w": "en",
+     "s": 31.924,
+     "e": 32.093
+    },
+    {
+     "w": "el",
+     "s": 32.093,
+     "e": 32.263
+    },
+    {
+     "w": "link",
+     "s": 32.263,
+     "e": 32.432
+    },
+    {
+     "w": "de",
+     "s": 32.432,
+     "e": 32.601
+    },
+    {
+     "w": "mi",
+     "s": 32.601,
+     "e": 32.77
+    },
+    {
+     "w": "perfil.",
+     "s": 32.77,
+     "e": 33.087
+    },
+    {
+     "w": "Sígueme",
+     "s": 33.087,
+     "e": 33.55
+    },
+    {
+     "w": "para",
+     "s": 33.55,
+     "e": 33.867
+    },
+    {
+     "w": "entender",
+     "s": 33.867,
+     "e": 34.33
+    },
+    {
+     "w": "las",
+     "s": 34.33,
+     "e": 34.499
+    },
+    {
+     "w": "pantallas",
+     "s": 34.499,
+     "e": 34.963
+    },
+    {
+     "w": "y",
+     "s": 34.963,
+     "e": 35.132
+    },
+    {
+     "w": "el",
+     "s": 35.132,
+     "e": 35.301
+    },
+    {
+     "w": "sueño.",
+     "s": 35.301,
+     "e": 35.618
+    }
+   ]
+  }
+ ],
+ "total": 37.01770833333333,
+ "scene3d": "molecule"
+}

@@ -1,0 +1,91 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO · LA LISTA",
+   "big": "16h",
+   "sub": "¿QUÉ LO ROMPE?",
+   "pause": 0.2,
+   "say": "Ayunas dieciséis horas. ¿Qué lo rompe?",
+   "show": "Ayunas 16 horas. ¿Qué lo rompe?"
+  },
+  {
+   "vis": "texto",
+   "label": "CALORÍAS = LO ROMPEN",
+   "say": "Regla simple: si tiene calorías, en la práctica rompe el ayuno.",
+   "show": "Regla simple: si tiene calorías, en la práctica rompe el ayuno."
+  },
+  {
+   "vis": "lista",
+   "title": "NO LO ROMPEN",
+   "items": [
+    "Agua",
+    "Café negro",
+    "Té o aromática"
+   ],
+   "foot": "SIN AZÚCAR",
+   "icon": "✓",
+   "color": "#73eff7",
+   "say": "No lo rompen: agua, café negro, té o aromática, siempre sin azúcar.",
+   "show": "No lo rompen: agua, café negro, té o aromática, siempre sin azúcar."
+  },
+  {
+   "vis": "lista",
+   "title": "SÍ LO ROMPEN",
+   "items": [
+    "Azúcar o panela",
+    "Leche o crema",
+    "Jugos y gaseosas"
+   ],
+   "icon": "✕",
+   "color": "#ff8a8a",
+   "say": "Sí lo rompen: azúcar o panela, leche o crema, jugos y gaseosas.",
+   "show": "Sí lo rompen: azúcar o panela, leche o crema, jugos y gaseosas."
+  },
+  {
+   "vis": "mito",
+   "text": "Una cucharadita no cuenta",
+   "say": "Mito: una cucharadita de azúcar no cuenta. Sí cuenta.",
+   "show": "Mito: una cucharadita de azúcar no cuenta. Sí cuenta."
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "say": "¿Endulzantes sin calorías? Los estudios no coinciden. Zona gris.",
+   "show": "¿Endulzantes sin calorías? Los estudios no coinciden. Zona gris."
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "PASTILLAS",
+    "text": "No las suspendas"
+   },
+   "b": {
+    "title": "TU MÉDICO",
+    "text": "Te dice cómo"
+   },
+   "say": "¿Y tus pastillas? No las suspendas por ayunar. Pregúntale a tu médico cómo tomarlas.",
+   "show": "¿Y tus pastillas? No las suspendas por ayunar. Pregúntale a tu médico cómo tomarlas."
+  },
+  {
+   "vis": "texto",
+   "label": "CONSULTA ANTES",
+   "say": "Con diabetes en tratamiento, embarazo o un trastorno alimentario, consulta antes de ayunar.",
+   "show": "Con diabetes en tratamiento, embarazo o un trastorno alimentario, consulta antes de ayunar."
+  },
+  {
+   "vis": "cierre",
+   "next": "CETOSIS O AUTOFAGIA",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para entender cetosis y autofagia.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para entender cetosis y autofagia."
+  }
+ ],
+ "description": "¿Qué rompe el ayuno? La lista corta 👇\n\n→ Regla simple: si tiene calorías, en la práctica rompe el ayuno.\n→ No lo rompen: agua, café negro y té o aromática, siempre sin azúcar.\n→ Sí lo rompen: azúcar o panela, leche o crema, jugos y gaseosas.\n❌ Mito: \"una cucharadita de azúcar no cuenta\". Sí cuenta: ya son calorías.\n⚠️ Endulzantes sin calorías: los estudios no coinciden. Zona gris.\n⚠️ ¿Tomas medicamentos? No los suspendas por ayunar: pregúntale a tu médico cómo y cuándo tomarlos.\n⚠️ Consulta antes de ayunar si tienes diabetes en tratamiento, estás embarazada o lactando, o tienes un trastorno alimentario.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Qué tomas tú durante el ayuno? Te leo en comentarios.\n\nPróximo video: CETOSIS O AUTOFAGIA\n\n#ayunointermitente #ayuno #querompeelayuno #cafenegro #salud #medicina #nutricion #bienestar #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "¿Qué rompe el ayuno? La lista corta 👇\n\n→ Regla simple: si tiene calorías, en la práctica rompe el ayuno.\n→ No lo rompen: agua, café negro y té o aromática, siempre sin azúcar.\n→ Sí lo rompen: azúcar o panela, leche o crema, jugos y gaseosas.\n❌ Mito: \"una cucharadita de azúcar no cuenta\". Sí cuenta: ya son calorías.\n⚠️ Endulzantes sin calorías: los estudios no coinciden. Zona gris.\n⚠️ ¿Tomas medicamentos? No los suspendas por ayunar: pregúntale a tu médico cómo y cuándo tomarlos.\n⚠️ Consulta antes de ayunar si tienes diabetes en tratamiento, estás embarazada o lactando, o tienes un trastorno alimentario.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Qué tomas tú durante el ayuno? Te leo en comentarios.\n\nPróximo video: CETOSIS O AUTOFAGIA\n\n#ayunointermitente #ayuno #salud #nutricion #dosisdeciencia"
+}

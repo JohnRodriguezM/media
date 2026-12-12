@@ -1,0 +1,82 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "molecule",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "SUEÑO · CAFEÍNA",
+   "big": "3pm",
+   "sub": "¿Y A LAS 8 DE LA NOCHE?",
+   "pause": 0.2,
+   "say": "Tomas café a las tres de la tarde.",
+   "show": "Tomas café a las 3 de la tarde."
+  },
+  {
+   "vis": "dato",
+   "label": "VIDA MEDIA",
+   "value": "≈5",
+   "unit": "HORAS",
+   "say": "La cafeína tarda unas cinco horas en bajar a la mitad.",
+   "show": "La cafeína tarda unas 5 horas en bajar a la mitad."
+  },
+  {
+   "vis": "nivel",
+   "label": "CAFEÍNA A LAS 8 PM",
+   "from": 1.0,
+   "to": 0.5,
+   "say": "A las ocho de la noche, puede quedar la mitad.",
+   "show": "A las 8 de la noche, puede quedar la mitad."
+  },
+  {
+   "vis": "texto",
+   "label": "BLOQUEA LA ADENOSINA",
+   "say": "Bloquea la adenosina, la señal que acumula sueño durante el día.",
+   "show": "Bloquea la adenosina, la señal que acumula sueño durante el día."
+  },
+  {
+   "vis": "mito",
+   "text": "Me duermo igual",
+   "say": "Mito: si me duermo igual, no me afecta. Puede quitarte sueño profundo sin notarlo.",
+   "show": "Mito: si me duermo igual, no me afecta. Puede quitarte sueño profundo sin notarlo."
+  },
+  {
+   "vis": "lista",
+   "title": "TAMBIÉN TIENEN",
+   "items": [
+    "Té negro o verde",
+    "Mate",
+    "Gaseosas de cola"
+   ],
+   "icon": "!",
+   "color": "#ffc46b",
+   "say": "También tienen cafeína: el té, el mate y las gaseosas de cola.",
+   "show": "También tienen cafeína: el té, el mate y las gaseosas de cola."
+  },
+  {
+   "vis": "linea",
+   "h": 14,
+   "label": "ÚLTIMO CAFÉ",
+   "label2": "≈8 H ANTES DE DORMIR",
+   "say": "Guía prudente: último café unas ocho horas antes de dormir. ¿Hora exacta? Zona gris.",
+   "show": "Guía prudente: último café unas 8 horas antes de dormir. ¿Hora exacta? Zona gris."
+  },
+  {
+   "vis": "sello",
+   "mark": "!",
+   "text": "CONSULTA",
+   "color": "#ff8a8a",
+   "say": "Si duermes mal aunque dejes el café, o roncas fuerte, consulta.",
+   "show": "Si duermes mal aunque dejes el café, o roncas fuerte, consulta."
+  },
+  {
+   "vis": "cierre",
+   "next": "LAS PANTALLAS",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para entender las pantallas y el sueño.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para entender las pantallas y el sueño."
+  }
+ ],
+ "description": "Tu café de las 3 de la tarde puede seguir activo a la hora de dormir 👇\n\n→ La cafeína tarda unas 5 horas en bajar a la mitad (vida media), y varía mucho entre personas.\n→ Si tomas café a las 3 pm, a las 8 pm puede quedar la mitad.\n→ Bloquea la adenosina, la señal química que acumula sueño durante el día.\n❌ Mito: \"si me duermo igual, no me afecta\". En estudios, la cafeína puede reducir el sueño profundo y acortar el sueño aunque no lo notes.\n→ También tienen cafeína: té negro y verde, mate y gaseosas de cola.\n⚠️ Guía prudente: el último café unas 8 horas antes de dormir. La hora límite exacta cambia en cada persona: zona gris.\n⚠️ Si duermes mal aunque dejes el café, o roncas fuerte, consulta a tu médico.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿A qué hora tomas tu último café? Te leo en comentarios.\n\nPróximo video: LAS PANTALLAS Y EL SUEÑO\n\n#cafeina #cafe #sueño #insomnio #dormirbien #cerebro #salud #medicina #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "Tu café de las 3 de la tarde puede seguir activo a la hora de dormir 👇\n\n→ La cafeína tarda unas 5 horas en bajar a la mitad (vida media), y varía mucho entre personas.\n→ Si tomas café a las 3 pm, a las 8 pm puede quedar la mitad.\n→ Bloquea la adenosina, la señal química que acumula sueño durante el día.\n❌ Mito: \"si me duermo igual, no me afecta\". En estudios, la cafeína puede reducir el sueño profundo y acortar el sueño aunque no lo notes.\n→ También tienen cafeína: té negro y verde, mate y gaseosas de cola.\n⚠️ Guía prudente: el último café unas 8 horas antes de dormir. La hora límite exacta cambia en cada persona: zona gris.\n⚠️ Si duermes mal aunque dejes el café, o roncas fuerte, consulta a tu médico.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿A qué hora tomas tu último café? Te leo en comentarios.\n\nPróximo video: LAS PANTALLAS Y EL SUEÑO\n\n#cafeina #sueño #dormirbien #salud #dosisdeciencia"
+}

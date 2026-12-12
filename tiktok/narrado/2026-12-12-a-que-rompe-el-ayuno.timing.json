@@ -1,0 +1,639 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO · LA LISTA",
+   "big": "16h",
+   "sub": "¿QUÉ LO ROMPE?",
+   "pause": 0.2,
+   "say": "Ayunas dieciséis horas. ¿Qué lo rompe?",
+   "show": "Ayunas 16 horas. ¿Qué lo rompe?",
+   "start": 0.45,
+   "end": 2.591,
+   "words": [
+    {
+     "w": "Ayunas",
+     "s": 0.45,
+     "e": 0.973
+    },
+    {
+     "w": "16",
+     "s": 0.973,
+     "e": 1.496
+    },
+    {
+     "w": "horas.",
+     "s": 1.496,
+     "e": 1.852
+    },
+    {
+     "w": "¿Qué",
+     "s": 1.852,
+     "e": 2.043
+    },
+    {
+     "w": "lo",
+     "s": 2.043,
+     "e": 2.234
+    },
+    {
+     "w": "rompe?",
+     "s": 2.234,
+     "e": 2.591
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "CALORÍAS = LO ROMPEN",
+   "say": "Regla simple: si tiene calorías, en la práctica rompe el ayuno.",
+   "show": "Regla simple: si tiene calorías, en la práctica rompe el ayuno.",
+   "start": 2.791,
+   "end": 6.356,
+   "words": [
+    {
+     "w": "Regla",
+     "s": 2.791,
+     "e": 3.129
+    },
+    {
+     "w": "simple:",
+     "s": 3.129,
+     "e": 3.468
+    },
+    {
+     "w": "si",
+     "s": 3.468,
+     "e": 3.649
+    },
+    {
+     "w": "tiene",
+     "s": 3.649,
+     "e": 3.987
+    },
+    {
+     "w": "calorías,",
+     "s": 3.987,
+     "e": 4.483
+    },
+    {
+     "w": "en",
+     "s": 4.483,
+     "e": 4.664
+    },
+    {
+     "w": "la",
+     "s": 4.664,
+     "e": 4.845
+    },
+    {
+     "w": "práctica",
+     "s": 4.845,
+     "e": 5.341
+    },
+    {
+     "w": "rompe",
+     "s": 5.341,
+     "e": 5.679
+    },
+    {
+     "w": "el",
+     "s": 5.679,
+     "e": 5.86
+    },
+    {
+     "w": "ayuno.",
+     "s": 5.86,
+     "e": 6.356
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "NO LO ROMPEN",
+   "items": [
+    "Agua",
+    "Café negro",
+    "Té o aromática"
+   ],
+   "foot": "SIN AZÚCAR",
+   "icon": "✓",
+   "color": "#73eff7",
+   "say": "No lo rompen: agua, café negro, té o aromática, siempre sin azúcar.",
+   "show": "No lo rompen: agua, café negro, té o aromática, siempre sin azúcar.",
+   "start": 6.636,
+   "end": 10.395,
+   "words": [
+    {
+     "w": "No",
+     "s": 6.636,
+     "e": 6.81
+    },
+    {
+     "w": "lo",
+     "s": 6.81,
+     "e": 6.985
+    },
+    {
+     "w": "rompen:",
+     "s": 6.985,
+     "e": 7.311
+    },
+    {
+     "w": "agua,",
+     "s": 7.311,
+     "e": 7.636
+    },
+    {
+     "w": "café",
+     "s": 7.636,
+     "e": 7.962
+    },
+    {
+     "w": "negro,",
+     "s": 7.962,
+     "e": 8.288
+    },
+    {
+     "w": "té",
+     "s": 8.288,
+     "e": 8.462
+    },
+    {
+     "w": "o",
+     "s": 8.462,
+     "e": 8.637
+    },
+    {
+     "w": "aromática,",
+     "s": 8.637,
+     "e": 9.417
+    },
+    {
+     "w": "siempre",
+     "s": 9.417,
+     "e": 9.743
+    },
+    {
+     "w": "sin",
+     "s": 9.743,
+     "e": 9.917
+    },
+    {
+     "w": "azúcar.",
+     "s": 9.917,
+     "e": 10.395
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "SÍ LO ROMPEN",
+   "items": [
+    "Azúcar o panela",
+    "Leche o crema",
+    "Jugos y gaseosas"
+   ],
+   "icon": "✕",
+   "color": "#ff8a8a",
+   "say": "Sí lo rompen: azúcar o panela, leche o crema, jugos y gaseosas.",
+   "show": "Sí lo rompen: azúcar o panela, leche o crema, jugos y gaseosas.",
+   "start": 10.675,
+   "end": 14.28,
+   "words": [
+    {
+     "w": "Sí",
+     "s": 10.675,
+     "e": 10.849
+    },
+    {
+     "w": "lo",
+     "s": 10.849,
+     "e": 11.023
+    },
+    {
+     "w": "rompen:",
+     "s": 11.023,
+     "e": 11.349
+    },
+    {
+     "w": "azúcar",
+     "s": 11.349,
+     "e": 11.826
+    },
+    {
+     "w": "o",
+     "s": 11.826,
+     "e": 12.0
+    },
+    {
+     "w": "panela,",
+     "s": 12.0,
+     "e": 12.477
+    },
+    {
+     "w": "leche",
+     "s": 12.477,
+     "e": 12.803
+    },
+    {
+     "w": "o",
+     "s": 12.803,
+     "e": 12.977
+    },
+    {
+     "w": "crema,",
+     "s": 12.977,
+     "e": 13.303
+    },
+    {
+     "w": "jugos",
+     "s": 13.303,
+     "e": 13.629
+    },
+    {
+     "w": "y",
+     "s": 13.629,
+     "e": 13.803
+    },
+    {
+     "w": "gaseosas.",
+     "s": 13.803,
+     "e": 14.28
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "Una cucharadita no cuenta",
+   "say": "Mito: una cucharadita de azúcar no cuenta. Sí cuenta.",
+   "show": "Mito: una cucharadita de azúcar no cuenta. Sí cuenta.",
+   "start": 14.56,
+   "end": 17.551,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 14.56,
+     "e": 14.876
+    },
+    {
+     "w": "una",
+     "s": 14.876,
+     "e": 15.192
+    },
+    {
+     "w": "cucharadita",
+     "s": 15.192,
+     "e": 15.949
+    },
+    {
+     "w": "de",
+     "s": 15.949,
+     "e": 16.118
+    },
+    {
+     "w": "azúcar",
+     "s": 16.118,
+     "e": 16.581
+    },
+    {
+     "w": "no",
+     "s": 16.581,
+     "e": 16.75
+    },
+    {
+     "w": "cuenta.",
+     "s": 16.75,
+     "e": 17.066
+    },
+    {
+     "w": "Sí",
+     "s": 17.066,
+     "e": 17.235
+    },
+    {
+     "w": "cuenta.",
+     "s": 17.235,
+     "e": 17.551
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "say": "¿Endulzantes sin calorías? Los estudios no coinciden. Zona gris.",
+   "show": "¿Endulzantes sin calorías? Los estudios no coinciden. Zona gris.",
+   "start": 17.831,
+   "end": 21.589,
+   "words": [
+    {
+     "w": "¿Endulzantes",
+     "s": 17.831,
+     "e": 18.597
+    },
+    {
+     "w": "sin",
+     "s": 18.597,
+     "e": 18.81
+    },
+    {
+     "w": "calorías?",
+     "s": 18.81,
+     "e": 19.392
+    },
+    {
+     "w": "Los",
+     "s": 19.392,
+     "e": 19.604
+    },
+    {
+     "w": "estudios",
+     "s": 19.604,
+     "e": 20.186
+    },
+    {
+     "w": "no",
+     "s": 20.186,
+     "e": 20.398
+    },
+    {
+     "w": "coinciden.",
+     "s": 20.398,
+     "e": 20.98
+    },
+    {
+     "w": "Zona",
+     "s": 20.98,
+     "e": 21.377
+    },
+    {
+     "w": "gris.",
+     "s": 21.377,
+     "e": 21.59
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "PASTILLAS",
+    "text": "No las suspendas"
+   },
+   "b": {
+    "title": "TU MÉDICO",
+    "text": "Te dice cómo"
+   },
+   "say": "¿Y tus pastillas? No las suspendas por ayunar. Pregúntale a tu médico cómo tomarlas.",
+   "show": "¿Y tus pastillas? No las suspendas por ayunar. Pregúntale a tu médico cómo tomarlas.",
+   "start": 21.869,
+   "end": 26.567,
+   "words": [
+    {
+     "w": "¿Y",
+     "s": 21.869,
+     "e": 22.049
+    },
+    {
+     "w": "tus",
+     "s": 22.049,
+     "e": 22.228
+    },
+    {
+     "w": "pastillas?",
+     "s": 22.228,
+     "e": 22.72
+    },
+    {
+     "w": "No",
+     "s": 22.72,
+     "e": 22.899
+    },
+    {
+     "w": "las",
+     "s": 22.899,
+     "e": 23.079
+    },
+    {
+     "w": "suspendas",
+     "s": 23.079,
+     "e": 23.57
+    },
+    {
+     "w": "por",
+     "s": 23.57,
+     "e": 23.75
+    },
+    {
+     "w": "ayunar.",
+     "s": 23.75,
+     "e": 24.242
+    },
+    {
+     "w": "Pregúntale",
+     "s": 24.242,
+     "e": 24.889
+    },
+    {
+     "w": "a",
+     "s": 24.889,
+     "e": 25.069
+    },
+    {
+     "w": "tu",
+     "s": 25.069,
+     "e": 25.248
+    },
+    {
+     "w": "médico",
+     "s": 25.248,
+     "e": 25.74
+    },
+    {
+     "w": "cómo",
+     "s": 25.74,
+     "e": 26.075
+    },
+    {
+     "w": "tomarlas.",
+     "s": 26.075,
+     "e": 26.567
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "CONSULTA ANTES",
+   "say": "Con diabetes en tratamiento, embarazo o un trastorno alimentario, consulta antes de ayunar.",
+   "show": "Con diabetes en tratamiento, embarazo o un trastorno alimentario, consulta antes de ayunar.",
+   "start": 26.847,
+   "end": 32.077,
+   "words": [
+    {
+     "w": "Con",
+     "s": 26.847,
+     "e": 27.024
+    },
+    {
+     "w": "diabetes",
+     "s": 27.024,
+     "e": 27.509
+    },
+    {
+     "w": "en",
+     "s": 27.509,
+     "e": 27.686
+    },
+    {
+     "w": "tratamiento,",
+     "s": 27.686,
+     "e": 28.326
+    },
+    {
+     "w": "embarazo",
+     "s": 28.326,
+     "e": 28.965
+    },
+    {
+     "w": "o",
+     "s": 28.965,
+     "e": 29.142
+    },
+    {
+     "w": "un",
+     "s": 29.142,
+     "e": 29.319
+    },
+    {
+     "w": "trastorno",
+     "s": 29.319,
+     "e": 29.805
+    },
+    {
+     "w": "alimentario,",
+     "s": 29.805,
+     "e": 30.598
+    },
+    {
+     "w": "consulta",
+     "s": 30.598,
+     "e": 31.084
+    },
+    {
+     "w": "antes",
+     "s": 31.084,
+     "e": 31.415
+    },
+    {
+     "w": "de",
+     "s": 31.415,
+     "e": 31.592
+    },
+    {
+     "w": "ayunar.",
+     "s": 31.592,
+     "e": 32.077
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "CETOSIS O AUTOFAGIA",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para entender cetosis y autofagia.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para entender cetosis y autofagia.",
+   "start": 32.357,
+   "end": 37.609,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 32.357,
+     "e": 32.81
+    },
+    {
+     "w": "tu",
+     "s": 32.81,
+     "e": 32.975
+    },
+    {
+     "w": "ventana",
+     "s": 32.975,
+     "e": 33.428
+    },
+    {
+     "w": "de",
+     "s": 33.428,
+     "e": 33.593
+    },
+    {
+     "w": "ayuno",
+     "s": 33.593,
+     "e": 34.046
+    },
+    {
+     "w": "en",
+     "s": 34.046,
+     "e": 34.211
+    },
+    {
+     "w": "el",
+     "s": 34.211,
+     "e": 34.376
+    },
+    {
+     "w": "link",
+     "s": 34.376,
+     "e": 34.541
+    },
+    {
+     "w": "de",
+     "s": 34.541,
+     "e": 34.707
+    },
+    {
+     "w": "mi",
+     "s": 34.707,
+     "e": 34.872
+    },
+    {
+     "w": "perfil.",
+     "s": 34.872,
+     "e": 35.181
+    },
+    {
+     "w": "Sígueme",
+     "s": 35.181,
+     "e": 35.633
+    },
+    {
+     "w": "para",
+     "s": 35.633,
+     "e": 35.942
+    },
+    {
+     "w": "entender",
+     "s": 35.942,
+     "e": 36.395
+    },
+    {
+     "w": "cetosis",
+     "s": 36.395,
+     "e": 36.848
+    },
+    {
+     "w": "y",
+     "s": 36.848,
+     "e": 37.013
+    },
+    {
+     "w": "autofagia.",
+     "s": 37.013,
+     "e": 37.609
+    }
+   ]
+  }
+ ],
+ "total": 39.00929166666667,
+ "scene3d": "cell"
+}
