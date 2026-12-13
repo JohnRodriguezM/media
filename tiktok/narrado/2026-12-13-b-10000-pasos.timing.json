@@ -1,0 +1,656 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "EJERCICIO Y MÚSCULO",
+   "big": "10.000",
+   "size": 230,
+   "sub": "PASOS AL DÍA. ¿HACEN FALTA?",
+   "pause": 0.2,
+   "say": "¿De verdad necesitas diez mil pasos?",
+   "show": "¿De verdad necesitas 10.000 pasos?",
+   "start": 0.45,
+   "end": 2.779,
+   "words": [
+    {
+     "w": "¿De",
+     "s": 0.45,
+     "e": 0.645
+    },
+    {
+     "w": "verdad",
+     "s": 0.645,
+     "e": 1.009
+    },
+    {
+     "w": "necesitas",
+     "s": 1.009,
+     "e": 1.712
+    },
+    {
+     "w": "10.000",
+     "s": 1.712,
+     "e": 2.415
+    },
+    {
+     "w": "pasos?",
+     "s": 2.415,
+     "e": 2.779
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "NACIÓ EN UN ANUNCIO",
+   "say": "La cifra nació en la publicidad de un podómetro japonés de los años sesenta.",
+   "show": "La cifra nació en la publicidad de un podómetro japonés de los años 60.",
+   "start": 2.979,
+   "end": 7.143,
+   "words": [
+    {
+     "w": "La",
+     "s": 2.979,
+     "e": 3.144
+    },
+    {
+     "w": "cifra",
+     "s": 3.144,
+     "e": 3.451
+    },
+    {
+     "w": "nació",
+     "s": 3.451,
+     "e": 3.759
+    },
+    {
+     "w": "en",
+     "s": 3.759,
+     "e": 3.924
+    },
+    {
+     "w": "la",
+     "s": 3.924,
+     "e": 4.088
+    },
+    {
+     "w": "publicidad",
+     "s": 4.088,
+     "e": 4.682
+    },
+    {
+     "w": "de",
+     "s": 4.682,
+     "e": 4.846
+    },
+    {
+     "w": "un",
+     "s": 4.846,
+     "e": 5.011
+    },
+    {
+     "w": "podómetro",
+     "s": 5.011,
+     "e": 5.605
+    },
+    {
+     "w": "japonés",
+     "s": 5.605,
+     "e": 6.055
+    },
+    {
+     "w": "de",
+     "s": 6.055,
+     "e": 6.22
+    },
+    {
+     "w": "los",
+     "s": 6.22,
+     "e": 6.384
+    },
+    {
+     "w": "años",
+     "s": 6.384,
+     "e": 6.692
+    },
+    {
+     "w": "60.",
+     "s": 6.692,
+     "e": 7.143
+    }
+   ]
+  },
+  {
+   "vis": "barras",
+   "label": "MENOS RIESGO",
+   "from": 0.3,
+   "to": 0.75,
+   "color": "#5fe0a0",
+   "say": "En estudios grandes, más pasos al día se asocian a menos mortalidad.",
+   "show": "En estudios grandes, más pasos al día se asocian a menos mortalidad.",
+   "start": 7.423,
+   "end": 11.352,
+   "words": [
+    {
+     "w": "En",
+     "s": 7.423,
+     "e": 7.613
+    },
+    {
+     "w": "estudios",
+     "s": 7.613,
+     "e": 8.133
+    },
+    {
+     "w": "grandes,",
+     "s": 8.133,
+     "e": 8.488
+    },
+    {
+     "w": "más",
+     "s": 8.488,
+     "e": 8.677
+    },
+    {
+     "w": "pasos",
+     "s": 8.677,
+     "e": 9.032
+    },
+    {
+     "w": "al",
+     "s": 9.032,
+     "e": 9.222
+    },
+    {
+     "w": "día",
+     "s": 9.222,
+     "e": 9.412
+    },
+    {
+     "w": "se",
+     "s": 9.412,
+     "e": 9.602
+    },
+    {
+     "w": "asocian",
+     "s": 9.602,
+     "e": 10.122
+    },
+    {
+     "w": "a",
+     "s": 10.122,
+     "e": 10.312
+    },
+    {
+     "w": "menos",
+     "s": 10.312,
+     "e": 10.667
+    },
+    {
+     "w": "mortalidad.",
+     "s": 10.667,
+     "e": 11.352
+    }
+   ]
+  },
+  {
+   "vis": "dato",
+   "label": "MAYORES DE 60",
+   "value": "6-8",
+   "unit": "MIL PASOS AL DÍA",
+   "say": "En mayores de sesenta, el beneficio se estabiliza hacia seis a ocho mil pasos.",
+   "show": "En mayores de 60, el beneficio se estabiliza hacia 6 a 8 mil pasos.",
+   "start": 11.632,
+   "end": 16.18,
+   "words": [
+    {
+     "w": "En",
+     "s": 11.632,
+     "e": 11.8
+    },
+    {
+     "w": "mayores",
+     "s": 11.8,
+     "e": 12.261
+    },
+    {
+     "w": "de",
+     "s": 12.261,
+     "e": 12.429
+    },
+    {
+     "w": "60,",
+     "s": 12.429,
+     "e": 12.89
+    },
+    {
+     "w": "el",
+     "s": 12.89,
+     "e": 13.058
+    },
+    {
+     "w": "beneficio",
+     "s": 13.058,
+     "e": 13.665
+    },
+    {
+     "w": "se",
+     "s": 13.665,
+     "e": 13.833
+    },
+    {
+     "w": "estabiliza",
+     "s": 13.833,
+     "e": 14.586
+    },
+    {
+     "w": "hacia",
+     "s": 14.586,
+     "e": 14.9
+    },
+    {
+     "w": "6",
+     "s": 14.9,
+     "e": 15.215
+    },
+    {
+     "w": "a",
+     "s": 15.215,
+     "e": 15.383
+    },
+    {
+     "w": "8",
+     "s": 15.383,
+     "e": 15.697
+    },
+    {
+     "w": "mil",
+     "s": 15.697,
+     "e": 15.866
+    },
+    {
+     "w": "pasos.",
+     "s": 15.866,
+     "e": 16.18
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "Menos de 10.000 no sirve",
+   "say": "Mito: menos de diez mil no sirve. Unos miles más ya se asocian a beneficio.",
+   "show": "Mito: menos de 10.000 no sirve. Unos miles más ya se asocian a beneficio.",
+   "start": 16.46,
+   "end": 20.749,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 16.46,
+     "e": 16.777
+    },
+    {
+     "w": "menos",
+     "s": 16.777,
+     "e": 17.094
+    },
+    {
+     "w": "de",
+     "s": 17.094,
+     "e": 17.263
+    },
+    {
+     "w": "10.000",
+     "s": 17.263,
+     "e": 17.875
+    },
+    {
+     "w": "no",
+     "s": 17.875,
+     "e": 18.044
+    },
+    {
+     "w": "sirve.",
+     "s": 18.044,
+     "e": 18.361
+    },
+    {
+     "w": "Unos",
+     "s": 18.361,
+     "e": 18.678
+    },
+    {
+     "w": "miles",
+     "s": 18.678,
+     "e": 18.995
+    },
+    {
+     "w": "más",
+     "s": 18.995,
+     "e": 19.164
+    },
+    {
+     "w": "ya",
+     "s": 19.164,
+     "e": 19.334
+    },
+    {
+     "w": "se",
+     "s": 19.334,
+     "e": 19.503
+    },
+    {
+     "w": "asocian",
+     "s": 19.503,
+     "e": 19.968
+    },
+    {
+     "w": "a",
+     "s": 19.968,
+     "e": 20.137
+    },
+    {
+     "w": "beneficio.",
+     "s": 20.137,
+     "e": 20.749
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "say": "¿Caminar rápido suma más? Evidencia mixta. Zona gris.",
+   "show": "¿Caminar rápido suma más? Evidencia mixta. Zona gris.",
+   "start": 21.029,
+   "end": 24.062,
+   "words": [
+    {
+     "w": "¿Caminar",
+     "s": 21.029,
+     "e": 21.526
+    },
+    {
+     "w": "rápido",
+     "s": 21.526,
+     "e": 22.024
+    },
+    {
+     "w": "suma",
+     "s": 22.024,
+     "e": 22.364
+    },
+    {
+     "w": "más?",
+     "s": 22.364,
+     "e": 22.545
+    },
+    {
+     "w": "Evidencia",
+     "s": 22.545,
+     "e": 23.201
+    },
+    {
+     "w": "mixta.",
+     "s": 23.201,
+     "e": 23.541
+    },
+    {
+     "w": "Zona",
+     "s": 23.541,
+     "e": 23.88
+    },
+    {
+     "w": "gris.",
+     "s": 23.88,
+     "e": 24.062
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "PASOS",
+    "text": "Más aguante"
+   },
+   "b": {
+    "title": "FUERZA",
+    "text": "Cuida el músculo"
+   },
+   "say": "Y los pasos no reemplazan la fuerza: dos días por semana.",
+   "show": "Y los pasos no reemplazan la fuerza: 2 días por semana.",
+   "start": 24.342,
+   "end": 27.674,
+   "words": [
+    {
+     "w": "Y",
+     "s": 24.342,
+     "e": 24.537
+    },
+    {
+     "w": "los",
+     "s": 24.537,
+     "e": 24.732
+    },
+    {
+     "w": "pasos",
+     "s": 24.732,
+     "e": 25.097
+    },
+    {
+     "w": "no",
+     "s": 25.097,
+     "e": 25.292
+    },
+    {
+     "w": "reemplazan",
+     "s": 25.292,
+     "e": 25.826
+    },
+    {
+     "w": "la",
+     "s": 25.826,
+     "e": 26.021
+    },
+    {
+     "w": "fuerza:",
+     "s": 26.021,
+     "e": 26.385
+    },
+    {
+     "w": "2",
+     "s": 26.385,
+     "e": 26.75
+    },
+    {
+     "w": "días",
+     "s": 26.75,
+     "e": 26.945
+    },
+    {
+     "w": "por",
+     "s": 26.945,
+     "e": 27.14
+    },
+    {
+     "w": "semana.",
+     "s": 27.14,
+     "e": 27.674
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA SI",
+   "items": [
+    "Dolor de pecho",
+    "Falta de aire inusual"
+   ],
+   "icon": "!",
+   "color": "#ffc46b",
+   "say": "Si al caminar sientes dolor de pecho o falta de aire inusual, consulta.",
+   "show": "Si al caminar sientes dolor de pecho o falta de aire inusual, consulta.",
+   "start": 27.954,
+   "end": 31.862,
+   "words": [
+    {
+     "w": "Si",
+     "s": 27.954,
+     "e": 28.127
+    },
+    {
+     "w": "al",
+     "s": 28.127,
+     "e": 28.3
+    },
+    {
+     "w": "caminar",
+     "s": 28.3,
+     "e": 28.775
+    },
+    {
+     "w": "sientes",
+     "s": 28.775,
+     "e": 29.099
+    },
+    {
+     "w": "dolor",
+     "s": 29.099,
+     "e": 29.422
+    },
+    {
+     "w": "de",
+     "s": 29.422,
+     "e": 29.595
+    },
+    {
+     "w": "pecho",
+     "s": 29.595,
+     "e": 29.919
+    },
+    {
+     "w": "o",
+     "s": 29.919,
+     "e": 30.092
+    },
+    {
+     "w": "falta",
+     "s": 30.092,
+     "e": 30.416
+    },
+    {
+     "w": "de",
+     "s": 30.416,
+     "e": 30.589
+    },
+    {
+     "w": "aire",
+     "s": 30.589,
+     "e": 30.913
+    },
+    {
+     "w": "inusual,",
+     "s": 30.913,
+     "e": 31.387
+    },
+    {
+     "w": "consulta.",
+     "s": 31.387,
+     "e": 31.862
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "LA SARCOPENIA",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para entender la sarcopenia.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para entender la sarcopenia.",
+   "start": 32.142,
+   "end": 36.925,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 32.142,
+     "e": 32.593
+    },
+    {
+     "w": "tu",
+     "s": 32.593,
+     "e": 32.758
+    },
+    {
+     "w": "ventana",
+     "s": 32.758,
+     "e": 33.209
+    },
+    {
+     "w": "de",
+     "s": 33.209,
+     "e": 33.373
+    },
+    {
+     "w": "ayuno",
+     "s": 33.373,
+     "e": 33.824
+    },
+    {
+     "w": "en",
+     "s": 33.824,
+     "e": 33.989
+    },
+    {
+     "w": "el",
+     "s": 33.989,
+     "e": 34.154
+    },
+    {
+     "w": "link",
+     "s": 34.154,
+     "e": 34.318
+    },
+    {
+     "w": "de",
+     "s": 34.318,
+     "e": 34.483
+    },
+    {
+     "w": "mi",
+     "s": 34.483,
+     "e": 34.648
+    },
+    {
+     "w": "perfil.",
+     "s": 34.648,
+     "e": 34.956
+    },
+    {
+     "w": "Sígueme",
+     "s": 34.956,
+     "e": 35.407
+    },
+    {
+     "w": "para",
+     "s": 35.407,
+     "e": 35.715
+    },
+    {
+     "w": "entender",
+     "s": 35.715,
+     "e": 36.166
+    },
+    {
+     "w": "la",
+     "s": 36.166,
+     "e": 36.33
+    },
+    {
+     "w": "sarcopenia.",
+     "s": 36.33,
+     "e": 36.925
+    }
+   ]
+  }
+ ],
+ "total": 38.3245,
+ "scene3d": "cell"
+}

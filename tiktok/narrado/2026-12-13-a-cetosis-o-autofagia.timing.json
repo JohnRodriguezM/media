@@ -1,0 +1,662 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO · DOS PROCESOS",
+   "big": "16h",
+   "sub": "¿CETOSIS O AUTOFAGIA?",
+   "pause": 0.2,
+   "say": "Dieciséis horas de ayuno. ¿Cetosis o autofagia?",
+   "show": "16 horas de ayuno. ¿Cetosis o autofagia?",
+   "start": 0.45,
+   "end": 3.206,
+   "words": [
+    {
+     "w": "16",
+     "s": 0.45,
+     "e": 0.931
+    },
+    {
+     "w": "horas",
+     "s": 0.931,
+     "e": 1.259
+    },
+    {
+     "w": "de",
+     "s": 1.259,
+     "e": 1.435
+    },
+    {
+     "w": "ayuno.",
+     "s": 1.435,
+     "e": 1.916
+    },
+    {
+     "w": "¿Cetosis",
+     "s": 1.916,
+     "e": 2.397
+    },
+    {
+     "w": "o",
+     "s": 2.397,
+     "e": 2.572
+    },
+    {
+     "w": "autofagia?",
+     "s": 2.572,
+     "e": 3.206
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "CETOSIS",
+    "text": "Grasa → cetonas"
+   },
+   "b": {
+    "title": "AUTOFAGIA",
+    "text": "La célula recicla"
+   },
+   "say": "Cetosis: el hígado convierte grasa en cetonas. Autofagia: la célula recicla piezas viejas.",
+   "show": "Cetosis: el hígado convierte grasa en cetonas. Autofagia: la célula recicla piezas viejas.",
+   "start": 3.406,
+   "end": 8.761,
+   "words": [
+    {
+     "w": "Cetosis:",
+     "s": 3.406,
+     "e": 3.918
+    },
+    {
+     "w": "el",
+     "s": 3.918,
+     "e": 4.105
+    },
+    {
+     "w": "hígado",
+     "s": 4.105,
+     "e": 4.617
+    },
+    {
+     "w": "convierte",
+     "s": 4.617,
+     "e": 5.129
+    },
+    {
+     "w": "grasa",
+     "s": 5.129,
+     "e": 5.478
+    },
+    {
+     "w": "en",
+     "s": 5.478,
+     "e": 5.665
+    },
+    {
+     "w": "cetonas.",
+     "s": 5.665,
+     "e": 6.177
+    },
+    {
+     "w": "Autofagia:",
+     "s": 6.177,
+     "e": 6.851
+    },
+    {
+     "w": "la",
+     "s": 6.851,
+     "e": 7.038
+    },
+    {
+     "w": "célula",
+     "s": 7.038,
+     "e": 7.55
+    },
+    {
+     "w": "recicla",
+     "s": 7.55,
+     "e": 8.062
+    },
+    {
+     "w": "piezas",
+     "s": 8.062,
+     "e": 8.411
+    },
+    {
+     "w": "viejas.",
+     "s": 8.411,
+     "e": 8.761
+    }
+   ]
+  },
+  {
+   "vis": "nivel",
+   "label": "RESERVA DE AZÚCAR",
+   "from": 1,
+   "to": 0.35,
+   "h": 16,
+   "particles": "cetonas",
+   "say": "Tras unas doce horas baja tu reserva de azúcar. A las dieciséis, las cetonas suben poco.",
+   "show": "Tras unas 12 horas baja tu reserva de azúcar. A las 16, las cetonas suben poco.",
+   "start": 9.041,
+   "end": 14.203,
+   "words": [
+    {
+     "w": "Tras",
+     "s": 9.041,
+     "e": 9.219
+    },
+    {
+     "w": "unas",
+     "s": 9.219,
+     "e": 9.551
+    },
+    {
+     "w": "12",
+     "s": 9.551,
+     "e": 10.038
+    },
+    {
+     "w": "horas",
+     "s": 10.038,
+     "e": 10.37
+    },
+    {
+     "w": "baja",
+     "s": 10.37,
+     "e": 10.702
+    },
+    {
+     "w": "tu",
+     "s": 10.702,
+     "e": 10.88
+    },
+    {
+     "w": "reserva",
+     "s": 10.88,
+     "e": 11.367
+    },
+    {
+     "w": "de",
+     "s": 11.367,
+     "e": 11.544
+    },
+    {
+     "w": "azúcar.",
+     "s": 11.544,
+     "e": 12.031
+    },
+    {
+     "w": "A",
+     "s": 12.031,
+     "e": 12.209
+    },
+    {
+     "w": "las",
+     "s": 12.209,
+     "e": 12.387
+    },
+    {
+     "w": "16,",
+     "s": 12.387,
+     "e": 12.874
+    },
+    {
+     "w": "las",
+     "s": 12.874,
+     "e": 13.051
+    },
+    {
+     "w": "cetonas",
+     "s": 13.051,
+     "e": 13.538
+    },
+    {
+     "w": "suben",
+     "s": 13.538,
+     "e": 13.87
+    },
+    {
+     "w": "poco.",
+     "s": 13.87,
+     "e": 14.203
+    }
+   ]
+  },
+  {
+   "vis": "dato",
+   "label": "PREMIO NOBEL",
+   "value": "2016",
+   "unit": "AUTOFAGIA",
+   "say": "La autofagia ganó un Nobel, estudiada en levaduras.",
+   "show": "La autofagia ganó un Nobel, estudiada en levaduras.",
+   "start": 14.483,
+   "end": 17.274,
+   "words": [
+    {
+     "w": "La",
+     "s": 14.483,
+     "e": 14.642
+    },
+    {
+     "w": "autofagia",
+     "s": 14.642,
+     "e": 15.215
+    },
+    {
+     "w": "ganó",
+     "s": 15.215,
+     "e": 15.512
+    },
+    {
+     "w": "un",
+     "s": 15.512,
+     "e": 15.671
+    },
+    {
+     "w": "Nobel,",
+     "s": 15.671,
+     "e": 15.968
+    },
+    {
+     "w": "estudiada",
+     "s": 15.968,
+     "e": 16.542
+    },
+    {
+     "w": "en",
+     "s": 16.542,
+     "e": 16.701
+    },
+    {
+     "w": "levaduras.",
+     "s": 16.701,
+     "e": 17.274
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "A las 16 h empieza la autofagia",
+   "say": "Mito: a las dieciséis horas se enciende la autofagia. En personas, no se sabe cuántas horas.",
+   "show": "Mito: a las 16 horas se enciende la autofagia. En personas, no se sabe cuántas horas.",
+   "start": 17.554,
+   "end": 22.657,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 17.554,
+     "e": 17.893
+    },
+    {
+     "w": "a",
+     "s": 17.893,
+     "e": 18.074
+    },
+    {
+     "w": "las",
+     "s": 18.074,
+     "e": 18.255
+    },
+    {
+     "w": "16",
+     "s": 18.255,
+     "e": 18.751
+    },
+    {
+     "w": "horas",
+     "s": 18.751,
+     "e": 19.089
+    },
+    {
+     "w": "se",
+     "s": 19.089,
+     "e": 19.271
+    },
+    {
+     "w": "enciende",
+     "s": 19.271,
+     "e": 19.767
+    },
+    {
+     "w": "la",
+     "s": 19.767,
+     "e": 19.948
+    },
+    {
+     "w": "autofagia.",
+     "s": 19.948,
+     "e": 20.601
+    },
+    {
+     "w": "En",
+     "s": 20.601,
+     "e": 20.783
+    },
+    {
+     "w": "personas,",
+     "s": 20.783,
+     "e": 21.279
+    },
+    {
+     "w": "no",
+     "s": 21.279,
+     "e": 21.46
+    },
+    {
+     "w": "se",
+     "s": 21.46,
+     "e": 21.641
+    },
+    {
+     "w": "sabe",
+     "s": 21.641,
+     "e": 21.979
+    },
+    {
+     "w": "cuántas",
+     "s": 21.979,
+     "e": 22.318
+    },
+    {
+     "w": "horas.",
+     "s": 22.318,
+     "e": 22.657
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "say": "Medirla en humanos es difícil: zona gris.",
+   "show": "Medirla en humanos es difícil: zona gris.",
+   "start": 22.937,
+   "end": 25.326,
+   "words": [
+    {
+     "w": "Medirla",
+     "s": 22.937,
+     "e": 23.437
+    },
+    {
+     "w": "en",
+     "s": 23.437,
+     "e": 23.619
+    },
+    {
+     "w": "humanos",
+     "s": 23.619,
+     "e": 24.12
+    },
+    {
+     "w": "es",
+     "s": 24.12,
+     "e": 24.302
+    },
+    {
+     "w": "difícil:",
+     "s": 24.302,
+     "e": 24.802
+    },
+    {
+     "w": "zona",
+     "s": 24.802,
+     "e": 25.144
+    },
+    {
+     "w": "gris.",
+     "s": 25.144,
+     "e": 25.326
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "+24 H: CON TU MÉDICO",
+   "say": "No alargues el ayuno buscándola: más de veinticuatro horas, solo con supervisión médica.",
+   "show": "No alargues el ayuno buscándola: más de 24 horas, solo con supervisión médica.",
+   "start": 25.606,
+   "end": 30.688,
+   "words": [
+    {
+     "w": "No",
+     "s": 25.606,
+     "e": 25.795
+    },
+    {
+     "w": "alargues",
+     "s": 25.795,
+     "e": 26.312
+    },
+    {
+     "w": "el",
+     "s": 26.312,
+     "e": 26.501
+    },
+    {
+     "w": "ayuno",
+     "s": 26.501,
+     "e": 27.018
+    },
+    {
+     "w": "buscándola:",
+     "s": 27.018,
+     "e": 27.7
+    },
+    {
+     "w": "más",
+     "s": 27.7,
+     "e": 27.888
+    },
+    {
+     "w": "de",
+     "s": 27.888,
+     "e": 28.077
+    },
+    {
+     "w": "24",
+     "s": 28.077,
+     "e": 28.594
+    },
+    {
+     "w": "horas,",
+     "s": 28.594,
+     "e": 28.947
+    },
+    {
+     "w": "solo",
+     "s": 28.947,
+     "e": 29.3
+    },
+    {
+     "w": "con",
+     "s": 29.3,
+     "e": 29.489
+    },
+    {
+     "w": "supervisión",
+     "s": 29.489,
+     "e": 30.171
+    },
+    {
+     "w": "médica.",
+     "s": 30.171,
+     "e": 30.688
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA ANTES",
+   "items": [
+    "Diabetes con medicamentos",
+    "Embarazo o lactancia",
+    "Trastorno alimentario"
+   ],
+   "icon": "!",
+   "color": "#ffc46b",
+   "say": "Consulta antes con diabetes con medicamentos, embarazo, lactancia o trastorno alimentario.",
+   "show": "Consulta antes con diabetes con medicamentos, embarazo, lactancia o trastorno alimentario.",
+   "start": 30.968,
+   "end": 36.348,
+   "words": [
+    {
+     "w": "Consulta",
+     "s": 30.968,
+     "e": 31.487
+    },
+    {
+     "w": "antes",
+     "s": 31.487,
+     "e": 31.841
+    },
+    {
+     "w": "con",
+     "s": 31.841,
+     "e": 32.031
+    },
+    {
+     "w": "diabetes",
+     "s": 32.031,
+     "e": 32.55
+    },
+    {
+     "w": "con",
+     "s": 32.55,
+     "e": 32.739
+    },
+    {
+     "w": "medicamentos,",
+     "s": 32.739,
+     "e": 33.588
+    },
+    {
+     "w": "embarazo,",
+     "s": 33.588,
+     "e": 34.271
+    },
+    {
+     "w": "lactancia",
+     "s": 34.271,
+     "e": 34.791
+    },
+    {
+     "w": "o",
+     "s": 34.791,
+     "e": 34.98
+    },
+    {
+     "w": "trastorno",
+     "s": 34.98,
+     "e": 35.499
+    },
+    {
+     "w": "alimentario.",
+     "s": 35.499,
+     "e": 36.348
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "¿16:8 O 18:6?",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para comparar dieciséis ocho y dieciocho seis.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para comparar 16:8 y 18:6.",
+   "start": 36.628,
+   "end": 42.685,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 36.628,
+     "e": 37.136
+    },
+    {
+     "w": "tu",
+     "s": 37.136,
+     "e": 37.321
+    },
+    {
+     "w": "ventana",
+     "s": 37.321,
+     "e": 37.83
+    },
+    {
+     "w": "de",
+     "s": 37.83,
+     "e": 38.015
+    },
+    {
+     "w": "ayuno",
+     "s": 38.015,
+     "e": 38.523
+    },
+    {
+     "w": "en",
+     "s": 38.523,
+     "e": 38.709
+    },
+    {
+     "w": "el",
+     "s": 38.709,
+     "e": 38.894
+    },
+    {
+     "w": "link",
+     "s": 38.894,
+     "e": 39.08
+    },
+    {
+     "w": "de",
+     "s": 39.08,
+     "e": 39.265
+    },
+    {
+     "w": "mi",
+     "s": 39.265,
+     "e": 39.451
+    },
+    {
+     "w": "perfil.",
+     "s": 39.451,
+     "e": 39.798
+    },
+    {
+     "w": "Sígueme",
+     "s": 39.798,
+     "e": 40.306
+    },
+    {
+     "w": "para",
+     "s": 40.306,
+     "e": 40.653
+    },
+    {
+     "w": "comparar",
+     "s": 40.653,
+     "e": 41.161
+    },
+    {
+     "w": "16:8",
+     "s": 41.161,
+     "e": 41.83
+    },
+    {
+     "w": "y",
+     "s": 41.83,
+     "e": 42.016
+    },
+    {
+     "w": "18:6.",
+     "s": 42.016,
+     "e": 42.685
+    }
+   ]
+  }
+ ],
+ "total": 44.085458333333335,
+ "scene3d": "cell"
+}
