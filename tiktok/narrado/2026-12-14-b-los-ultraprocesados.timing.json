@@ -1,0 +1,658 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "INTESTINO-CEREBRO",
+   "big": "500",
+   "sub": "CALORÍAS DE MÁS AL DÍA",
+   "pause": 0.2,
+   "say": "Quinientas calorías más al día, sin notarlo.",
+   "show": "500 calorías más al día, sin notarlo.",
+   "start": 0.45,
+   "end": 2.962,
+   "words": [
+    {
+     "w": "500",
+     "s": 0.45,
+     "e": 1.143
+    },
+    {
+     "w": "calorías",
+     "s": 1.143,
+     "e": 1.668
+    },
+    {
+     "w": "más",
+     "s": 1.668,
+     "e": 1.86
+    },
+    {
+     "w": "al",
+     "s": 1.86,
+     "e": 2.052
+    },
+    {
+     "w": "día,",
+     "s": 2.052,
+     "e": 2.244
+    },
+    {
+     "w": "sin",
+     "s": 2.244,
+     "e": 2.436
+    },
+    {
+     "w": "notarlo.",
+     "s": 2.436,
+     "e": 2.962
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "ULTRAPROCESADOS",
+   "say": "Ultraprocesados: productos industriales con ingredientes que no usarías en casa.",
+   "show": "Ultraprocesados: productos industriales con ingredientes que no usarías en casa.",
+   "start": 3.162,
+   "end": 7.667,
+   "words": [
+    {
+     "w": "Ultraprocesados:",
+     "s": 3.162,
+     "e": 4.169
+    },
+    {
+     "w": "productos",
+     "s": 4.169,
+     "e": 4.685
+    },
+    {
+     "w": "industriales",
+     "s": 4.685,
+     "e": 5.365
+    },
+    {
+     "w": "con",
+     "s": 5.365,
+     "e": 5.554
+    },
+    {
+     "w": "ingredientes",
+     "s": 5.554,
+     "e": 6.234
+    },
+    {
+     "w": "que",
+     "s": 6.234,
+     "e": 6.422
+    },
+    {
+     "w": "no",
+     "s": 6.422,
+     "e": 6.61
+    },
+    {
+     "w": "usarías",
+     "s": 6.61,
+     "e": 7.127
+    },
+    {
+     "w": "en",
+     "s": 7.127,
+     "e": 7.315
+    },
+    {
+     "w": "casa.",
+     "s": 7.315,
+     "e": 7.667
+    }
+   ]
+  },
+  {
+   "vis": "dato",
+   "label": "ESTUDIO CONTROLADO",
+   "value": "≈500",
+   "unit": "KCAL MÁS AL DÍA",
+   "say": "En un estudio controlado, con ultraprocesados comieron unas quinientas calorías diarias más y subieron de peso.",
+   "show": "En un estudio controlado, con ultraprocesados comieron unas 500 calorías diarias más y subieron de peso.",
+   "start": 7.947,
+   "end": 14.136,
+   "words": [
+    {
+     "w": "En",
+     "s": 7.947,
+     "e": 8.123
+    },
+    {
+     "w": "un",
+     "s": 8.123,
+     "e": 8.299
+    },
+    {
+     "w": "estudio",
+     "s": 8.299,
+     "e": 8.782
+    },
+    {
+     "w": "controlado,",
+     "s": 8.782,
+     "e": 9.418
+    },
+    {
+     "w": "con",
+     "s": 9.418,
+     "e": 9.594
+    },
+    {
+     "w": "ultraprocesados",
+     "s": 9.594,
+     "e": 10.536
+    },
+    {
+     "w": "comieron",
+     "s": 10.536,
+     "e": 11.018
+    },
+    {
+     "w": "unas",
+     "s": 11.018,
+     "e": 11.348
+    },
+    {
+     "w": "500",
+     "s": 11.348,
+     "e": 11.983
+    },
+    {
+     "w": "calorías",
+     "s": 11.983,
+     "e": 12.466
+    },
+    {
+     "w": "diarias",
+     "s": 12.466,
+     "e": 12.795
+    },
+    {
+     "w": "más",
+     "s": 12.795,
+     "e": 12.971
+    },
+    {
+     "w": "y",
+     "s": 12.971,
+     "e": 13.148
+    },
+    {
+     "w": "subieron",
+     "s": 13.148,
+     "e": 13.63
+    },
+    {
+     "w": "de",
+     "s": 13.63,
+     "e": 13.806
+    },
+    {
+     "w": "peso.",
+     "s": 13.806,
+     "e": 14.136
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "SE ASOCIAN A",
+   "items": [
+    "Obesidad",
+    "Diabetes tipo 2",
+    "Enfermedad cardíaca"
+   ],
+   "icon": "!",
+   "color": "#ffc46b",
+   "say": "Comer muchos se asocia a más obesidad, diabetes tipo dos y enfermedad cardíaca.",
+   "show": "Comer muchos se asocia a más obesidad, diabetes tipo 2 y enfermedad cardíaca.",
+   "start": 14.416,
+   "end": 19.219,
+   "words": [
+    {
+     "w": "Comer",
+     "s": 14.416,
+     "e": 14.749
+    },
+    {
+     "w": "muchos",
+     "s": 14.749,
+     "e": 15.083
+    },
+    {
+     "w": "se",
+     "s": 15.083,
+     "e": 15.261
+    },
+    {
+     "w": "asocia",
+     "s": 15.261,
+     "e": 15.75
+    },
+    {
+     "w": "a",
+     "s": 15.75,
+     "e": 15.929
+    },
+    {
+     "w": "más",
+     "s": 15.929,
+     "e": 16.107
+    },
+    {
+     "w": "obesidad,",
+     "s": 16.107,
+     "e": 16.752
+    },
+    {
+     "w": "diabetes",
+     "s": 16.752,
+     "e": 17.24
+    },
+    {
+     "w": "tipo",
+     "s": 17.24,
+     "e": 17.574
+    },
+    {
+     "w": "2",
+     "s": 17.574,
+     "e": 17.908
+    },
+    {
+     "w": "y",
+     "s": 17.908,
+     "e": 18.086
+    },
+    {
+     "w": "enfermedad",
+     "s": 18.086,
+     "e": 18.731
+    },
+    {
+     "w": "cardíaca.",
+     "s": 18.731,
+     "e": 19.219
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "say": "¿Intestino y ánimo? Hay pistas, pero aún es zona gris.",
+   "show": "¿Intestino y ánimo? Hay pistas, pero aún es zona gris.",
+   "start": 19.499,
+   "end": 22.59,
+   "words": [
+    {
+     "w": "¿Intestino",
+     "s": 19.499,
+     "e": 20.157
+    },
+    {
+     "w": "y",
+     "s": 20.157,
+     "e": 20.34
+    },
+    {
+     "w": "ánimo?",
+     "s": 20.34,
+     "e": 20.839
+    },
+    {
+     "w": "Hay",
+     "s": 20.839,
+     "e": 21.021
+    },
+    {
+     "w": "pistas,",
+     "s": 21.021,
+     "e": 21.362
+    },
+    {
+     "w": "pero",
+     "s": 21.362,
+     "e": 21.703
+    },
+    {
+     "w": "aún",
+     "s": 21.703,
+     "e": 21.885
+    },
+    {
+     "w": "es",
+     "s": 21.885,
+     "e": 22.067
+    },
+    {
+     "w": "zona",
+     "s": 22.067,
+     "e": 22.408
+    },
+    {
+     "w": "gris.",
+     "s": 22.408,
+     "e": 22.59
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "Todo lo procesado es malo",
+   "say": "Mito: todo lo procesado es malo. Fríjoles en lata o verduras congeladas pueden ser buena opción.",
+   "show": "Mito: todo lo procesado es malo. Fríjoles en lata o verduras congeladas pueden ser buena opción.",
+   "start": 22.87,
+   "end": 28.378,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 22.87,
+     "e": 23.205
+    },
+    {
+     "w": "todo",
+     "s": 23.205,
+     "e": 23.539
+    },
+    {
+     "w": "lo",
+     "s": 23.539,
+     "e": 23.718
+    },
+    {
+     "w": "procesado",
+     "s": 23.718,
+     "e": 24.364
+    },
+    {
+     "w": "es",
+     "s": 24.364,
+     "e": 24.543
+    },
+    {
+     "w": "malo.",
+     "s": 24.543,
+     "e": 24.878
+    },
+    {
+     "w": "Fríjoles",
+     "s": 24.878,
+     "e": 25.368
+    },
+    {
+     "w": "en",
+     "s": 25.368,
+     "e": 25.547
+    },
+    {
+     "w": "lata",
+     "s": 25.547,
+     "e": 25.881
+    },
+    {
+     "w": "o",
+     "s": 25.881,
+     "e": 26.06
+    },
+    {
+     "w": "verduras",
+     "s": 26.06,
+     "e": 26.55
+    },
+    {
+     "w": "congeladas",
+     "s": 26.55,
+     "e": 27.196
+    },
+    {
+     "w": "pueden",
+     "s": 27.196,
+     "e": 27.53
+    },
+    {
+     "w": "ser",
+     "s": 27.53,
+     "e": 27.709
+    },
+    {
+     "w": "buena",
+     "s": 27.709,
+     "e": 28.044
+    },
+    {
+     "w": "opción.",
+     "s": 28.044,
+     "e": 28.378
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "MÁS",
+    "text": "Avena, fruta, huevo"
+   },
+   "b": {
+    "title": "MENOS",
+    "text": "Gaseosa, embutidos"
+   },
+   "say": "Más avena, fruta y huevo; menos gaseosas, embutidos y galletas.",
+   "show": "Más avena, fruta y huevo; menos gaseosas, embutidos y galletas.",
+   "start": 28.658,
+   "end": 32.393,
+   "words": [
+    {
+     "w": "Más",
+     "s": 28.658,
+     "e": 28.841
+    },
+    {
+     "w": "avena,",
+     "s": 28.841,
+     "e": 29.342
+    },
+    {
+     "w": "fruta",
+     "s": 29.342,
+     "e": 29.683
+    },
+    {
+     "w": "y",
+     "s": 29.683,
+     "e": 29.866
+    },
+    {
+     "w": "huevo;",
+     "s": 29.866,
+     "e": 30.208
+    },
+    {
+     "w": "menos",
+     "s": 30.208,
+     "e": 30.549
+    },
+    {
+     "w": "gaseosas,",
+     "s": 30.549,
+     "e": 31.05
+    },
+    {
+     "w": "embutidos",
+     "s": 31.05,
+     "e": 31.709
+    },
+    {
+     "w": "y",
+     "s": 31.709,
+     "e": 31.892
+    },
+    {
+     "w": "galletas.",
+     "s": 31.892,
+     "e": 32.393
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "LEE LOS INGREDIENTES",
+   "say": "Si la lista de ingredientes es larga y rara, probablemente es ultraprocesado.",
+   "show": "Si la lista de ingredientes es larga y rara, probablemente es ultraprocesado.",
+   "start": 32.673,
+   "end": 37.029,
+   "words": [
+    {
+     "w": "Si",
+     "s": 32.673,
+     "e": 32.847
+    },
+    {
+     "w": "la",
+     "s": 32.847,
+     "e": 33.021
+    },
+    {
+     "w": "lista",
+     "s": 33.021,
+     "e": 33.346
+    },
+    {
+     "w": "de",
+     "s": 33.346,
+     "e": 33.52
+    },
+    {
+     "w": "ingredientes",
+     "s": 33.52,
+     "e": 34.147
+    },
+    {
+     "w": "es",
+     "s": 34.147,
+     "e": 34.321
+    },
+    {
+     "w": "larga",
+     "s": 34.321,
+     "e": 34.647
+    },
+    {
+     "w": "y",
+     "s": 34.647,
+     "e": 34.82
+    },
+    {
+     "w": "rara,",
+     "s": 34.82,
+     "e": 35.146
+    },
+    {
+     "w": "probablemente",
+     "s": 35.146,
+     "e": 35.925
+    },
+    {
+     "w": "es",
+     "s": 35.925,
+     "e": 36.099
+    },
+    {
+     "w": "ultraprocesado.",
+     "s": 36.099,
+     "e": 37.029
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "ANSIEDAD Y DIGESTIÓN",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para ansiedad y digestión.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para ansiedad y digestión.",
+   "start": 37.309,
+   "end": 41.622,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 37.309,
+     "e": 37.792
+    },
+    {
+     "w": "tu",
+     "s": 37.792,
+     "e": 37.969
+    },
+    {
+     "w": "ventana",
+     "s": 37.969,
+     "e": 38.452
+    },
+    {
+     "w": "en",
+     "s": 38.452,
+     "e": 38.629
+    },
+    {
+     "w": "el",
+     "s": 38.629,
+     "e": 38.805
+    },
+    {
+     "w": "link",
+     "s": 38.805,
+     "e": 38.982
+    },
+    {
+     "w": "de",
+     "s": 38.982,
+     "e": 39.158
+    },
+    {
+     "w": "mi",
+     "s": 39.158,
+     "e": 39.335
+    },
+    {
+     "w": "perfil.",
+     "s": 39.335,
+     "e": 39.665
+    },
+    {
+     "w": "Sígueme",
+     "s": 39.665,
+     "e": 40.148
+    },
+    {
+     "w": "para",
+     "s": 40.148,
+     "e": 40.478
+    },
+    {
+     "w": "ansiedad",
+     "s": 40.478,
+     "e": 40.962
+    },
+    {
+     "w": "y",
+     "s": 40.962,
+     "e": 41.139
+    },
+    {
+     "w": "digestión.",
+     "s": 41.139,
+     "e": 41.622
+    }
+   ]
+  }
+ ],
+ "total": 43.02204166666667,
+ "scene3d": "cell"
+}

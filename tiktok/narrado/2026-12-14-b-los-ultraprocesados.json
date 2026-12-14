@@ -1,0 +1,85 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "INTESTINO-CEREBRO",
+   "big": "500",
+   "sub": "CALORÍAS DE MÁS AL DÍA",
+   "pause": 0.2,
+   "say": "Quinientas calorías más al día, sin notarlo.",
+   "show": "500 calorías más al día, sin notarlo."
+  },
+  {
+   "vis": "texto",
+   "label": "ULTRAPROCESADOS",
+   "say": "Ultraprocesados: productos industriales con ingredientes que no usarías en casa.",
+   "show": "Ultraprocesados: productos industriales con ingredientes que no usarías en casa."
+  },
+  {
+   "vis": "dato",
+   "label": "ESTUDIO CONTROLADO",
+   "value": "≈500",
+   "unit": "KCAL MÁS AL DÍA",
+   "say": "En un estudio controlado, con ultraprocesados comieron unas quinientas calorías diarias más y subieron de peso.",
+   "show": "En un estudio controlado, con ultraprocesados comieron unas 500 calorías diarias más y subieron de peso."
+  },
+  {
+   "vis": "lista",
+   "title": "SE ASOCIAN A",
+   "items": [
+    "Obesidad",
+    "Diabetes tipo 2",
+    "Enfermedad cardíaca"
+   ],
+   "icon": "!",
+   "color": "#ffc46b",
+   "say": "Comer muchos se asocia a más obesidad, diabetes tipo dos y enfermedad cardíaca.",
+   "show": "Comer muchos se asocia a más obesidad, diabetes tipo 2 y enfermedad cardíaca."
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "say": "¿Intestino y ánimo? Hay pistas, pero aún es zona gris.",
+   "show": "¿Intestino y ánimo? Hay pistas, pero aún es zona gris."
+  },
+  {
+   "vis": "mito",
+   "text": "Todo lo procesado es malo",
+   "say": "Mito: todo lo procesado es malo. Fríjoles en lata o verduras congeladas pueden ser buena opción.",
+   "show": "Mito: todo lo procesado es malo. Fríjoles en lata o verduras congeladas pueden ser buena opción."
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "MÁS",
+    "text": "Avena, fruta, huevo"
+   },
+   "b": {
+    "title": "MENOS",
+    "text": "Gaseosa, embutidos"
+   },
+   "say": "Más avena, fruta y huevo; menos gaseosas, embutidos y galletas.",
+   "show": "Más avena, fruta y huevo; menos gaseosas, embutidos y galletas."
+  },
+  {
+   "vis": "texto",
+   "label": "LEE LOS INGREDIENTES",
+   "say": "Si la lista de ingredientes es larga y rara, probablemente es ultraprocesado.",
+   "show": "Si la lista de ingredientes es larga y rara, probablemente es ultraprocesado."
+  },
+  {
+   "vis": "cierre",
+   "next": "ANSIEDAD Y DIGESTIÓN",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para ansiedad y digestión.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para ansiedad y digestión."
+  }
+ ],
+ "description": "Los ultraprocesados: ¿qué le hacen a tu cuerpo? 👇\n\n→ Son productos industriales con ingredientes que no usarías en tu cocina.\n→ En un estudio controlado, con una dieta de ultraprocesados la gente comió unas 500 calorías más al día y subió de peso en solo 2 semanas.\n⚠️ En estudios grandes, comer muchos se asocia a más obesidad, diabetes tipo 2 y enfermedad del corazón.\n⚠️ ¿Intestino y ánimo? Hay pistas, pero en personas aún es zona gris.\n❌ Mito: \"todo lo procesado es malo\". Fríjoles en lata o verduras congeladas pueden ser buena opción.\n→ Más avena, fruta y huevo; menos gaseosas, embutidos y galletas.\n→ Pista: si la lista de ingredientes es larga y no la entiendes, probablemente es ultraprocesado.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Qué ultraprocesado te cuesta más dejar? Te leo en comentarios.\n\nPróximo video: ANSIEDAD Y DIGESTIÓN\n\n#ultraprocesados #intestino #microbiota #nutricion #alimentacionsaludable #salud #medicina #bienestar #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "Los ultraprocesados: ¿qué le hacen a tu cuerpo? 👇\n\n→ Son productos industriales con ingredientes que no usarías en tu cocina.\n→ En un estudio controlado, con una dieta de ultraprocesados la gente comió unas 500 calorías más al día y subió de peso en solo 2 semanas.\n⚠️ En estudios grandes, comer muchos se asocia a más obesidad, diabetes tipo 2 y enfermedad del corazón.\n⚠️ ¿Intestino y ánimo? Hay pistas, pero en personas aún es zona gris.\n❌ Mito: \"todo lo procesado es malo\". Fríjoles en lata o verduras congeladas pueden ser buena opción.\n→ Más avena, fruta y huevo; menos gaseosas, embutidos y galletas.\n→ Pista: si la lista de ingredientes es larga y no la entiendes, probablemente es ultraprocesado.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Qué ultraprocesado te cuesta más dejar? Te leo en comentarios.\n\nPróximo video: ANSIEDAD Y DIGESTIÓN\n\n#ultraprocesados #intestino #nutricion #salud #dosisdeciencia"
+}

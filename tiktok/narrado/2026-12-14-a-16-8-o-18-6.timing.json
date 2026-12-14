@@ -1,0 +1,639 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO · COMPARATIVA",
+   "big": "2h",
+   "sub": "¿16:8 O 18:6?",
+   "pause": 0.2,
+   "say": "Dos horas de diferencia. ¿Dieciséis ocho o dieciocho seis?",
+   "show": "2 horas de diferencia. ¿16:8 o 18:6?",
+   "start": 0.45,
+   "end": 3.91,
+   "words": [
+    {
+     "w": "2",
+     "s": 0.45,
+     "e": 0.84
+    },
+    {
+     "w": "horas",
+     "s": 0.84,
+     "e": 1.231
+    },
+    {
+     "w": "de",
+     "s": 1.231,
+     "e": 1.44
+    },
+    {
+     "w": "diferencia.",
+     "s": 1.44,
+     "e": 2.194
+    },
+    {
+     "w": "¿16:8",
+     "s": 2.194,
+     "e": 2.947
+    },
+    {
+     "w": "o",
+     "s": 2.947,
+     "e": 3.156
+    },
+    {
+     "w": "18:6?",
+     "s": 3.156,
+     "e": 3.91
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "16:8",
+    "text": "16 h sin comer"
+   },
+   "b": {
+    "title": "18:6",
+    "text": "18 h sin comer"
+   },
+   "say": "Dieciséis ocho: dieciséis horas sin comer. Dieciocho seis: dieciocho horas.",
+   "show": "16:8: 16 horas sin comer. 18:6: 18 horas.",
+   "start": 4.11,
+   "end": 8.439,
+   "words": [
+    {
+     "w": "16:8:",
+     "s": 4.11,
+     "e": 4.919
+    },
+    {
+     "w": "16",
+     "s": 4.919,
+     "e": 5.533
+    },
+    {
+     "w": "horas",
+     "s": 5.533,
+     "e": 5.953
+    },
+    {
+     "w": "sin",
+     "s": 5.953,
+     "e": 6.177
+    },
+    {
+     "w": "comer.",
+     "s": 6.177,
+     "e": 6.596
+    },
+    {
+     "w": "18:6:",
+     "s": 6.596,
+     "e": 7.406
+    },
+    {
+     "w": "18",
+     "s": 7.406,
+     "e": 8.02
+    },
+    {
+     "w": "horas.",
+     "s": 8.02,
+     "e": 8.439
+    }
+   ]
+  },
+  {
+   "vis": "linea",
+   "h": 18,
+   "label": "MENOS GLUCÓGENO",
+   "label2": "ALGO MÁS DE CETONAS",
+   "particles": "cetonas",
+   "say": "Dos horas más: el hígado gasta algo más de reserva y las cetonas suben poco.",
+   "show": "2 horas más: el hígado gasta algo más de reserva y las cetonas suben poco.",
+   "start": 8.719,
+   "end": 12.905,
+   "words": [
+    {
+     "w": "2",
+     "s": 8.719,
+     "e": 9.027
+    },
+    {
+     "w": "horas",
+     "s": 9.027,
+     "e": 9.335
+    },
+    {
+     "w": "más:",
+     "s": 9.335,
+     "e": 9.499
+    },
+    {
+     "w": "el",
+     "s": 9.499,
+     "e": 9.664
+    },
+    {
+     "w": "hígado",
+     "s": 9.664,
+     "e": 10.115
+    },
+    {
+     "w": "gasta",
+     "s": 10.115,
+     "e": 10.422
+    },
+    {
+     "w": "algo",
+     "s": 10.422,
+     "e": 10.73
+    },
+    {
+     "w": "más",
+     "s": 10.73,
+     "e": 10.894
+    },
+    {
+     "w": "de",
+     "s": 10.894,
+     "e": 11.059
+    },
+    {
+     "w": "reserva",
+     "s": 11.059,
+     "e": 11.51
+    },
+    {
+     "w": "y",
+     "s": 11.51,
+     "e": 11.674
+    },
+    {
+     "w": "las",
+     "s": 11.674,
+     "e": 11.839
+    },
+    {
+     "w": "cetonas",
+     "s": 11.839,
+     "e": 12.29
+    },
+    {
+     "w": "suben",
+     "s": 12.29,
+     "e": 12.597
+    },
+    {
+     "w": "poco.",
+     "s": 12.597,
+     "e": 12.905
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "say": "¿Cuál adelgaza más? Casi no hay estudios comparándolos: zona gris.",
+   "show": "¿Cuál adelgaza más? Casi no hay estudios comparándolos: zona gris.",
+   "start": 13.185,
+   "end": 16.793,
+   "words": [
+    {
+     "w": "¿Cuál",
+     "s": 13.185,
+     "e": 13.369
+    },
+    {
+     "w": "adelgaza",
+     "s": 13.369,
+     "e": 14.035
+    },
+    {
+     "w": "más?",
+     "s": 14.035,
+     "e": 14.219
+    },
+    {
+     "w": "Casi",
+     "s": 14.219,
+     "e": 14.564
+    },
+    {
+     "w": "no",
+     "s": 14.564,
+     "e": 14.748
+    },
+    {
+     "w": "hay",
+     "s": 14.748,
+     "e": 14.933
+    },
+    {
+     "w": "estudios",
+     "s": 14.933,
+     "e": 15.438
+    },
+    {
+     "w": "comparándolos:",
+     "s": 15.438,
+     "e": 16.264
+    },
+    {
+     "w": "zona",
+     "s": 16.264,
+     "e": 16.609
+    },
+    {
+     "w": "gris.",
+     "s": 16.609,
+     "e": 16.793
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "≈ COMER MENOS",
+   "say": "En estudios, ayunar con horario rinde parecido a comer menos.",
+   "show": "En estudios, ayunar con horario rinde parecido a comer menos.",
+   "start": 17.073,
+   "end": 20.426,
+   "words": [
+    {
+     "w": "En",
+     "s": 17.073,
+     "e": 17.237
+    },
+    {
+     "w": "estudios,",
+     "s": 17.237,
+     "e": 17.687
+    },
+    {
+     "w": "ayunar",
+     "s": 17.687,
+     "e": 18.136
+    },
+    {
+     "w": "con",
+     "s": 18.136,
+     "e": 18.3
+    },
+    {
+     "w": "horario",
+     "s": 18.3,
+     "e": 18.75
+    },
+    {
+     "w": "rinde",
+     "s": 18.75,
+     "e": 19.057
+    },
+    {
+     "w": "parecido",
+     "s": 19.057,
+     "e": 19.649
+    },
+    {
+     "w": "a",
+     "s": 19.649,
+     "e": 19.813
+    },
+    {
+     "w": "comer",
+     "s": 19.813,
+     "e": 20.12
+    },
+    {
+     "w": "menos.",
+     "s": 20.12,
+     "e": 20.426
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "Más horas, más resultados",
+   "say": "Mito: más horas siempre es mejor. Pesa más qué comes y si lo sostienes.",
+   "show": "Mito: más horas siempre es mejor. Pesa más qué comes y si lo sostienes.",
+   "start": 20.706,
+   "end": 24.657,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 20.706,
+     "e": 21.059
+    },
+    {
+     "w": "más",
+     "s": 21.059,
+     "e": 21.247
+    },
+    {
+     "w": "horas",
+     "s": 21.247,
+     "e": 21.6
+    },
+    {
+     "w": "siempre",
+     "s": 21.6,
+     "e": 21.952
+    },
+    {
+     "w": "es",
+     "s": 21.952,
+     "e": 22.141
+    },
+    {
+     "w": "mejor.",
+     "s": 22.141,
+     "e": 22.493
+    },
+    {
+     "w": "Pesa",
+     "s": 22.493,
+     "e": 22.846
+    },
+    {
+     "w": "más",
+     "s": 22.846,
+     "e": 23.034
+    },
+    {
+     "w": "qué",
+     "s": 23.034,
+     "e": 23.223
+    },
+    {
+     "w": "comes",
+     "s": 23.223,
+     "e": 23.575
+    },
+    {
+     "w": "y",
+     "s": 23.575,
+     "e": 23.764
+    },
+    {
+     "w": "si",
+     "s": 23.764,
+     "e": 23.952
+    },
+    {
+     "w": "lo",
+     "s": 23.952,
+     "e": 24.141
+    },
+    {
+     "w": "sostienes.",
+     "s": 24.141,
+     "e": 24.657
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "ELIGE BIEN",
+   "items": [
+    "El que puedas sostener",
+    "Empieza con 12 h",
+    "Sube poco a poco"
+   ],
+   "icon": "✓",
+   "color": "#73eff7",
+   "say": "Elige el que sostengas: empieza con doce horas y sube despacio.",
+   "show": "Elige el que sostengas: empieza con 12 horas y sube despacio.",
+   "start": 24.937,
+   "end": 28.525,
+   "words": [
+    {
+     "w": "Elige",
+     "s": 24.937,
+     "e": 25.396
+    },
+    {
+     "w": "el",
+     "s": 25.396,
+     "e": 25.563
+    },
+    {
+     "w": "que",
+     "s": 25.563,
+     "e": 25.73
+    },
+    {
+     "w": "sostengas:",
+     "s": 25.73,
+     "e": 26.189
+    },
+    {
+     "w": "empieza",
+     "s": 26.189,
+     "e": 26.647
+    },
+    {
+     "w": "con",
+     "s": 26.647,
+     "e": 26.815
+    },
+    {
+     "w": "12",
+     "s": 26.815,
+     "e": 27.273
+    },
+    {
+     "w": "horas",
+     "s": 27.273,
+     "e": 27.586
+    },
+    {
+     "w": "y",
+     "s": 27.586,
+     "e": 27.754
+    },
+    {
+     "w": "sube",
+     "s": 27.754,
+     "e": 28.067
+    },
+    {
+     "w": "despacio.",
+     "s": 28.067,
+     "e": 28.525
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "CONSULTA ANTES",
+   "say": "Con diabetes con medicamentos, embarazo o trastorno alimentario, consulta antes. Si te mareas, rómpelo.",
+   "show": "Con diabetes con medicamentos, embarazo o trastorno alimentario, consulta antes. Si te mareas, rómpelo.",
+   "start": 28.805,
+   "end": 34.889,
+   "words": [
+    {
+     "w": "Con",
+     "s": 28.805,
+     "e": 28.994
+    },
+    {
+     "w": "diabetes",
+     "s": 28.994,
+     "e": 29.51
+    },
+    {
+     "w": "con",
+     "s": 29.51,
+     "e": 29.699
+    },
+    {
+     "w": "medicamentos,",
+     "s": 29.699,
+     "e": 30.543
+    },
+    {
+     "w": "embarazo",
+     "s": 30.543,
+     "e": 31.224
+    },
+    {
+     "w": "o",
+     "s": 31.224,
+     "e": 31.413
+    },
+    {
+     "w": "trastorno",
+     "s": 31.413,
+     "e": 31.929
+    },
+    {
+     "w": "alimentario,",
+     "s": 31.929,
+     "e": 32.774
+    },
+    {
+     "w": "consulta",
+     "s": 32.774,
+     "e": 33.29
+    },
+    {
+     "w": "antes.",
+     "s": 33.29,
+     "e": 33.643
+    },
+    {
+     "w": "Si",
+     "s": 33.643,
+     "e": 33.831
+    },
+    {
+     "w": "te",
+     "s": 33.831,
+     "e": 34.02
+    },
+    {
+     "w": "mareas,",
+     "s": 34.02,
+     "e": 34.373
+    },
+    {
+     "w": "rómpelo.",
+     "s": 34.373,
+     "e": 34.889
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "¿UNA COMIDA AL DÍA?",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: ¿una comida al día?",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: ¿una comida al día?",
+   "start": 35.169,
+   "end": 39.546,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 35.169,
+     "e": 35.657
+    },
+    {
+     "w": "tu",
+     "s": 35.657,
+     "e": 35.835
+    },
+    {
+     "w": "ventana",
+     "s": 35.835,
+     "e": 36.323
+    },
+    {
+     "w": "en",
+     "s": 36.323,
+     "e": 36.502
+    },
+    {
+     "w": "el",
+     "s": 36.502,
+     "e": 36.68
+    },
+    {
+     "w": "link",
+     "s": 36.68,
+     "e": 36.858
+    },
+    {
+     "w": "de",
+     "s": 36.858,
+     "e": 37.036
+    },
+    {
+     "w": "mi",
+     "s": 37.036,
+     "e": 37.214
+    },
+    {
+     "w": "perfil.",
+     "s": 37.214,
+     "e": 37.548
+    },
+    {
+     "w": "Sígueme",
+     "s": 37.548,
+     "e": 38.036
+    },
+    {
+     "w": "para:",
+     "s": 38.036,
+     "e": 38.369
+    },
+    {
+     "w": "¿una",
+     "s": 38.369,
+     "e": 38.702
+    },
+    {
+     "w": "comida",
+     "s": 38.702,
+     "e": 39.19
+    },
+    {
+     "w": "al",
+     "s": 39.19,
+     "e": 39.368
+    },
+    {
+     "w": "día?",
+     "s": 39.368,
+     "e": 39.546
+    }
+   ]
+  }
+ ],
+ "total": 40.94645833333333,
+ "scene3d": "cell"
+}
