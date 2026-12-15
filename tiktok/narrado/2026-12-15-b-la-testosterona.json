@@ -1,0 +1,88 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "molecule",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "HORMONAS · EDAD",
+   "big": "40",
+   "sub": "Y BAJA CADA AÑO",
+   "pause": 0.2,
+   "say": "Desde los cuarenta, tu testosterona baja cada año.",
+   "show": "Desde los 40, tu testosterona baja cada año."
+  },
+  {
+   "vis": "barras",
+   "label": "≈1% AL AÑO",
+   "from": 0.85,
+   "to": 0.6,
+   "color": "#73eff7",
+   "say": "En hombres, cerca del uno por ciento al año: lento, no de golpe.",
+   "show": "En hombres, cerca del 1 por ciento al año: lento, no de golpe."
+  },
+  {
+   "vis": "mito",
+   "text": "Todos tienen andropausia",
+   "say": "Mito: todos los hombres tienen andropausia. No es una caída brusca como la menopausia.",
+   "show": "Mito: todos los hombres tienen andropausia. No es una caída brusca como la menopausia."
+  },
+  {
+   "vis": "texto",
+   "label": "TAMBIÉN EN MUJERES",
+   "say": "Las mujeres también la fabrican, en menor cantidad.",
+   "show": "Las mujeres también la fabrican, en menor cantidad."
+  },
+  {
+   "vis": "lista",
+   "title": "SE ASOCIA A MENOS",
+   "items": [
+    "Dormir poco",
+    "Grasa abdominal",
+    "Algunos medicamentos"
+   ],
+   "icon": "↓",
+   "color": "#ffc46b",
+   "say": "Dormir poco, grasa abdominal y algunos medicamentos se asocian a niveles más bajos.",
+   "show": "Dormir poco, grasa abdominal y algunos medicamentos se asocian a niveles más bajos."
+  },
+  {
+   "vis": "dato",
+   "label": "SE MIDE EN LA MAÑANA",
+   "value": "2",
+   "unit": "ANÁLISIS DE SANGRE",
+   "say": "Se mide en sangre, en la mañana, y se repite para confirmar.",
+   "show": "Se mide en sangre, en la mañana, y se repite para confirmar."
+  },
+  {
+   "vis": "sello",
+   "mark": "!",
+   "text": "NO POR TU CUENTA",
+   "color": "#ff8a8a",
+   "say": "No uses testosterona por tu cuenta: puede bajar la fertilidad y tiene riesgos.",
+   "show": "No uses testosterona por tu cuenta: puede bajar la fertilidad y tiene riesgos."
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA SI",
+   "items": [
+    "Menos deseo sexual",
+    "Cansancio que no se va",
+    "Pérdida de fuerza"
+   ],
+   "icon": "!",
+   "color": "#ffc46b",
+   "say": "Consulta si notas menos deseo sexual, cansancio que no se va o pérdida de fuerza.",
+   "show": "Consulta si notas menos deseo sexual, cansancio que no se va o pérdida de fuerza."
+  },
+  {
+   "vis": "cierre",
+   "next": "EL ESTRÓGENO",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: el estrógeno.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: el estrógeno."
+  }
+ ],
+ "description": "Desde los 40, la testosterona de los hombres baja cerca del 1% al año 👇\n\n→ Es una baja lenta y gradual, no de golpe.\n❌ Mito: \"todos los hombres tienen andropausia\". No es una caída brusca como la menopausia y muchos hombres mayores tienen niveles normales.\n→ Las mujeres también fabrican testosterona, en menor cantidad.\n→ Dormir poco, el exceso de grasa abdominal y algunos medicamentos se asocian a niveles más bajos.\n→ Se mide con un análisis de sangre en la mañana y se repite para confirmar antes de hablar de déficit.\n⚠️ No uses testosterona por tu cuenta: puede bajar la fertilidad y tiene riesgos. Solo con indicación y control médico.\n⚠️ Consulta si notas menos deseo sexual, cansancio que no se va o pérdida de fuerza y músculo.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Te han medido alguna vez la testosterona? Te leo en comentarios.\n\nPróximo video: EL ESTRÓGENO\n\n#testosterona #hormonas #saludmasculina #metabolismo #envejecimiento #salud #medicina #ayunointermitente #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "Desde los 40, la testosterona de los hombres baja cerca del 1% al año 👇\n\n→ Es una baja lenta y gradual, no de golpe.\n❌ Mito: \"todos los hombres tienen andropausia\". No es una caída brusca como la menopausia y muchos hombres mayores tienen niveles normales.\n→ Las mujeres también fabrican testosterona, en menor cantidad.\n→ Dormir poco, el exceso de grasa abdominal y algunos medicamentos se asocian a niveles más bajos.\n→ Se mide con un análisis de sangre en la mañana y se repite para confirmar antes de hablar de déficit.\n⚠️ No uses testosterona por tu cuenta: puede bajar la fertilidad y tiene riesgos. Solo con indicación y control médico.\n⚠️ Consulta si notas menos deseo sexual, cansancio que no se va o pérdida de fuerza y músculo.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Te han medido alguna vez la testosterona? Te leo en comentarios.\n\nPróximo video: EL ESTRÓGENO\n\n#testosterona #hormonas #saludmasculina #salud #dosisdeciencia"
+}

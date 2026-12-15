@@ -1,0 +1,666 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "HORMONAS · EDAD",
+   "big": "40",
+   "sub": "Y BAJA CADA AÑO",
+   "pause": 0.2,
+   "say": "Desde los cuarenta, tu testosterona baja cada año.",
+   "show": "Desde los 40, tu testosterona baja cada año.",
+   "start": 0.45,
+   "end": 3.377,
+   "words": [
+    {
+     "w": "Desde",
+     "s": 0.45,
+     "e": 0.778
+    },
+    {
+     "w": "los",
+     "s": 0.778,
+     "e": 0.953
+    },
+    {
+     "w": "40,",
+     "s": 0.953,
+     "e": 1.433
+    },
+    {
+     "w": "tu",
+     "s": 1.433,
+     "e": 1.608
+    },
+    {
+     "w": "testosterona",
+     "s": 1.608,
+     "e": 2.394
+    },
+    {
+     "w": "baja",
+     "s": 2.394,
+     "e": 2.721
+    },
+    {
+     "w": "cada",
+     "s": 2.721,
+     "e": 3.049
+    },
+    {
+     "w": "año.",
+     "s": 3.049,
+     "e": 3.377
+    }
+   ]
+  },
+  {
+   "vis": "barras",
+   "label": "≈1% AL AÑO",
+   "from": 0.85,
+   "to": 0.6,
+   "color": "#73eff7",
+   "say": "En hombres, cerca del uno por ciento al año: lento, no de golpe.",
+   "show": "En hombres, cerca del 1 por ciento al año: lento, no de golpe.",
+   "start": 3.577,
+   "end": 6.993,
+   "words": [
+    {
+     "w": "En",
+     "s": 3.577,
+     "e": 3.756
+    },
+    {
+     "w": "hombres,",
+     "s": 3.756,
+     "e": 4.09
+    },
+    {
+     "w": "cerca",
+     "s": 4.09,
+     "e": 4.425
+    },
+    {
+     "w": "del",
+     "s": 4.425,
+     "e": 4.604
+    },
+    {
+     "w": "1",
+     "s": 4.604,
+     "e": 4.938
+    },
+    {
+     "w": "por",
+     "s": 4.938,
+     "e": 5.117
+    },
+    {
+     "w": "ciento",
+     "s": 5.117,
+     "e": 5.452
+    },
+    {
+     "w": "al",
+     "s": 5.452,
+     "e": 5.631
+    },
+    {
+     "w": "año:",
+     "s": 5.631,
+     "e": 5.966
+    },
+    {
+     "w": "lento,",
+     "s": 5.966,
+     "e": 6.3
+    },
+    {
+     "w": "no",
+     "s": 6.3,
+     "e": 6.479
+    },
+    {
+     "w": "de",
+     "s": 6.479,
+     "e": 6.658
+    },
+    {
+     "w": "golpe.",
+     "s": 6.658,
+     "e": 6.993
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "Todos tienen andropausia",
+   "say": "Mito: todos los hombres tienen andropausia. No es una caída brusca como la menopausia.",
+   "show": "Mito: todos los hombres tienen andropausia. No es una caída brusca como la menopausia.",
+   "start": 7.273,
+   "end": 12.098,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 7.273,
+     "e": 7.617
+    },
+    {
+     "w": "todos",
+     "s": 7.617,
+     "e": 7.962
+    },
+    {
+     "w": "los",
+     "s": 7.962,
+     "e": 8.146
+    },
+    {
+     "w": "hombres",
+     "s": 8.146,
+     "e": 8.491
+    },
+    {
+     "w": "tienen",
+     "s": 8.491,
+     "e": 8.836
+    },
+    {
+     "w": "andropausia.",
+     "s": 8.836,
+     "e": 9.501
+    },
+    {
+     "w": "No",
+     "s": 9.501,
+     "e": 9.685
+    },
+    {
+     "w": "es",
+     "s": 9.685,
+     "e": 9.87
+    },
+    {
+     "w": "una",
+     "s": 9.87,
+     "e": 10.214
+    },
+    {
+     "w": "caída",
+     "s": 10.214,
+     "e": 10.559
+    },
+    {
+     "w": "brusca",
+     "s": 10.559,
+     "e": 10.904
+    },
+    {
+     "w": "como",
+     "s": 10.904,
+     "e": 11.248
+    },
+    {
+     "w": "la",
+     "s": 11.248,
+     "e": 11.433
+    },
+    {
+     "w": "menopausia.",
+     "s": 11.433,
+     "e": 12.098
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "TAMBIÉN EN MUJERES",
+   "say": "Las mujeres también la fabrican, en menor cantidad.",
+   "show": "Las mujeres también la fabrican, en menor cantidad.",
+   "start": 12.378,
+   "end": 15.283,
+   "words": [
+    {
+     "w": "Las",
+     "s": 12.378,
+     "e": 12.572
+    },
+    {
+     "w": "mujeres",
+     "s": 12.572,
+     "e": 13.104
+    },
+    {
+     "w": "también",
+     "s": 13.104,
+     "e": 13.468
+    },
+    {
+     "w": "la",
+     "s": 13.468,
+     "e": 13.662
+    },
+    {
+     "w": "fabrican,",
+     "s": 13.662,
+     "e": 14.194
+    },
+    {
+     "w": "en",
+     "s": 14.194,
+     "e": 14.388
+    },
+    {
+     "w": "menor",
+     "s": 14.388,
+     "e": 14.751
+    },
+    {
+     "w": "cantidad.",
+     "s": 14.751,
+     "e": 15.283
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "SE ASOCIA A MENOS",
+   "items": [
+    "Dormir poco",
+    "Grasa abdominal",
+    "Algunos medicamentos"
+   ],
+   "icon": "↓",
+   "color": "#ffc46b",
+   "say": "Dormir poco, grasa abdominal y algunos medicamentos se asocian a niveles más bajos.",
+   "show": "Dormir poco, grasa abdominal y algunos medicamentos se asocian a niveles más bajos.",
+   "start": 15.563,
+   "end": 20.472,
+   "words": [
+    {
+     "w": "Dormir",
+     "s": 15.563,
+     "e": 15.894
+    },
+    {
+     "w": "poco,",
+     "s": 15.894,
+     "e": 16.224
+    },
+    {
+     "w": "grasa",
+     "s": 16.224,
+     "e": 16.554
+    },
+    {
+     "w": "abdominal",
+     "s": 16.554,
+     "e": 17.192
+    },
+    {
+     "w": "y",
+     "s": 17.192,
+     "e": 17.369
+    },
+    {
+     "w": "algunos",
+     "s": 17.369,
+     "e": 17.853
+    },
+    {
+     "w": "medicamentos",
+     "s": 17.853,
+     "e": 18.644
+    },
+    {
+     "w": "se",
+     "s": 18.644,
+     "e": 18.82
+    },
+    {
+     "w": "asocian",
+     "s": 18.82,
+     "e": 19.304
+    },
+    {
+     "w": "a",
+     "s": 19.304,
+     "e": 19.481
+    },
+    {
+     "w": "niveles",
+     "s": 19.481,
+     "e": 19.965
+    },
+    {
+     "w": "más",
+     "s": 19.965,
+     "e": 20.142
+    },
+    {
+     "w": "bajos.",
+     "s": 20.142,
+     "e": 20.472
+    }
+   ]
+  },
+  {
+   "vis": "dato",
+   "label": "SE MIDE EN LA MAÑANA",
+   "value": "2",
+   "unit": "ANÁLISIS DE SANGRE",
+   "say": "Se mide en sangre, en la mañana, y se repite para confirmar.",
+   "show": "Se mide en sangre, en la mañana, y se repite para confirmar.",
+   "start": 20.752,
+   "end": 24.064,
+   "words": [
+    {
+     "w": "Se",
+     "s": 20.752,
+     "e": 20.919
+    },
+    {
+     "w": "mide",
+     "s": 20.919,
+     "e": 21.231
+    },
+    {
+     "w": "en",
+     "s": 21.231,
+     "e": 21.398
+    },
+    {
+     "w": "sangre,",
+     "s": 21.398,
+     "e": 21.711
+    },
+    {
+     "w": "en",
+     "s": 21.711,
+     "e": 21.878
+    },
+    {
+     "w": "la",
+     "s": 21.878,
+     "e": 22.045
+    },
+    {
+     "w": "mañana,",
+     "s": 22.045,
+     "e": 22.502
+    },
+    {
+     "w": "y",
+     "s": 22.502,
+     "e": 22.67
+    },
+    {
+     "w": "se",
+     "s": 22.67,
+     "e": 22.837
+    },
+    {
+     "w": "repite",
+     "s": 22.837,
+     "e": 23.294
+    },
+    {
+     "w": "para",
+     "s": 23.294,
+     "e": 23.606
+    },
+    {
+     "w": "confirmar.",
+     "s": 23.606,
+     "e": 24.064
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "!",
+   "text": "NO POR TU CUENTA",
+   "color": "#ff8a8a",
+   "say": "No uses testosterona por tu cuenta: puede bajar la fertilidad y tiene riesgos.",
+   "show": "No uses testosterona por tu cuenta: puede bajar la fertilidad y tiene riesgos.",
+   "start": 24.344,
+   "end": 28.679,
+   "words": [
+    {
+     "w": "No",
+     "s": 24.344,
+     "e": 24.522
+    },
+    {
+     "w": "uses",
+     "s": 24.522,
+     "e": 24.856
+    },
+    {
+     "w": "testosterona",
+     "s": 24.856,
+     "e": 25.654
+    },
+    {
+     "w": "por",
+     "s": 25.654,
+     "e": 25.833
+    },
+    {
+     "w": "tu",
+     "s": 25.833,
+     "e": 26.011
+    },
+    {
+     "w": "cuenta:",
+     "s": 26.011,
+     "e": 26.345
+    },
+    {
+     "w": "puede",
+     "s": 26.345,
+     "e": 26.678
+    },
+    {
+     "w": "bajar",
+     "s": 26.678,
+     "e": 27.011
+    },
+    {
+     "w": "la",
+     "s": 27.011,
+     "e": 27.19
+    },
+    {
+     "w": "fertilidad",
+     "s": 27.19,
+     "e": 27.833
+    },
+    {
+     "w": "y",
+     "s": 27.833,
+     "e": 28.012
+    },
+    {
+     "w": "tiene",
+     "s": 28.012,
+     "e": 28.345
+    },
+    {
+     "w": "riesgos.",
+     "s": 28.345,
+     "e": 28.679
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA SI",
+   "items": [
+    "Menos deseo sexual",
+    "Cansancio que no se va",
+    "Pérdida de fuerza"
+   ],
+   "icon": "!",
+   "color": "#ffc46b",
+   "say": "Consulta si notas menos deseo sexual, cansancio que no se va o pérdida de fuerza.",
+   "show": "Consulta si notas menos deseo sexual, cansancio que no se va o pérdida de fuerza.",
+   "start": 28.959,
+   "end": 33.656,
+   "words": [
+    {
+     "w": "Consulta",
+     "s": 28.959,
+     "e": 29.482
+    },
+    {
+     "w": "si",
+     "s": 29.482,
+     "e": 29.674
+    },
+    {
+     "w": "notas",
+     "s": 29.674,
+     "e": 30.031
+    },
+    {
+     "w": "menos",
+     "s": 30.031,
+     "e": 30.389
+    },
+    {
+     "w": "deseo",
+     "s": 30.389,
+     "e": 30.746
+    },
+    {
+     "w": "sexual,",
+     "s": 30.746,
+     "e": 31.104
+    },
+    {
+     "w": "cansancio",
+     "s": 31.104,
+     "e": 31.627
+    },
+    {
+     "w": "que",
+     "s": 31.627,
+     "e": 31.819
+    },
+    {
+     "w": "no",
+     "s": 31.819,
+     "e": 32.01
+    },
+    {
+     "w": "se",
+     "s": 32.01,
+     "e": 32.201
+    },
+    {
+     "w": "va",
+     "s": 32.201,
+     "e": 32.392
+    },
+    {
+     "w": "o",
+     "s": 32.392,
+     "e": 32.583
+    },
+    {
+     "w": "pérdida",
+     "s": 32.583,
+     "e": 33.107
+    },
+    {
+     "w": "de",
+     "s": 33.107,
+     "e": 33.298
+    },
+    {
+     "w": "fuerza.",
+     "s": 33.298,
+     "e": 33.656
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "EL ESTRÓGENO",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: el estrógeno.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: el estrógeno.",
+   "start": 33.936,
+   "end": 37.865,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 33.936,
+     "e": 34.413
+    },
+    {
+     "w": "tu",
+     "s": 34.413,
+     "e": 34.587
+    },
+    {
+     "w": "ventana",
+     "s": 34.587,
+     "e": 35.064
+    },
+    {
+     "w": "en",
+     "s": 35.064,
+     "e": 35.238
+    },
+    {
+     "w": "el",
+     "s": 35.238,
+     "e": 35.412
+    },
+    {
+     "w": "link",
+     "s": 35.412,
+     "e": 35.586
+    },
+    {
+     "w": "de",
+     "s": 35.586,
+     "e": 35.761
+    },
+    {
+     "w": "mi",
+     "s": 35.761,
+     "e": 35.935
+    },
+    {
+     "w": "perfil.",
+     "s": 35.935,
+     "e": 36.26
+    },
+    {
+     "w": "Sígueme",
+     "s": 36.26,
+     "e": 36.737
+    },
+    {
+     "w": "para:",
+     "s": 36.737,
+     "e": 37.063
+    },
+    {
+     "w": "el",
+     "s": 37.063,
+     "e": 37.237
+    },
+    {
+     "w": "estrógeno.",
+     "s": 37.237,
+     "e": 37.865
+    }
+   ]
+  }
+ ],
+ "total": 39.26529166666667,
+ "scene3d": "molecule"
+}
