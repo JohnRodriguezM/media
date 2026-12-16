@@ -1,0 +1,615 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO · PRESIÓN",
+   "big": "16h",
+   "sub": "¿Y TU PRESIÓN?",
+   "pause": 0.2,
+   "say": "Dieciséis horas sin comer. ¿Y tu presión?",
+   "show": "16 horas sin comer. ¿Y tu presión?",
+   "start": 0.45,
+   "end": 2.759,
+   "words": [
+    {
+     "w": "16",
+     "s": 0.45,
+     "e": 1.007
+    },
+    {
+     "w": "horas",
+     "s": 1.007,
+     "e": 1.388
+    },
+    {
+     "w": "sin",
+     "s": 1.388,
+     "e": 1.591
+    },
+    {
+     "w": "comer.",
+     "s": 1.591,
+     "e": 1.971
+    },
+    {
+     "w": "¿Y",
+     "s": 1.971,
+     "e": 2.175
+    },
+    {
+     "w": "tu",
+     "s": 2.175,
+     "e": 2.378
+    },
+    {
+     "w": "presión?",
+     "s": 2.378,
+     "e": 2.759
+    }
+   ]
+  },
+  {
+   "vis": "barras",
+   "label": "PRESIÓN ARTERIAL",
+   "from": 0.7,
+   "to": 0.6,
+   "color": "#7fd6ff",
+   "say": "En varios estudios, la presión bajó un poco, sobre todo en quienes bajaron de peso.",
+   "show": "En varios estudios, la presión bajó un poco, sobre todo en quienes bajaron de peso.",
+   "start": 2.959,
+   "end": 7.357,
+   "words": [
+    {
+     "w": "En",
+     "s": 2.959,
+     "e": 3.132
+    },
+    {
+     "w": "varios",
+     "s": 3.132,
+     "e": 3.455
+    },
+    {
+     "w": "estudios,",
+     "s": 3.455,
+     "e": 3.929
+    },
+    {
+     "w": "la",
+     "s": 3.929,
+     "e": 4.102
+    },
+    {
+     "w": "presión",
+     "s": 4.102,
+     "e": 4.425
+    },
+    {
+     "w": "bajó",
+     "s": 4.425,
+     "e": 4.748
+    },
+    {
+     "w": "un",
+     "s": 4.748,
+     "e": 4.921
+    },
+    {
+     "w": "poco,",
+     "s": 4.921,
+     "e": 5.244
+    },
+    {
+     "w": "sobre",
+     "s": 5.244,
+     "e": 5.568
+    },
+    {
+     "w": "todo",
+     "s": 5.568,
+     "e": 5.891
+    },
+    {
+     "w": "en",
+     "s": 5.891,
+     "e": 6.064
+    },
+    {
+     "w": "quienes",
+     "s": 6.064,
+     "e": 6.387
+    },
+    {
+     "w": "bajaron",
+     "s": 6.387,
+     "e": 6.861
+    },
+    {
+     "w": "de",
+     "s": 6.861,
+     "e": 7.034
+    },
+    {
+     "w": "peso.",
+     "s": 7.034,
+     "e": 7.357
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "AYUNAR",
+    "text": "Baja un poco"
+   },
+   "b": {
+    "title": "COMER MENOS",
+    "text": "Baja parecido"
+   },
+   "say": "Pero bajó parecido a simplemente comer menos.",
+   "show": "Pero bajó parecido a simplemente comer menos.",
+   "start": 7.637,
+   "end": 10.436,
+   "words": [
+    {
+     "w": "Pero",
+     "s": 7.637,
+     "e": 7.971
+    },
+    {
+     "w": "bajó",
+     "s": 7.971,
+     "e": 8.304
+    },
+    {
+     "w": "parecido",
+     "s": 8.304,
+     "e": 8.947
+    },
+    {
+     "w": "a",
+     "s": 8.947,
+     "e": 9.126
+    },
+    {
+     "w": "simplemente",
+     "s": 9.126,
+     "e": 9.769
+    },
+    {
+     "w": "comer",
+     "s": 9.769,
+     "e": 10.102
+    },
+    {
+     "w": "menos.",
+     "s": 10.102,
+     "e": 10.436
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "grey": true,
+   "say": "¿El ayuno la baja por sí solo, sin bajar de peso? Zona gris.",
+   "show": "¿El ayuno la baja por sí solo, sin bajar de peso? Zona gris.",
+   "start": 10.716,
+   "end": 14.09,
+   "words": [
+    {
+     "w": "¿El",
+     "s": 10.716,
+     "e": 10.892
+    },
+    {
+     "w": "ayuno",
+     "s": 10.892,
+     "e": 11.377
+    },
+    {
+     "w": "la",
+     "s": 11.377,
+     "e": 11.554
+    },
+    {
+     "w": "baja",
+     "s": 11.554,
+     "e": 11.884
+    },
+    {
+     "w": "por",
+     "s": 11.884,
+     "e": 12.061
+    },
+    {
+     "w": "sí",
+     "s": 12.061,
+     "e": 12.238
+    },
+    {
+     "w": "solo,",
+     "s": 12.238,
+     "e": 12.568
+    },
+    {
+     "w": "sin",
+     "s": 12.568,
+     "e": 12.745
+    },
+    {
+     "w": "bajar",
+     "s": 12.745,
+     "e": 13.076
+    },
+    {
+     "w": "de",
+     "s": 13.076,
+     "e": 13.252
+    },
+    {
+     "w": "peso?",
+     "s": 13.252,
+     "e": 13.583
+    },
+    {
+     "w": "Zona",
+     "s": 13.583,
+     "e": 13.913
+    },
+    {
+     "w": "gris.",
+     "s": 13.913,
+     "e": 14.09
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "El ayuno reemplaza tus pastillas",
+   "say": "Mito: el ayuno reemplaza tus pastillas de la presión. No las suspendas por tu cuenta.",
+   "show": "Mito: el ayuno reemplaza tus pastillas de la presión. No las suspendas por tu cuenta.",
+   "start": 14.37,
+   "end": 19.11,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 14.37,
+     "e": 14.731
+    },
+    {
+     "w": "el",
+     "s": 14.731,
+     "e": 14.924
+    },
+    {
+     "w": "ayuno",
+     "s": 14.924,
+     "e": 15.453
+    },
+    {
+     "w": "reemplaza",
+     "s": 15.453,
+     "e": 15.981
+    },
+    {
+     "w": "tus",
+     "s": 15.981,
+     "e": 16.174
+    },
+    {
+     "w": "pastillas",
+     "s": 16.174,
+     "e": 16.703
+    },
+    {
+     "w": "de",
+     "s": 16.703,
+     "e": 16.896
+    },
+    {
+     "w": "la",
+     "s": 16.896,
+     "e": 17.088
+    },
+    {
+     "w": "presión.",
+     "s": 17.088,
+     "e": 17.449
+    },
+    {
+     "w": "No",
+     "s": 17.449,
+     "e": 17.642
+    },
+    {
+     "w": "las",
+     "s": 17.642,
+     "e": 17.835
+    },
+    {
+     "w": "suspendas",
+     "s": 17.835,
+     "e": 18.364
+    },
+    {
+     "w": "por",
+     "s": 18.364,
+     "e": 18.557
+    },
+    {
+     "w": "tu",
+     "s": 18.557,
+     "e": 18.75
+    },
+    {
+     "w": "cuenta.",
+     "s": 18.75,
+     "e": 19.11
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "CON PASTILLAS: AVISA",
+   "say": "Si las tomas, avisa a tu médico antes de ayunar: quizá haya que ajustar la dosis.",
+   "show": "Si las tomas, avisa a tu médico antes de ayunar: quizá haya que ajustar la dosis.",
+   "start": 19.39,
+   "end": 23.724,
+   "words": [
+    {
+     "w": "Si",
+     "s": 19.39,
+     "e": 19.549
+    },
+    {
+     "w": "las",
+     "s": 19.549,
+     "e": 19.708
+    },
+    {
+     "w": "tomas,",
+     "s": 19.708,
+     "e": 20.004
+    },
+    {
+     "w": "avisa",
+     "s": 20.004,
+     "e": 20.439
+    },
+    {
+     "w": "a",
+     "s": 20.439,
+     "e": 20.598
+    },
+    {
+     "w": "tu",
+     "s": 20.598,
+     "e": 20.757
+    },
+    {
+     "w": "médico",
+     "s": 20.757,
+     "e": 21.191
+    },
+    {
+     "w": "antes",
+     "s": 21.191,
+     "e": 21.488
+    },
+    {
+     "w": "de",
+     "s": 21.488,
+     "e": 21.647
+    },
+    {
+     "w": "ayunar:",
+     "s": 21.647,
+     "e": 22.082
+    },
+    {
+     "w": "quizá",
+     "s": 22.082,
+     "e": 22.378
+    },
+    {
+     "w": "haya",
+     "s": 22.378,
+     "e": 22.675
+    },
+    {
+     "w": "que",
+     "s": 22.675,
+     "e": 22.834
+    },
+    {
+     "w": "ajustar",
+     "s": 22.834,
+     "e": 23.268
+    },
+    {
+     "w": "la",
+     "s": 23.268,
+     "e": 23.427
+    },
+    {
+     "w": "dosis.",
+     "s": 23.427,
+     "e": 23.724
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA SI",
+   "items": [
+    "Mareo al pararte",
+    "Mucha debilidad",
+    "Desmayo"
+   ],
+   "icon": "!",
+   "color": "#ffc46b",
+   "say": "Y consulta si te mareas al ponerte de pie, sientes mucha debilidad o te desmayas.",
+   "show": "Y consulta si te mareas al ponerte de pie, sientes mucha debilidad o te desmayas.",
+   "start": 24.004,
+   "end": 28.439,
+   "words": [
+    {
+     "w": "Y",
+     "s": 24.004,
+     "e": 24.178
+    },
+    {
+     "w": "consulta",
+     "s": 24.178,
+     "e": 24.656
+    },
+    {
+     "w": "si",
+     "s": 24.656,
+     "e": 24.83
+    },
+    {
+     "w": "te",
+     "s": 24.83,
+     "e": 25.005
+    },
+    {
+     "w": "mareas",
+     "s": 25.005,
+     "e": 25.331
+    },
+    {
+     "w": "al",
+     "s": 25.331,
+     "e": 25.505
+    },
+    {
+     "w": "ponerte",
+     "s": 25.505,
+     "e": 25.983
+    },
+    {
+     "w": "de",
+     "s": 25.983,
+     "e": 26.157
+    },
+    {
+     "w": "pie,",
+     "s": 26.157,
+     "e": 26.331
+    },
+    {
+     "w": "sientes",
+     "s": 26.331,
+     "e": 26.657
+    },
+    {
+     "w": "mucha",
+     "s": 26.657,
+     "e": 26.983
+    },
+    {
+     "w": "debilidad",
+     "s": 26.983,
+     "e": 27.613
+    },
+    {
+     "w": "o",
+     "s": 27.613,
+     "e": 27.787
+    },
+    {
+     "w": "te",
+     "s": 27.787,
+     "e": 27.961
+    },
+    {
+     "w": "desmayas.",
+     "s": 27.961,
+     "e": 28.439
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "AYUNO 5:2",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: ayuno cinco dos.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: ayuno 5:2.",
+   "start": 28.719,
+   "end": 33.16,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 28.719,
+     "e": 29.238
+    },
+    {
+     "w": "tu",
+     "s": 29.238,
+     "e": 29.427
+    },
+    {
+     "w": "ventana",
+     "s": 29.427,
+     "e": 29.947
+    },
+    {
+     "w": "en",
+     "s": 29.947,
+     "e": 30.136
+    },
+    {
+     "w": "el",
+     "s": 30.136,
+     "e": 30.326
+    },
+    {
+     "w": "link",
+     "s": 30.326,
+     "e": 30.515
+    },
+    {
+     "w": "de",
+     "s": 30.515,
+     "e": 30.705
+    },
+    {
+     "w": "mi",
+     "s": 30.705,
+     "e": 30.894
+    },
+    {
+     "w": "perfil.",
+     "s": 30.894,
+     "e": 31.248
+    },
+    {
+     "w": "Sígueme",
+     "s": 31.248,
+     "e": 31.767
+    },
+    {
+     "w": "para:",
+     "s": 31.767,
+     "e": 32.122
+    },
+    {
+     "w": "ayuno",
+     "s": 32.122,
+     "e": 32.641
+    },
+    {
+     "w": "5:2.",
+     "s": 32.641,
+     "e": 33.16
+    }
+   ]
+  }
+ ],
+ "total": 34.559875,
+ "scene3d": "cell"
+}

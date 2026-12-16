@@ -1,0 +1,81 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "molecule",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "SUEÑO · PANTALLAS",
+   "big": "1h",
+   "sub": "DE CELULAR EN LA CAMA",
+   "pause": 0.2,
+   "say": "Una hora de celular en la cama.",
+   "show": "1 hora de celular en la cama."
+  },
+  {
+   "vis": "nivel",
+   "label": "MELATONINA",
+   "from": 0.85,
+   "to": 0.55,
+   "say": "Su luz le dice al cerebro que es de día y puede frenar la melatonina, hormona de la noche.",
+   "show": "Su luz le dice al cerebro que es de día y puede frenar la melatonina, hormona de la noche."
+  },
+  {
+   "vis": "dato",
+   "label": "SUEÑO RETRASADO",
+   "value": "≈10",
+   "unit": "MIN",
+   "say": "En un estudio, leer horas en una tableta, varias noches, retrasó el sueño unos diez minutos.",
+   "show": "En un estudio, leer horas en una tableta, varias noches, retrasó el sueño unos 10 minutos."
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "LA LUZ",
+    "text": "Retrasa un poco"
+   },
+   "b": {
+    "title": "LO QUE VES",
+    "text": "Te mantiene alerta"
+   },
+   "say": "También pesa lo que ves: videos y noticias te mantienen alerta y roban horas.",
+   "show": "También pesa lo que ves: videos y noticias te mantienen alerta y roban horas."
+  },
+  {
+   "vis": "mito",
+   "text": "El modo noche lo soluciona",
+   "say": "Mito: el modo noche lo soluciona. Los estudios muestran poco beneficio.",
+   "show": "Mito: el modo noche lo soluciona. Los estudios muestran poco beneficio."
+  },
+  {
+   "vis": "lista",
+   "title": "ANTES DE DORMIR",
+   "items": [
+    "Celular fuera de la cama",
+    "Brillo bajo",
+    "30 min sin pantalla"
+   ],
+   "icon": "✓",
+   "color": "#8be39a",
+   "say": "Lo prudente: celular fuera de la cama, brillo bajo y treinta minutos sin pantalla.",
+   "show": "Lo prudente: celular fuera de la cama, brillo bajo y 30 minutos sin pantalla."
+  },
+  {
+   "vis": "sello",
+   "mark": "!",
+   "text": "CONSULTA",
+   "color": "#ffc46b",
+   "say": "Si duermes mal casi a diario por más de un mes, o roncas fuerte, consulta.",
+   "show": "Si duermes mal casi a diario por más de un mes, o roncas fuerte, consulta."
+  },
+  {
+   "vis": "cierre",
+   "next": "SUEÑO Y MEMORIA",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: sueño y memoria.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: sueño y memoria."
+  }
+ ],
+ "description": "1 hora de celular en la cama: ¿qué le hace a tu sueño? 👇\n\n→ La luz de la pantalla le dice a tu cerebro que aún es de día y puede frenar la melatonina, la hormona que anuncia la noche.\n→ En un estudio, leer varias horas en una tableta iluminada, varias noches seguidas, retrasó el sueño unos 10 minutos.\n⚠️ También pesa lo que ves: videos, noticias y mensajes te mantienen alerta y te roban horas de sueño.\n❌ Mito: \"el modo noche lo soluciona\". Los estudios muestran poco beneficio.\n→ Lo prudente: celular fuera de la cama, brillo bajo y unos 30 minutos sin pantalla antes de dormir.\n⚠️ Si duermes mal casi todas las noches por más de un mes, o roncas fuerte, consulta con tu médico.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿A qué hora sueltas el celular por la noche? Te leo en comentarios.\n\nPróximo video: SUEÑO Y MEMORIA\n\n#sueño #insomnio #celular #pantallas #melatonina #cerebro #salud #medicina #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "1 hora de celular en la cama: ¿qué le hace a tu sueño? 👇\n\n→ La luz de la pantalla le dice a tu cerebro que aún es de día y puede frenar la melatonina, la hormona que anuncia la noche.\n→ En un estudio, leer varias horas en una tableta iluminada, varias noches seguidas, retrasó el sueño unos 10 minutos.\n⚠️ También pesa lo que ves: videos, noticias y mensajes te mantienen alerta y te roban horas de sueño.\n❌ Mito: \"el modo noche lo soluciona\". Los estudios muestran poco beneficio.\n→ Lo prudente: celular fuera de la cama, brillo bajo y unos 30 minutos sin pantalla antes de dormir.\n⚠️ Si duermes mal casi todas las noches por más de un mes, o roncas fuerte, consulta con tu médico.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿A qué hora sueltas el celular por la noche? Te leo en comentarios.\n\nPróximo video: SUEÑO Y MEMORIA\n\n#sueño #insomnio #pantallas #salud #dosisdeciencia"
+}

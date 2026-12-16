@@ -1,0 +1,660 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "SUEÑO · PANTALLAS",
+   "big": "1h",
+   "sub": "DE CELULAR EN LA CAMA",
+   "pause": 0.2,
+   "say": "Una hora de celular en la cama.",
+   "show": "1 hora de celular en la cama.",
+   "start": 0.45,
+   "end": 2.287,
+   "words": [
+    {
+     "w": "1",
+     "s": 0.45,
+     "e": 0.753
+    },
+    {
+     "w": "hora",
+     "s": 0.753,
+     "e": 1.055
+    },
+    {
+     "w": "de",
+     "s": 1.055,
+     "e": 1.217
+    },
+    {
+     "w": "celular",
+     "s": 1.217,
+     "e": 1.661
+    },
+    {
+     "w": "en",
+     "s": 1.661,
+     "e": 1.823
+    },
+    {
+     "w": "la",
+     "s": 1.823,
+     "e": 1.985
+    },
+    {
+     "w": "cama.",
+     "s": 1.985,
+     "e": 2.287
+    }
+   ]
+  },
+  {
+   "vis": "nivel",
+   "label": "MELATONINA",
+   "from": 0.85,
+   "to": 0.55,
+   "say": "Su luz le dice al cerebro que es de día y puede frenar la melatonina, hormona de la noche.",
+   "show": "Su luz le dice al cerebro que es de día y puede frenar la melatonina, hormona de la noche.",
+   "start": 2.487,
+   "end": 7.312,
+   "words": [
+    {
+     "w": "Su",
+     "s": 2.487,
+     "e": 2.651
+    },
+    {
+     "w": "luz",
+     "s": 2.651,
+     "e": 2.815
+    },
+    {
+     "w": "le",
+     "s": 2.815,
+     "e": 2.979
+    },
+    {
+     "w": "dice",
+     "s": 2.979,
+     "e": 3.286
+    },
+    {
+     "w": "al",
+     "s": 3.286,
+     "e": 3.45
+    },
+    {
+     "w": "cerebro",
+     "s": 3.45,
+     "e": 3.899
+    },
+    {
+     "w": "que",
+     "s": 3.899,
+     "e": 4.062
+    },
+    {
+     "w": "es",
+     "s": 4.062,
+     "e": 4.226
+    },
+    {
+     "w": "de",
+     "s": 4.226,
+     "e": 4.39
+    },
+    {
+     "w": "día",
+     "s": 4.39,
+     "e": 4.554
+    },
+    {
+     "w": "y",
+     "s": 4.554,
+     "e": 4.718
+    },
+    {
+     "w": "puede",
+     "s": 4.718,
+     "e": 5.025
+    },
+    {
+     "w": "frenar",
+     "s": 5.025,
+     "e": 5.331
+    },
+    {
+     "w": "la",
+     "s": 5.331,
+     "e": 5.495
+    },
+    {
+     "w": "melatonina,",
+     "s": 5.495,
+     "e": 6.229
+    },
+    {
+     "w": "hormona",
+     "s": 6.229,
+     "e": 6.678
+    },
+    {
+     "w": "de",
+     "s": 6.678,
+     "e": 6.842
+    },
+    {
+     "w": "la",
+     "s": 6.842,
+     "e": 7.006
+    },
+    {
+     "w": "noche.",
+     "s": 7.006,
+     "e": 7.312
+    }
+   ]
+  },
+  {
+   "vis": "dato",
+   "label": "SUEÑO RETRASADO",
+   "value": "≈10",
+   "unit": "MIN",
+   "say": "En un estudio, leer horas en una tableta, varias noches, retrasó el sueño unos diez minutos.",
+   "show": "En un estudio, leer horas en una tableta, varias noches, retrasó el sueño unos 10 minutos.",
+   "start": 7.593,
+   "end": 12.652,
+   "words": [
+    {
+     "w": "En",
+     "s": 7.593,
+     "e": 7.762
+    },
+    {
+     "w": "un",
+     "s": 7.762,
+     "e": 7.931
+    },
+    {
+     "w": "estudio,",
+     "s": 7.931,
+     "e": 8.394
+    },
+    {
+     "w": "leer",
+     "s": 8.394,
+     "e": 8.563
+    },
+    {
+     "w": "horas",
+     "s": 8.563,
+     "e": 8.879
+    },
+    {
+     "w": "en",
+     "s": 8.879,
+     "e": 9.049
+    },
+    {
+     "w": "una",
+     "s": 9.049,
+     "e": 9.365
+    },
+    {
+     "w": "tableta,",
+     "s": 9.365,
+     "e": 9.828
+    },
+    {
+     "w": "varias",
+     "s": 9.828,
+     "e": 10.144
+    },
+    {
+     "w": "noches,",
+     "s": 10.144,
+     "e": 10.46
+    },
+    {
+     "w": "retrasó",
+     "s": 10.46,
+     "e": 10.924
+    },
+    {
+     "w": "el",
+     "s": 10.924,
+     "e": 11.093
+    },
+    {
+     "w": "sueño",
+     "s": 11.093,
+     "e": 11.409
+    },
+    {
+     "w": "unos",
+     "s": 11.409,
+     "e": 11.725
+    },
+    {
+     "w": "10",
+     "s": 11.725,
+     "e": 12.188
+    },
+    {
+     "w": "minutos.",
+     "s": 12.188,
+     "e": 12.652
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "LA LUZ",
+    "text": "Retrasa un poco"
+   },
+   "b": {
+    "title": "LO QUE VES",
+    "text": "Te mantiene alerta"
+   },
+   "say": "También pesa lo que ves: videos y noticias te mantienen alerta y roban horas.",
+   "show": "También pesa lo que ves: videos y noticias te mantienen alerta y roban horas.",
+   "start": 12.932,
+   "end": 17.263,
+   "words": [
+    {
+     "w": "También",
+     "s": 12.932,
+     "e": 13.275
+    },
+    {
+     "w": "pesa",
+     "s": 13.275,
+     "e": 13.619
+    },
+    {
+     "w": "lo",
+     "s": 13.619,
+     "e": 13.803
+    },
+    {
+     "w": "que",
+     "s": 13.803,
+     "e": 13.986
+    },
+    {
+     "w": "ves:",
+     "s": 13.986,
+     "e": 14.17
+    },
+    {
+     "w": "videos",
+     "s": 14.17,
+     "e": 14.514
+    },
+    {
+     "w": "y",
+     "s": 14.514,
+     "e": 14.698
+    },
+    {
+     "w": "noticias",
+     "s": 14.698,
+     "e": 15.201
+    },
+    {
+     "w": "te",
+     "s": 15.201,
+     "e": 15.385
+    },
+    {
+     "w": "mantienen",
+     "s": 15.385,
+     "e": 15.888
+    },
+    {
+     "w": "alerta",
+     "s": 15.888,
+     "e": 16.392
+    },
+    {
+     "w": "y",
+     "s": 16.392,
+     "e": 16.575
+    },
+    {
+     "w": "roban",
+     "s": 16.575,
+     "e": 16.919
+    },
+    {
+     "w": "horas.",
+     "s": 16.919,
+     "e": 17.263
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "El modo noche lo soluciona",
+   "say": "Mito: el modo noche lo soluciona. Los estudios muestran poco beneficio.",
+   "show": "Mito: el modo noche lo soluciona. Los estudios muestran poco beneficio.",
+   "start": 17.543,
+   "end": 21.643,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 17.543,
+     "e": 17.886
+    },
+    {
+     "w": "el",
+     "s": 17.886,
+     "e": 18.07
+    },
+    {
+     "w": "modo",
+     "s": 18.07,
+     "e": 18.414
+    },
+    {
+     "w": "noche",
+     "s": 18.414,
+     "e": 18.757
+    },
+    {
+     "w": "lo",
+     "s": 18.757,
+     "e": 18.941
+    },
+    {
+     "w": "soluciona.",
+     "s": 18.941,
+     "e": 19.605
+    },
+    {
+     "w": "Los",
+     "s": 19.605,
+     "e": 19.788
+    },
+    {
+     "w": "estudios",
+     "s": 19.788,
+     "e": 20.292
+    },
+    {
+     "w": "muestran",
+     "s": 20.292,
+     "e": 20.636
+    },
+    {
+     "w": "poco",
+     "s": 20.636,
+     "e": 20.979
+    },
+    {
+     "w": "beneficio.",
+     "s": 20.979,
+     "e": 21.643
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "ANTES DE DORMIR",
+   "items": [
+    "Celular fuera de la cama",
+    "Brillo bajo",
+    "30 min sin pantalla"
+   ],
+   "icon": "✓",
+   "color": "#8be39a",
+   "say": "Lo prudente: celular fuera de la cama, brillo bajo y treinta minutos sin pantalla.",
+   "show": "Lo prudente: celular fuera de la cama, brillo bajo y 30 minutos sin pantalla.",
+   "start": 21.923,
+   "end": 26.428,
+   "words": [
+    {
+     "w": "Lo",
+     "s": 21.923,
+     "e": 22.095
+    },
+    {
+     "w": "prudente:",
+     "s": 22.095,
+     "e": 22.566
+    },
+    {
+     "w": "celular",
+     "s": 22.566,
+     "e": 23.038
+    },
+    {
+     "w": "fuera",
+     "s": 23.038,
+     "e": 23.36
+    },
+    {
+     "w": "de",
+     "s": 23.36,
+     "e": 23.532
+    },
+    {
+     "w": "la",
+     "s": 23.532,
+     "e": 23.704
+    },
+    {
+     "w": "cama,",
+     "s": 23.704,
+     "e": 24.026
+    },
+    {
+     "w": "brillo",
+     "s": 24.026,
+     "e": 24.347
+    },
+    {
+     "w": "bajo",
+     "s": 24.347,
+     "e": 24.669
+    },
+    {
+     "w": "y",
+     "s": 24.669,
+     "e": 24.841
+    },
+    {
+     "w": "30",
+     "s": 24.841,
+     "e": 25.313
+    },
+    {
+     "w": "minutos",
+     "s": 25.313,
+     "e": 25.784
+    },
+    {
+     "w": "sin",
+     "s": 25.784,
+     "e": 25.957
+    },
+    {
+     "w": "pantalla.",
+     "s": 25.957,
+     "e": 26.428
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "!",
+   "text": "CONSULTA",
+   "color": "#ffc46b",
+   "say": "Si duermes mal casi a diario por más de un mes, o roncas fuerte, consulta.",
+   "show": "Si duermes mal casi a diario por más de un mes, o roncas fuerte, consulta.",
+   "start": 26.708,
+   "end": 30.721,
+   "words": [
+    {
+     "w": "Si",
+     "s": 26.708,
+     "e": 26.898
+    },
+    {
+     "w": "duermes",
+     "s": 26.898,
+     "e": 27.254
+    },
+    {
+     "w": "mal",
+     "s": 27.254,
+     "e": 27.445
+    },
+    {
+     "w": "casi",
+     "s": 27.445,
+     "e": 27.8
+    },
+    {
+     "w": "a",
+     "s": 27.8,
+     "e": 27.991
+    },
+    {
+     "w": "diario",
+     "s": 27.991,
+     "e": 28.346
+    },
+    {
+     "w": "por",
+     "s": 28.346,
+     "e": 28.537
+    },
+    {
+     "w": "más",
+     "s": 28.537,
+     "e": 28.727
+    },
+    {
+     "w": "de",
+     "s": 28.727,
+     "e": 28.917
+    },
+    {
+     "w": "un",
+     "s": 28.917,
+     "e": 29.108
+    },
+    {
+     "w": "mes,",
+     "s": 29.108,
+     "e": 29.298
+    },
+    {
+     "w": "o",
+     "s": 29.298,
+     "e": 29.488
+    },
+    {
+     "w": "roncas",
+     "s": 29.488,
+     "e": 29.844
+    },
+    {
+     "w": "fuerte,",
+     "s": 29.844,
+     "e": 30.2
+    },
+    {
+     "w": "consulta.",
+     "s": 30.2,
+     "e": 30.721
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "SUEÑO Y MEMORIA",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: sueño y memoria.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: sueño y memoria.",
+   "start": 31.001,
+   "end": 35.292,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 31.001,
+     "e": 31.5
+    },
+    {
+     "w": "tu",
+     "s": 31.5,
+     "e": 31.682
+    },
+    {
+     "w": "ventana",
+     "s": 31.682,
+     "e": 32.181
+    },
+    {
+     "w": "en",
+     "s": 32.181,
+     "e": 32.363
+    },
+    {
+     "w": "el",
+     "s": 32.363,
+     "e": 32.545
+    },
+    {
+     "w": "link",
+     "s": 32.545,
+     "e": 32.727
+    },
+    {
+     "w": "de",
+     "s": 32.727,
+     "e": 32.909
+    },
+    {
+     "w": "mi",
+     "s": 32.909,
+     "e": 33.091
+    },
+    {
+     "w": "perfil.",
+     "s": 33.091,
+     "e": 33.432
+    },
+    {
+     "w": "Sígueme",
+     "s": 33.432,
+     "e": 33.93
+    },
+    {
+     "w": "para:",
+     "s": 33.93,
+     "e": 34.271
+    },
+    {
+     "w": "sueño",
+     "s": 34.271,
+     "e": 34.611
+    },
+    {
+     "w": "y",
+     "s": 34.611,
+     "e": 34.793
+    },
+    {
+     "w": "memoria.",
+     "s": 34.793,
+     "e": 35.292
+    }
+   ]
+  }
+ ],
+ "total": 36.69179166666667,
+ "scene3d": "molecule"
+}

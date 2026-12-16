@@ -1,0 +1,81 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO · PRESIÓN",
+   "big": "16h",
+   "sub": "¿Y TU PRESIÓN?",
+   "pause": 0.2,
+   "say": "Dieciséis horas sin comer. ¿Y tu presión?",
+   "show": "16 horas sin comer. ¿Y tu presión?"
+  },
+  {
+   "vis": "barras",
+   "label": "PRESIÓN ARTERIAL",
+   "from": 0.7,
+   "to": 0.6,
+   "color": "#7fd6ff",
+   "say": "En varios estudios, la presión bajó un poco, sobre todo en quienes bajaron de peso.",
+   "show": "En varios estudios, la presión bajó un poco, sobre todo en quienes bajaron de peso."
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "AYUNAR",
+    "text": "Baja un poco"
+   },
+   "b": {
+    "title": "COMER MENOS",
+    "text": "Baja parecido"
+   },
+   "say": "Pero bajó parecido a simplemente comer menos.",
+   "show": "Pero bajó parecido a simplemente comer menos."
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "grey": true,
+   "say": "¿El ayuno la baja por sí solo, sin bajar de peso? Zona gris.",
+   "show": "¿El ayuno la baja por sí solo, sin bajar de peso? Zona gris."
+  },
+  {
+   "vis": "mito",
+   "text": "El ayuno reemplaza tus pastillas",
+   "say": "Mito: el ayuno reemplaza tus pastillas de la presión. No las suspendas por tu cuenta.",
+   "show": "Mito: el ayuno reemplaza tus pastillas de la presión. No las suspendas por tu cuenta."
+  },
+  {
+   "vis": "texto",
+   "label": "CON PASTILLAS: AVISA",
+   "say": "Si las tomas, avisa a tu médico antes de ayunar: quizá haya que ajustar la dosis.",
+   "show": "Si las tomas, avisa a tu médico antes de ayunar: quizá haya que ajustar la dosis."
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA SI",
+   "items": [
+    "Mareo al pararte",
+    "Mucha debilidad",
+    "Desmayo"
+   ],
+   "icon": "!",
+   "color": "#ffc46b",
+   "say": "Y consulta si te mareas al ponerte de pie, sientes mucha debilidad o te desmayas.",
+   "show": "Y consulta si te mareas al ponerte de pie, sientes mucha debilidad o te desmayas."
+  },
+  {
+   "vis": "cierre",
+   "next": "AYUNO 5:2",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: ayuno cinco dos.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: ayuno 5:2."
+  }
+ ],
+ "description": "¿Ayunar baja la presión? 16 horas sin comer y esto dicen los estudios 👇\n\n→ En varios estudios de ayuno con horario, la presión arterial bajó un poco, sobre todo en quienes bajaron de peso.\n→ Pero bajó parecido a simplemente comer menos calorías.\n⚠️ ¿El ayuno baja la presión por sí solo, sin bajar de peso? Zona gris: la evidencia es mixta.\n❌ Mito: \"el ayuno reemplaza tus pastillas de la presión\". No las suspendas ni cambies la dosis por tu cuenta.\n⚠️ Si tomas medicamentos para la presión (o diuréticos), habla con tu médico antes de ayunar: quizá haya que ajustar la dosis.\n⚠️ Consulta si te mareas al ponerte de pie, sientes mucha debilidad o te desmayas.\n⚠️ Con diabetes en tratamiento, embarazo o lactancia, o un trastorno alimentario: no ayunes sin tu médico.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Tomas algo para la presión y has probado ayunar? ¿Tu médico lo sabe? Te leo en comentarios.\n\nPróximo video: AYUNO 5:2\n\n#ayunointermitente #ayuno #presionarterial #hipertension #metabolismo #salud #medicina #bienestar #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "¿Ayunar baja la presión? 16 horas sin comer y esto dicen los estudios 👇\n\n→ En varios estudios de ayuno con horario, la presión arterial bajó un poco, sobre todo en quienes bajaron de peso.\n→ Pero bajó parecido a simplemente comer menos calorías.\n⚠️ ¿El ayuno baja la presión por sí solo, sin bajar de peso? Zona gris: la evidencia es mixta.\n❌ Mito: \"el ayuno reemplaza tus pastillas de la presión\". No las suspendas ni cambies la dosis por tu cuenta.\n⚠️ Si tomas medicamentos para la presión (o diuréticos), habla con tu médico antes de ayunar: quizá haya que ajustar la dosis.\n⚠️ Consulta si te mareas al ponerte de pie, sientes mucha debilidad o te desmayas.\n⚠️ Con diabetes en tratamiento, embarazo o lactancia, o un trastorno alimentario: no ayunes sin tu médico.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Tomas algo para la presión y has probado ayunar? ¿Tu médico lo sabe? Te leo en comentarios.\n\nPróximo video: AYUNO 5:2\n\n#ayunointermitente #ayuno #presionarterial #salud #dosisdeciencia"
+}
