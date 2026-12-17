@@ -1,0 +1,667 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "EJERCICIO Y MÚSCULO",
+   "big": "5",
+   "sub": "VECES DE LA SILLA. ¿PUEDES?",
+   "pause": 0.2,
+   "say": "¿Te levantas cinco veces de la silla?",
+   "show": "¿Te levantas 5 veces de la silla?",
+   "start": 0.45,
+   "end": 2.593,
+   "words": [
+    {
+     "w": "¿Te",
+     "s": 0.45,
+     "e": 0.639
+    },
+    {
+     "w": "levantas",
+     "s": 0.639,
+     "e": 1.156
+    },
+    {
+     "w": "5",
+     "s": 1.156,
+     "e": 1.509
+    },
+    {
+     "w": "veces",
+     "s": 1.509,
+     "e": 1.862
+    },
+    {
+     "w": "de",
+     "s": 1.862,
+     "e": 2.051
+    },
+    {
+     "w": "la",
+     "s": 2.051,
+     "e": 2.24
+    },
+    {
+     "w": "silla?",
+     "s": 2.24,
+     "e": 2.593
+    }
+   ]
+  },
+  {
+   "vis": "dato",
+   "label": "SIN USAR LOS BRAZOS",
+   "value": "15",
+   "unit": "SEGUNDOS O MÁS",
+   "say": "Sin usar los brazos. Más de quince segundos es señal de poca fuerza.",
+   "show": "Sin usar los brazos. Más de 15 segundos es señal de poca fuerza.",
+   "start": 2.793,
+   "end": 6.657,
+   "words": [
+    {
+     "w": "Sin",
+     "s": 2.793,
+     "e": 2.978
+    },
+    {
+     "w": "usar",
+     "s": 2.978,
+     "e": 3.325
+    },
+    {
+     "w": "los",
+     "s": 3.325,
+     "e": 3.511
+    },
+    {
+     "w": "brazos.",
+     "s": 3.511,
+     "e": 3.858
+    },
+    {
+     "w": "Más",
+     "s": 3.858,
+     "e": 4.043
+    },
+    {
+     "w": "de",
+     "s": 4.043,
+     "e": 4.229
+    },
+    {
+     "w": "15",
+     "s": 4.229,
+     "e": 4.737
+    },
+    {
+     "w": "segundos",
+     "s": 4.737,
+     "e": 5.245
+    },
+    {
+     "w": "es",
+     "s": 5.245,
+     "e": 5.431
+    },
+    {
+     "w": "señal",
+     "s": 5.431,
+     "e": 5.777
+    },
+    {
+     "w": "de",
+     "s": 5.777,
+     "e": 5.963
+    },
+    {
+     "w": "poca",
+     "s": 5.963,
+     "e": 6.31
+    },
+    {
+     "w": "fuerza.",
+     "s": 6.31,
+     "e": 6.657
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "SARCOPENIA",
+   "say": "Sarcopenia es perder músculo y fuerza con la edad.",
+   "show": "Sarcopenia es perder músculo y fuerza con la edad.",
+   "start": 6.937,
+   "end": 9.885,
+   "words": [
+    {
+     "w": "Sarcopenia",
+     "s": 6.937,
+     "e": 7.603
+    },
+    {
+     "w": "es",
+     "s": 7.603,
+     "e": 7.788
+    },
+    {
+     "w": "perder",
+     "s": 7.788,
+     "e": 8.134
+    },
+    {
+     "w": "músculo",
+     "s": 8.134,
+     "e": 8.64
+    },
+    {
+     "w": "y",
+     "s": 8.64,
+     "e": 8.824
+    },
+    {
+     "w": "fuerza",
+     "s": 8.824,
+     "e": 9.17
+    },
+    {
+     "w": "con",
+     "s": 9.17,
+     "e": 9.355
+    },
+    {
+     "w": "la",
+     "s": 9.355,
+     "e": 9.539
+    },
+    {
+     "w": "edad.",
+     "s": 9.539,
+     "e": 9.885
+    }
+   ]
+  },
+  {
+   "vis": "barras",
+   "label": "MÚSCULO CON LA EDAD",
+   "from": 0.8,
+   "to": 0.45,
+   "color": "#ff8a6b",
+   "say": "Empieza lenta en la adultez y se acelera después de los sesenta.",
+   "show": "Empieza lenta en la adultez y se acelera después de los 60.",
+   "start": 10.165,
+   "end": 13.603,
+   "words": [
+    {
+     "w": "Empieza",
+     "s": 10.165,
+     "e": 10.602
+    },
+    {
+     "w": "lenta",
+     "s": 10.602,
+     "e": 10.9
+    },
+    {
+     "w": "en",
+     "s": 10.9,
+     "e": 11.059
+    },
+    {
+     "w": "la",
+     "s": 11.059,
+     "e": 11.219
+    },
+    {
+     "w": "adultez",
+     "s": 11.219,
+     "e": 11.655
+    },
+    {
+     "w": "y",
+     "s": 11.655,
+     "e": 11.815
+    },
+    {
+     "w": "se",
+     "s": 11.815,
+     "e": 11.974
+    },
+    {
+     "w": "acelera",
+     "s": 11.974,
+     "e": 12.55
+    },
+    {
+     "w": "después",
+     "s": 12.55,
+     "e": 12.848
+    },
+    {
+     "w": "de",
+     "s": 12.848,
+     "e": 13.007
+    },
+    {
+     "w": "los",
+     "s": 13.007,
+     "e": 13.167
+    },
+    {
+     "w": "60.",
+     "s": 13.167,
+     "e": 13.603
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "MÁS RIESGO DE",
+   "items": [
+    "Caídas",
+    "Fracturas",
+    "Perder independencia"
+   ],
+   "icon": "↑",
+   "color": "#ff8a6b",
+   "say": "Y sube el riesgo de caídas, fracturas y de perder independencia.",
+   "show": "Y sube el riesgo de caídas, fracturas y de perder independencia.",
+   "start": 13.883,
+   "end": 17.343,
+   "words": [
+    {
+     "w": "Y",
+     "s": 13.883,
+     "e": 14.059
+    },
+    {
+     "w": "sube",
+     "s": 14.059,
+     "e": 14.388
+    },
+    {
+     "w": "el",
+     "s": 14.388,
+     "e": 14.563
+    },
+    {
+     "w": "riesgo",
+     "s": 14.563,
+     "e": 14.892
+    },
+    {
+     "w": "de",
+     "s": 14.892,
+     "e": 15.067
+    },
+    {
+     "w": "caídas,",
+     "s": 15.067,
+     "e": 15.396
+    },
+    {
+     "w": "fracturas",
+     "s": 15.396,
+     "e": 15.877
+    },
+    {
+     "w": "y",
+     "s": 15.877,
+     "e": 16.053
+    },
+    {
+     "w": "de",
+     "s": 16.053,
+     "e": 16.228
+    },
+    {
+     "w": "perder",
+     "s": 16.228,
+     "e": 16.557
+    },
+    {
+     "w": "independencia.",
+     "s": 16.557,
+     "e": 17.343
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "Es la edad, no hay nada que hacer",
+   "say": "Mito: es la edad y no hay nada que hacer. Entrenar fuerza ayuda incluso pasados los ochenta.",
+   "show": "Mito: es la edad y no hay nada que hacer. Entrenar fuerza ayuda incluso pasados los 80.",
+   "start": 17.623,
+   "end": 22.784,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 17.623,
+     "e": 17.945
+    },
+    {
+     "w": "es",
+     "s": 17.945,
+     "e": 18.116
+    },
+    {
+     "w": "la",
+     "s": 18.116,
+     "e": 18.288
+    },
+    {
+     "w": "edad",
+     "s": 18.288,
+     "e": 18.609
+    },
+    {
+     "w": "y",
+     "s": 18.609,
+     "e": 18.781
+    },
+    {
+     "w": "no",
+     "s": 18.781,
+     "e": 18.953
+    },
+    {
+     "w": "hay",
+     "s": 18.953,
+     "e": 19.125
+    },
+    {
+     "w": "nada",
+     "s": 19.125,
+     "e": 19.446
+    },
+    {
+     "w": "que",
+     "s": 19.446,
+     "e": 19.617
+    },
+    {
+     "w": "hacer.",
+     "s": 19.617,
+     "e": 19.939
+    },
+    {
+     "w": "Entrenar",
+     "s": 19.939,
+     "e": 20.409
+    },
+    {
+     "w": "fuerza",
+     "s": 20.409,
+     "e": 20.73
+    },
+    {
+     "w": "ayuda",
+     "s": 20.73,
+     "e": 21.201
+    },
+    {
+     "w": "incluso",
+     "s": 21.201,
+     "e": 21.671
+    },
+    {
+     "w": "pasados",
+     "s": 21.671,
+     "e": 22.142
+    },
+    {
+     "w": "los",
+     "s": 22.142,
+     "e": 22.313
+    },
+    {
+     "w": "80.",
+     "s": 22.313,
+     "e": 22.784
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "FUERZA",
+    "text": "2 días/semana"
+   },
+   "b": {
+    "title": "PROTEÍNA",
+    "text": "En cada comida"
+   },
+   "say": "Lo que más ayuda: fuerza dos días por semana y proteína en cada comida.",
+   "show": "Lo que más ayuda: fuerza 2 días por semana y proteína en cada comida.",
+   "start": 23.064,
+   "end": 27.227,
+   "words": [
+    {
+     "w": "Lo",
+     "s": 23.064,
+     "e": 23.241
+    },
+    {
+     "w": "que",
+     "s": 23.241,
+     "e": 23.417
+    },
+    {
+     "w": "más",
+     "s": 23.417,
+     "e": 23.594
+    },
+    {
+     "w": "ayuda:",
+     "s": 23.594,
+     "e": 24.078
+    },
+    {
+     "w": "fuerza",
+     "s": 24.078,
+     "e": 24.408
+    },
+    {
+     "w": "2",
+     "s": 24.408,
+     "e": 24.739
+    },
+    {
+     "w": "días",
+     "s": 24.739,
+     "e": 24.915
+    },
+    {
+     "w": "por",
+     "s": 24.915,
+     "e": 25.092
+    },
+    {
+     "w": "semana",
+     "s": 25.092,
+     "e": 25.576
+    },
+    {
+     "w": "y",
+     "s": 25.576,
+     "e": 25.753
+    },
+    {
+     "w": "proteína",
+     "s": 25.753,
+     "e": 26.237
+    },
+    {
+     "w": "en",
+     "s": 26.237,
+     "e": 26.413
+    },
+    {
+     "w": "cada",
+     "s": 26.413,
+     "e": 26.744
+    },
+    {
+     "w": "comida.",
+     "s": 26.744,
+     "e": 27.227
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "grey": true,
+   "say": "¿Cuánta proteína exacta? Zona gris. Con problemas de riñón, consulta.",
+   "show": "¿Cuánta proteína exacta? Zona gris. Con problemas de riñón, consulta.",
+   "start": 27.508,
+   "end": 31.348,
+   "words": [
+    {
+     "w": "¿Cuánta",
+     "s": 27.508,
+     "e": 27.874
+    },
+    {
+     "w": "proteína",
+     "s": 27.874,
+     "e": 28.412
+    },
+    {
+     "w": "exacta?",
+     "s": 28.412,
+     "e": 28.95
+    },
+    {
+     "w": "Zona",
+     "s": 28.95,
+     "e": 29.317
+    },
+    {
+     "w": "gris.",
+     "s": 29.317,
+     "e": 29.513
+    },
+    {
+     "w": "Con",
+     "s": 29.513,
+     "e": 29.709
+    },
+    {
+     "w": "problemas",
+     "s": 29.709,
+     "e": 30.247
+    },
+    {
+     "w": "de",
+     "s": 30.247,
+     "e": 30.443
+    },
+    {
+     "w": "riñón,",
+     "s": 30.443,
+     "e": 30.81
+    },
+    {
+     "w": "consulta.",
+     "s": 30.81,
+     "e": 31.348
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "PROTEÍNA POR COMIDA",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para: proteína por comida.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para: proteína por comida.",
+   "start": 31.628,
+   "end": 36.539,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 31.628,
+     "e": 32.105
+    },
+    {
+     "w": "tu",
+     "s": 32.105,
+     "e": 32.28
+    },
+    {
+     "w": "ventana",
+     "s": 32.28,
+     "e": 32.757
+    },
+    {
+     "w": "de",
+     "s": 32.757,
+     "e": 32.931
+    },
+    {
+     "w": "ayuno",
+     "s": 32.931,
+     "e": 33.409
+    },
+    {
+     "w": "en",
+     "s": 33.409,
+     "e": 33.583
+    },
+    {
+     "w": "el",
+     "s": 33.583,
+     "e": 33.757
+    },
+    {
+     "w": "link",
+     "s": 33.757,
+     "e": 33.932
+    },
+    {
+     "w": "de",
+     "s": 33.932,
+     "e": 34.106
+    },
+    {
+     "w": "mi",
+     "s": 34.106,
+     "e": 34.28
+    },
+    {
+     "w": "perfil.",
+     "s": 34.28,
+     "e": 34.606
+    },
+    {
+     "w": "Sígueme",
+     "s": 34.606,
+     "e": 35.084
+    },
+    {
+     "w": "para:",
+     "s": 35.084,
+     "e": 35.409
+    },
+    {
+     "w": "proteína",
+     "s": 35.409,
+     "e": 35.887
+    },
+    {
+     "w": "por",
+     "s": 35.887,
+     "e": 36.061
+    },
+    {
+     "w": "comida.",
+     "s": 36.061,
+     "e": 36.539
+    }
+   ]
+  }
+ ],
+ "total": 37.938625,
+ "scene3d": "cell"
+}

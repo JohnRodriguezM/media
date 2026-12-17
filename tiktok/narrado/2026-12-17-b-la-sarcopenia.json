@@ -1,0 +1,89 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "EJERCICIO Y MÚSCULO",
+   "big": "5",
+   "sub": "VECES DE LA SILLA. ¿PUEDES?",
+   "pause": 0.2,
+   "say": "¿Te levantas cinco veces de la silla?",
+   "show": "¿Te levantas 5 veces de la silla?"
+  },
+  {
+   "vis": "dato",
+   "label": "SIN USAR LOS BRAZOS",
+   "value": "15",
+   "unit": "SEGUNDOS O MÁS",
+   "say": "Sin usar los brazos. Más de quince segundos es señal de poca fuerza.",
+   "show": "Sin usar los brazos. Más de 15 segundos es señal de poca fuerza."
+  },
+  {
+   "vis": "texto",
+   "label": "SARCOPENIA",
+   "say": "Sarcopenia es perder músculo y fuerza con la edad.",
+   "show": "Sarcopenia es perder músculo y fuerza con la edad."
+  },
+  {
+   "vis": "barras",
+   "label": "MÚSCULO CON LA EDAD",
+   "from": 0.8,
+   "to": 0.45,
+   "color": "#ff8a6b",
+   "say": "Empieza lenta en la adultez y se acelera después de los sesenta.",
+   "show": "Empieza lenta en la adultez y se acelera después de los 60."
+  },
+  {
+   "vis": "lista",
+   "title": "MÁS RIESGO DE",
+   "items": [
+    "Caídas",
+    "Fracturas",
+    "Perder independencia"
+   ],
+   "icon": "↑",
+   "color": "#ff8a6b",
+   "say": "Y sube el riesgo de caídas, fracturas y de perder independencia.",
+   "show": "Y sube el riesgo de caídas, fracturas y de perder independencia."
+  },
+  {
+   "vis": "mito",
+   "text": "Es la edad, no hay nada que hacer",
+   "say": "Mito: es la edad y no hay nada que hacer. Entrenar fuerza ayuda incluso pasados los ochenta.",
+   "show": "Mito: es la edad y no hay nada que hacer. Entrenar fuerza ayuda incluso pasados los 80."
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "FUERZA",
+    "text": "2 días/semana"
+   },
+   "b": {
+    "title": "PROTEÍNA",
+    "text": "En cada comida"
+   },
+   "say": "Lo que más ayuda: fuerza dos días por semana y proteína en cada comida.",
+   "show": "Lo que más ayuda: fuerza 2 días por semana y proteína en cada comida."
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "grey": true,
+   "say": "¿Cuánta proteína exacta? Zona gris. Con problemas de riñón, consulta.",
+   "show": "¿Cuánta proteína exacta? Zona gris. Con problemas de riñón, consulta."
+  },
+  {
+   "vis": "cierre",
+   "next": "PROTEÍNA POR COMIDA",
+   "pause": 0.6,
+   "say": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para: proteína por comida.",
+   "show": "Calcula tu ventana de ayuno en el link de mi perfil. Sígueme para: proteína por comida."
+  }
+ ],
+ "description": "¿Te levantas 5 veces de la silla sin usar los brazos? Haz la prueba 👇\n\n→ Si tardas más de 15 segundos en levantarte 5 veces, es una señal de poca fuerza en las piernas.\n→ Sarcopenia: perder músculo y fuerza con la edad. Empieza lenta en la adultez y se acelera después de los 60.\n→ Aumenta el riesgo de caídas, fracturas y de perder independencia.\n❌ Mito: \"es la edad y no hay nada que hacer\". Entrenar fuerza ayuda incluso pasados los 80.\n→ Lo que más ayuda: fuerza 2 días por semana y proteína en cada comida.\n⚠️ ¿Cuánta proteína exacta? Se debate: zona gris. Con enfermedad renal, pregúntale a tu médico antes de aumentarla.\n⚠️ Consulta si te caes seguido, bajas de peso sin buscarlo o te cuesta cada vez más levantarte.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Cuántos segundos te tomó la prueba de la silla? Te leo en comentarios.\n\nPróximo video: PROTEÍNA POR COMIDA\n\n#sarcopenia #musculo #fuerza #envejecimiento #ejercicio #salud #medicina #mayoresde60 #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "¿Te levantas 5 veces de la silla sin usar los brazos? Haz la prueba 👇\n\n→ Si tardas más de 15 segundos en levantarte 5 veces, es una señal de poca fuerza en las piernas.\n→ Sarcopenia: perder músculo y fuerza con la edad. Empieza lenta en la adultez y se acelera después de los 60.\n→ Aumenta el riesgo de caídas, fracturas y de perder independencia.\n❌ Mito: \"es la edad y no hay nada que hacer\". Entrenar fuerza ayuda incluso pasados los 80.\n→ Lo que más ayuda: fuerza 2 días por semana y proteína en cada comida.\n⚠️ ¿Cuánta proteína exacta? Se debate: zona gris. Con enfermedad renal, pregúntale a tu médico antes de aumentarla.\n⚠️ Consulta si te caes seguido, bajas de peso sin buscarlo o te cuesta cada vez más levantarte.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Cuántos segundos te tomó la prueba de la silla? Te leo en comentarios.\n\nPróximo video: PROTEÍNA POR COMIDA\n\n#sarcopenia #musculo #fuerza #salud #dosisdeciencia"
+}

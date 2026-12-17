@@ -1,0 +1,88 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO 5:2",
+   "big": "5:2",
+   "sub": "¿QUÉ ES EXACTAMENTE?",
+   "pause": 0.2,
+   "say": "Cinco días comes, dos casi no.",
+   "show": "5 días comes, 2 casi no."
+  },
+  {
+   "vis": "texto",
+   "label": "2 DÍAS NO SEGUIDOS",
+   "say": "Dos días por semana, no seguidos, comes muy poco.",
+   "show": "2 días por semana, no seguidos, comes muy poco."
+  },
+  {
+   "vis": "dato",
+   "label": "LOS DÍAS BAJOS",
+   "value": "500-600",
+   "unit": "CALORÍAS",
+   "say": "En los estudios, esos días se comen unas quinientas a seiscientas calorías.",
+   "show": "En los estudios, esos días se comen unas 500 a 600 calorías."
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "5:2",
+    "text": "Baja de peso"
+   },
+   "b": {
+    "title": "COMER MENOS",
+    "text": "Baja parecido"
+   },
+   "say": "¿Funciona? Se bajó de peso parecido a comer un poco menos todos los días.",
+   "show": "¿Funciona? Se bajó de peso parecido a comer un poco menos todos los días."
+  },
+  {
+   "vis": "nivel",
+   "label": "DÍA BAJO",
+   "from": 0.9,
+   "to": 0.3,
+   "say": "Esos días es común sentir hambre, dolor de cabeza o irritabilidad.",
+   "show": "Esos días es común sentir hambre, dolor de cabeza o irritabilidad."
+  },
+  {
+   "vis": "mito",
+   "text": "Los otros 5 días, lo que quieras",
+   "say": "Mito: los otros cinco días puedes comer lo que quieras. Comer de más borra lo logrado.",
+   "show": "Mito: los otros 5 días puedes comer lo que quieras. Comer de más borra lo logrado."
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "grey": true,
+   "say": "¿Beneficios más allá del peso? Pocos estudios largos. Zona gris.",
+   "show": "¿Beneficios más allá del peso? Pocos estudios largos. Zona gris."
+  },
+  {
+   "vis": "lista",
+   "title": "ANTES, TU MÉDICO",
+   "items": [
+    "Diabetes con medicamentos",
+    "Embarazo o lactancia",
+    "Trastorno alimentario"
+   ],
+   "icon": "!",
+   "color": "#ffc46b",
+   "say": "Con diabetes con medicamentos, embarazo o un trastorno alimentario, no lo hagas sin tu médico.",
+   "show": "Con diabetes con medicamentos, embarazo o un trastorno alimentario, no lo hagas sin tu médico."
+  },
+  {
+   "vis": "cierre",
+   "next": "FIN DE SEMANA",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: ayuno en fin de semana.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: ayuno en fin de semana."
+  }
+ ],
+ "description": "¿Qué es el ayuno 5:2? 5 días comes normal, 2 casi no 👇\n\n→ Ayuno 5:2: 2 días por semana, no seguidos, se come muy poco; los otros 5, normal.\n→ En los estudios, esos días bajos se comen unas 500-600 calorías.\n→ ¿Funciona? Se bajó de peso parecido a comer un poco menos todos los días.\n⚠️ En los días bajos es común sentir hambre, dolor de cabeza o irritabilidad.\n❌ Mito: \"los otros 5 días puedes comer lo que quieras\". Comer de más esos días borra lo logrado.\n⚠️ ¿Beneficios más allá de bajar de peso? Pocos estudios a largo plazo: zona gris.\n⚠️ Con diabetes en tratamiento, embarazo o lactancia, bajo peso o un trastorno alimentario: no lo hagas sin tu médico. Si tomas medicamentos, avísale antes.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Probarías 2 días bajos a la semana o prefieres una ventana diaria? Te leo en comentarios.\n\nPróximo video: AYUNO EN FIN DE SEMANA\n\n#ayunointermitente #ayuno52 #ayuno #perderpeso #metabolismo #salud #medicina #bienestar #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "¿Qué es el ayuno 5:2? 5 días comes normal, 2 casi no 👇\n\n→ Ayuno 5:2: 2 días por semana, no seguidos, se come muy poco; los otros 5, normal.\n→ En los estudios, esos días bajos se comen unas 500-600 calorías.\n→ ¿Funciona? Se bajó de peso parecido a comer un poco menos todos los días.\n⚠️ En los días bajos es común sentir hambre, dolor de cabeza o irritabilidad.\n❌ Mito: \"los otros 5 días puedes comer lo que quieras\". Comer de más esos días borra lo logrado.\n⚠️ ¿Beneficios más allá de bajar de peso? Pocos estudios a largo plazo: zona gris.\n⚠️ Con diabetes en tratamiento, embarazo o lactancia, bajo peso o un trastorno alimentario: no lo hagas sin tu médico. Si tomas medicamentos, avísale antes.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Probarías 2 días bajos a la semana o prefieres una ventana diaria? Te leo en comentarios.\n\nPróximo video: AYUNO EN FIN DE SEMANA\n\n#ayunointermitente #ayuno52 #perderpeso #salud #dosisdeciencia"
+}

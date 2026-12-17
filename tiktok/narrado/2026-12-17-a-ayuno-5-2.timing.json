@@ -1,0 +1,666 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO 5:2",
+   "big": "5:2",
+   "sub": "¿QUÉ ES EXACTAMENTE?",
+   "pause": 0.2,
+   "say": "Cinco días comes, dos casi no.",
+   "show": "5 días comes, 2 casi no.",
+   "start": 0.45,
+   "end": 2.482,
+   "words": [
+    {
+     "w": "5",
+     "s": 0.45,
+     "e": 0.851
+    },
+    {
+     "w": "días",
+     "s": 0.851,
+     "e": 1.065
+    },
+    {
+     "w": "comes,",
+     "s": 1.065,
+     "e": 1.466
+    },
+    {
+     "w": "2",
+     "s": 1.466,
+     "e": 1.867
+    },
+    {
+     "w": "casi",
+     "s": 1.867,
+     "e": 2.268
+    },
+    {
+     "w": "no.",
+     "s": 2.268,
+     "e": 2.482
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "2 DÍAS NO SEGUIDOS",
+   "say": "Dos días por semana, no seguidos, comes muy poco.",
+   "show": "2 días por semana, no seguidos, comes muy poco.",
+   "start": 2.682,
+   "end": 5.417,
+   "words": [
+    {
+     "w": "2",
+     "s": 2.682,
+     "e": 3.021
+    },
+    {
+     "w": "días",
+     "s": 3.021,
+     "e": 3.203
+    },
+    {
+     "w": "por",
+     "s": 3.203,
+     "e": 3.384
+    },
+    {
+     "w": "semana,",
+     "s": 3.384,
+     "e": 3.88
+    },
+    {
+     "w": "no",
+     "s": 3.88,
+     "e": 4.062
+    },
+    {
+     "w": "seguidos,",
+     "s": 4.062,
+     "e": 4.558
+    },
+    {
+     "w": "comes",
+     "s": 4.558,
+     "e": 4.897
+    },
+    {
+     "w": "muy",
+     "s": 4.897,
+     "e": 5.078
+    },
+    {
+     "w": "poco.",
+     "s": 5.078,
+     "e": 5.417
+    }
+   ]
+  },
+  {
+   "vis": "dato",
+   "label": "LOS DÍAS BAJOS",
+   "value": "500-600",
+   "unit": "CALORÍAS",
+   "say": "En los estudios, esos días se comen unas quinientas a seiscientas calorías.",
+   "show": "En los estudios, esos días se comen unas 500 a 600 calorías.",
+   "start": 5.697,
+   "end": 9.925,
+   "words": [
+    {
+     "w": "En",
+     "s": 5.697,
+     "e": 5.879
+    },
+    {
+     "w": "los",
+     "s": 5.879,
+     "e": 6.06
+    },
+    {
+     "w": "estudios,",
+     "s": 6.06,
+     "e": 6.557
+    },
+    {
+     "w": "esos",
+     "s": 6.557,
+     "e": 6.896
+    },
+    {
+     "w": "días",
+     "s": 6.896,
+     "e": 7.078
+    },
+    {
+     "w": "se",
+     "s": 7.078,
+     "e": 7.259
+    },
+    {
+     "w": "comen",
+     "s": 7.259,
+     "e": 7.598
+    },
+    {
+     "w": "unas",
+     "s": 7.598,
+     "e": 7.937
+    },
+    {
+     "w": "500",
+     "s": 7.937,
+     "e": 8.592
+    },
+    {
+     "w": "a",
+     "s": 8.592,
+     "e": 8.773
+    },
+    {
+     "w": "600",
+     "s": 8.773,
+     "e": 9.428
+    },
+    {
+     "w": "calorías.",
+     "s": 9.428,
+     "e": 9.925
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "5:2",
+    "text": "Baja de peso"
+   },
+   "b": {
+    "title": "COMER MENOS",
+    "text": "Baja parecido"
+   },
+   "say": "¿Funciona? Se bajó de peso parecido a comer un poco menos todos los días.",
+   "show": "¿Funciona? Se bajó de peso parecido a comer un poco menos todos los días.",
+   "start": 10.205,
+   "end": 14.156,
+   "words": [
+    {
+     "w": "¿Funciona?",
+     "s": 10.205,
+     "e": 10.664
+    },
+    {
+     "w": "Se",
+     "s": 10.664,
+     "e": 10.832
+    },
+    {
+     "w": "bajó",
+     "s": 10.832,
+     "e": 11.145
+    },
+    {
+     "w": "de",
+     "s": 11.145,
+     "e": 11.313
+    },
+    {
+     "w": "peso",
+     "s": 11.313,
+     "e": 11.627
+    },
+    {
+     "w": "parecido",
+     "s": 11.627,
+     "e": 12.232
+    },
+    {
+     "w": "a",
+     "s": 12.232,
+     "e": 12.399
+    },
+    {
+     "w": "comer",
+     "s": 12.399,
+     "e": 12.713
+    },
+    {
+     "w": "un",
+     "s": 12.713,
+     "e": 12.88
+    },
+    {
+     "w": "poco",
+     "s": 12.88,
+     "e": 13.194
+    },
+    {
+     "w": "menos",
+     "s": 13.194,
+     "e": 13.507
+    },
+    {
+     "w": "todos",
+     "s": 13.507,
+     "e": 13.82
+    },
+    {
+     "w": "los",
+     "s": 13.82,
+     "e": 13.988
+    },
+    {
+     "w": "días.",
+     "s": 13.988,
+     "e": 14.156
+    }
+   ]
+  },
+  {
+   "vis": "nivel",
+   "label": "DÍA BAJO",
+   "from": 0.9,
+   "to": 0.3,
+   "say": "Esos días es común sentir hambre, dolor de cabeza o irritabilidad.",
+   "show": "Esos días es común sentir hambre, dolor de cabeza o irritabilidad.",
+   "start": 14.436,
+   "end": 18.237,
+   "words": [
+    {
+     "w": "Esos",
+     "s": 14.436,
+     "e": 14.767
+    },
+    {
+     "w": "días",
+     "s": 14.767,
+     "e": 14.945
+    },
+    {
+     "w": "es",
+     "s": 14.945,
+     "e": 15.122
+    },
+    {
+     "w": "común",
+     "s": 15.122,
+     "e": 15.454
+    },
+    {
+     "w": "sentir",
+     "s": 15.454,
+     "e": 15.785
+    },
+    {
+     "w": "hambre,",
+     "s": 15.785,
+     "e": 16.117
+    },
+    {
+     "w": "dolor",
+     "s": 16.117,
+     "e": 16.448
+    },
+    {
+     "w": "de",
+     "s": 16.448,
+     "e": 16.626
+    },
+    {
+     "w": "cabeza",
+     "s": 16.626,
+     "e": 17.111
+    },
+    {
+     "w": "o",
+     "s": 17.111,
+     "e": 17.289
+    },
+    {
+     "w": "irritabilidad.",
+     "s": 17.289,
+     "e": 18.237
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "Los otros 5 días, lo que quieras",
+   "say": "Mito: los otros cinco días puedes comer lo que quieras. Comer de más borra lo logrado.",
+   "show": "Mito: los otros 5 días puedes comer lo que quieras. Comer de más borra lo logrado.",
+   "start": 18.517,
+   "end": 23.001,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 18.517,
+     "e": 18.857
+    },
+    {
+     "w": "los",
+     "s": 18.857,
+     "e": 19.038
+    },
+    {
+     "w": "otros",
+     "s": 19.038,
+     "e": 19.378
+    },
+    {
+     "w": "5",
+     "s": 19.378,
+     "e": 19.717
+    },
+    {
+     "w": "días",
+     "s": 19.717,
+     "e": 19.899
+    },
+    {
+     "w": "puedes",
+     "s": 19.899,
+     "e": 20.238
+    },
+    {
+     "w": "comer",
+     "s": 20.238,
+     "e": 20.578
+    },
+    {
+     "w": "lo",
+     "s": 20.578,
+     "e": 20.759
+    },
+    {
+     "w": "que",
+     "s": 20.759,
+     "e": 20.941
+    },
+    {
+     "w": "quieras.",
+     "s": 20.941,
+     "e": 21.28
+    },
+    {
+     "w": "Comer",
+     "s": 21.28,
+     "e": 21.62
+    },
+    {
+     "w": "de",
+     "s": 21.62,
+     "e": 21.801
+    },
+    {
+     "w": "más",
+     "s": 21.801,
+     "e": 21.983
+    },
+    {
+     "w": "borra",
+     "s": 21.983,
+     "e": 22.322
+    },
+    {
+     "w": "lo",
+     "s": 22.322,
+     "e": 22.504
+    },
+    {
+     "w": "logrado.",
+     "s": 22.504,
+     "e": 23.001
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "grey": true,
+   "say": "¿Beneficios más allá del peso? Pocos estudios largos. Zona gris.",
+   "show": "¿Beneficios más allá del peso? Pocos estudios largos. Zona gris.",
+   "start": 23.281,
+   "end": 27.04,
+   "words": [
+    {
+     "w": "¿Beneficios",
+     "s": 23.281,
+     "e": 24.007
+    },
+    {
+     "w": "más",
+     "s": 24.007,
+     "e": 24.208
+    },
+    {
+     "w": "allá",
+     "s": 24.208,
+     "e": 24.584
+    },
+    {
+     "w": "del",
+     "s": 24.584,
+     "e": 24.785
+    },
+    {
+     "w": "peso?",
+     "s": 24.785,
+     "e": 25.161
+    },
+    {
+     "w": "Pocos",
+     "s": 25.161,
+     "e": 25.536
+    },
+    {
+     "w": "estudios",
+     "s": 25.536,
+     "e": 26.087
+    },
+    {
+     "w": "largos.",
+     "s": 26.087,
+     "e": 26.463
+    },
+    {
+     "w": "Zona",
+     "s": 26.463,
+     "e": 26.839
+    },
+    {
+     "w": "gris.",
+     "s": 26.839,
+     "e": 27.04
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "ANTES, TU MÉDICO",
+   "items": [
+    "Diabetes con medicamentos",
+    "Embarazo o lactancia",
+    "Trastorno alimentario"
+   ],
+   "icon": "!",
+   "color": "#ffc46b",
+   "say": "Con diabetes con medicamentos, embarazo o un trastorno alimentario, no lo hagas sin tu médico.",
+   "show": "Con diabetes con medicamentos, embarazo o un trastorno alimentario, no lo hagas sin tu médico.",
+   "start": 27.32,
+   "end": 32.508,
+   "words": [
+    {
+     "w": "Con",
+     "s": 27.32,
+     "e": 27.489
+    },
+    {
+     "w": "diabetes",
+     "s": 27.489,
+     "e": 27.953
+    },
+    {
+     "w": "con",
+     "s": 27.953,
+     "e": 28.122
+    },
+    {
+     "w": "medicamentos,",
+     "s": 28.122,
+     "e": 28.88
+    },
+    {
+     "w": "embarazo",
+     "s": 28.88,
+     "e": 29.491
+    },
+    {
+     "w": "o",
+     "s": 29.491,
+     "e": 29.66
+    },
+    {
+     "w": "un",
+     "s": 29.66,
+     "e": 29.829
+    },
+    {
+     "w": "trastorno",
+     "s": 29.829,
+     "e": 30.293
+    },
+    {
+     "w": "alimentario,",
+     "s": 30.293,
+     "e": 31.051
+    },
+    {
+     "w": "no",
+     "s": 31.051,
+     "e": 31.22
+    },
+    {
+     "w": "lo",
+     "s": 31.22,
+     "e": 31.389
+    },
+    {
+     "w": "hagas",
+     "s": 31.389,
+     "e": 31.706
+    },
+    {
+     "w": "sin",
+     "s": 31.706,
+     "e": 31.875
+    },
+    {
+     "w": "tu",
+     "s": 31.875,
+     "e": 32.044
+    },
+    {
+     "w": "médico.",
+     "s": 32.044,
+     "e": 32.508
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "FIN DE SEMANA",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: ayuno en fin de semana.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: ayuno en fin de semana.",
+   "start": 32.788,
+   "end": 37.443,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 32.788,
+     "e": 33.27
+    },
+    {
+     "w": "tu",
+     "s": 33.27,
+     "e": 33.446
+    },
+    {
+     "w": "ventana",
+     "s": 33.446,
+     "e": 33.929
+    },
+    {
+     "w": "en",
+     "s": 33.929,
+     "e": 34.105
+    },
+    {
+     "w": "el",
+     "s": 34.105,
+     "e": 34.281
+    },
+    {
+     "w": "link",
+     "s": 34.281,
+     "e": 34.457
+    },
+    {
+     "w": "de",
+     "s": 34.457,
+     "e": 34.633
+    },
+    {
+     "w": "mi",
+     "s": 34.633,
+     "e": 34.809
+    },
+    {
+     "w": "perfil.",
+     "s": 34.809,
+     "e": 35.138
+    },
+    {
+     "w": "Sígueme",
+     "s": 35.138,
+     "e": 35.621
+    },
+    {
+     "w": "para:",
+     "s": 35.621,
+     "e": 35.95
+    },
+    {
+     "w": "ayuno",
+     "s": 35.95,
+     "e": 36.432
+    },
+    {
+     "w": "en",
+     "s": 36.432,
+     "e": 36.608
+    },
+    {
+     "w": "fin",
+     "s": 36.608,
+     "e": 36.784
+    },
+    {
+     "w": "de",
+     "s": 36.784,
+     "e": 36.96
+    },
+    {
+     "w": "semana.",
+     "s": 36.96,
+     "e": 37.443
+    }
+   ]
+  }
+ ],
+ "total": 38.84258333333333,
+ "scene3d": "cell"
+}
