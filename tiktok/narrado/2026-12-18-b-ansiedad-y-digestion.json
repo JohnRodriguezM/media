@@ -1,0 +1,94 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "INTESTINO-CEREBRO",
+   "big": "100M",
+   "size": 260,
+   "sub": "NEURONAS EN TU INTESTINO",
+   "pause": 0.2,
+   "say": "Más de cien millones de neuronas en tu intestino.",
+   "show": "Más de 100 millones de neuronas en tu intestino."
+  },
+  {
+   "vis": "texto",
+   "label": "SEGUNDO CEREBRO",
+   "say": "Le dicen segundo cerebro: maneja la digestión casi solo.",
+   "show": "Le dicen segundo cerebro: maneja la digestión casi solo."
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "CEREBRO",
+    "text": "Estrés, nervios"
+   },
+   "b": {
+    "title": "INTESTINO",
+    "text": "Cólicos, diarrea"
+   },
+   "say": "Conversa con el cerebro. Con estrés puede haber cólicos, diarrea o estreñimiento.",
+   "show": "Conversa con el cerebro. Con estrés puede haber cólicos, diarrea o estreñimiento."
+  },
+  {
+   "vis": "nivel",
+   "label": "IDA Y VUELTA",
+   "from": 0.3,
+   "to": 0.85,
+   "say": "Ansiedad y colon irritable suelen ir juntos. A veces lo digestivo llega primero.",
+   "show": "Ansiedad y colon irritable suelen ir juntos. A veces lo digestivo llega primero."
+  },
+  {
+   "vis": "mito",
+   "text": "Si es por nervios, no es real",
+   "say": "Mito: si es por nervios, no es real. Es real y se puede tratar.",
+   "show": "Mito: si es por nervios, no es real. Es real y se puede tratar."
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "grey": true,
+   "say": "¿Cambiar tu microbiota calma la ansiedad? En personas, zona gris.",
+   "show": "¿Cambiar tu microbiota calma la ansiedad? En personas, zona gris."
+  },
+  {
+   "vis": "lista",
+   "title": "PUEDE AYUDAR",
+   "items": [
+    "Moverte a diario",
+    "Respirar lento",
+    "Psicoterapia"
+   ],
+   "icon": "✓",
+   "color": "#7ee0a8",
+   "say": "Puede ayudar moverte y respirar lento. La psicoterapia tiene buena evidencia en colon irritable.",
+   "show": "Puede ayudar moverte y respirar lento. La psicoterapia tiene buena evidencia en colon irritable."
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA SI",
+   "items": [
+    "Sangre en heces",
+    "Pérdida de peso",
+    "Dolor nocturno"
+   ],
+   "icon": "!",
+   "color": "#ffc46b",
+   "say": "Consulta si hay sangre en heces, pérdida de peso o dolor nocturno.",
+   "show": "Consulta si hay sangre en heces, pérdida de peso o dolor nocturno."
+  },
+  {
+   "vis": "cierre",
+   "next": "LOS ANTIBIÓTICOS",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: los antibióticos y tu intestino.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: los antibióticos y tu intestino."
+  }
+ ],
+ "description": "¿Nervios y de una vez al baño? Tu intestino tiene más de 100 millones de neuronas 👇\n\n→ Por eso le dicen \"segundo cerebro\": maneja la digestión casi por su cuenta.\n→ Intestino y cerebro se comunican en ambas direcciones. Con estrés puede haber cólicos, diarrea o estreñimiento.\n⚠️ Ansiedad y colon irritable aparecen juntos con frecuencia; en algunas personas lo digestivo llega primero.\n❌ Mito: \"si es por nervios, no es real\". El malestar es real y se puede tratar.\n⚠️ ¿Cambiar la microbiota calma la ansiedad? En personas aún es zona gris.\n→ Puede ayudar moverte a diario y respirar lento; la psicoterapia tiene buena evidencia en colon irritable.\n⚠️ Consulta si hay sangre en las heces, pérdida de peso sin buscarla, dolor que te despierta de noche o un cambio nuevo en tu ritmo intestinal después de los 50.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿A ti el estrés se te va al estómago? Te leo en comentarios.\n\nPróximo video: LOS ANTIBIÓTICOS Y TU INTESTINO\n\n#intestino #ansiedad #colonirritable #ejeintestinocerebro #digestion #salud #medicina #bienestar #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "¿Nervios y de una vez al baño? Tu intestino tiene más de 100 millones de neuronas 👇\n\n→ Por eso le dicen \"segundo cerebro\": maneja la digestión casi por su cuenta.\n→ Intestino y cerebro se comunican en ambas direcciones. Con estrés puede haber cólicos, diarrea o estreñimiento.\n⚠️ Ansiedad y colon irritable aparecen juntos con frecuencia; en algunas personas lo digestivo llega primero.\n❌ Mito: \"si es por nervios, no es real\". El malestar es real y se puede tratar.\n⚠️ ¿Cambiar la microbiota calma la ansiedad? En personas aún es zona gris.\n→ Puede ayudar moverte a diario y respirar lento; la psicoterapia tiene buena evidencia en colon irritable.\n⚠️ Consulta si hay sangre en las heces, pérdida de peso sin buscarla, dolor que te despierta de noche o un cambio nuevo en tu ritmo intestinal después de los 50.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿A ti el estrés se te va al estómago? Te leo en comentarios.\n\nPróximo video: LOS ANTIBIÓTICOS Y TU INTESTINO\n\n#intestino #ansiedad #colonirritable #salud #dosisdeciencia"
+}

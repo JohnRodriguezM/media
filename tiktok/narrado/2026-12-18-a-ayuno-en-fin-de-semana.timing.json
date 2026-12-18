@@ -1,0 +1,669 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO Y FIN DE SEMANA",
+   "big": "16h",
+   "sub": "¿Y EL SÁBADO?",
+   "pause": 0.2,
+   "say": "Dieciséis horas entre semana. ¿Y el sábado?",
+   "show": "16 horas entre semana. ¿Y el sábado?",
+   "start": 0.45,
+   "end": 2.907,
+   "words": [
+    {
+     "w": "16",
+     "s": 0.45,
+     "e": 0.932
+    },
+    {
+     "w": "horas",
+     "s": 0.932,
+     "e": 1.261
+    },
+    {
+     "w": "entre",
+     "s": 1.261,
+     "e": 1.591
+    },
+    {
+     "w": "semana.",
+     "s": 1.591,
+     "e": 2.073
+    },
+    {
+     "w": "¿Y",
+     "s": 2.073,
+     "e": 2.249
+    },
+    {
+     "w": "el",
+     "s": 2.249,
+     "e": 2.425
+    },
+    {
+     "w": "sábado?",
+     "s": 2.425,
+     "e": 2.907
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "LUN-VIE",
+    "text": "Ventana fija"
+   },
+   "b": {
+    "title": "SÁB-DOM",
+    "text": "Planes y comidas"
+   },
+   "say": "Entre semana es fácil. El fin de semana llegan planes y comidas largas.",
+   "show": "Entre semana es fácil. El fin de semana llegan planes y comidas largas.",
+   "start": 3.107,
+   "end": 7.438,
+   "words": [
+    {
+     "w": "Entre",
+     "s": 3.107,
+     "e": 3.466
+    },
+    {
+     "w": "semana",
+     "s": 3.466,
+     "e": 3.992
+    },
+    {
+     "w": "es",
+     "s": 3.992,
+     "e": 4.184
+    },
+    {
+     "w": "fácil.",
+     "s": 4.184,
+     "e": 4.542
+    },
+    {
+     "w": "El",
+     "s": 4.542,
+     "e": 4.734
+    },
+    {
+     "w": "fin",
+     "s": 4.734,
+     "e": 4.926
+    },
+    {
+     "w": "de",
+     "s": 4.926,
+     "e": 5.118
+    },
+    {
+     "w": "semana",
+     "s": 5.118,
+     "e": 5.644
+    },
+    {
+     "w": "llegan",
+     "s": 5.644,
+     "e": 6.003
+    },
+    {
+     "w": "planes",
+     "s": 6.003,
+     "e": 6.361
+    },
+    {
+     "w": "y",
+     "s": 6.361,
+     "e": 6.553
+    },
+    {
+     "w": "comidas",
+     "s": 6.553,
+     "e": 7.079
+    },
+    {
+     "w": "largas.",
+     "s": 7.079,
+     "e": 7.438
+    }
+   ]
+  },
+  {
+   "vis": "dato",
+   "label": "PARA EL PESO",
+   "value": "7",
+   "unit": "DÍAS SUMAN",
+   "say": "Para el peso cuenta el total de la semana, no un solo día.",
+   "show": "Para el peso cuenta el total de la semana, no un solo día.",
+   "start": 7.718,
+   "end": 10.751,
+   "words": [
+    {
+     "w": "Para",
+     "s": 7.718,
+     "e": 8.015
+    },
+    {
+     "w": "el",
+     "s": 8.015,
+     "e": 8.174
+    },
+    {
+     "w": "peso",
+     "s": 8.174,
+     "e": 8.471
+    },
+    {
+     "w": "cuenta",
+     "s": 8.471,
+     "e": 8.768
+    },
+    {
+     "w": "el",
+     "s": 8.768,
+     "e": 8.927
+    },
+    {
+     "w": "total",
+     "s": 8.927,
+     "e": 9.224
+    },
+    {
+     "w": "de",
+     "s": 9.224,
+     "e": 9.383
+    },
+    {
+     "w": "la",
+     "s": 9.383,
+     "e": 9.542
+    },
+    {
+     "w": "semana,",
+     "s": 9.542,
+     "e": 9.977
+    },
+    {
+     "w": "no",
+     "s": 9.977,
+     "e": 10.136
+    },
+    {
+     "w": "un",
+     "s": 10.136,
+     "e": 10.295
+    },
+    {
+     "w": "solo",
+     "s": 10.295,
+     "e": 10.592
+    },
+    {
+     "w": "día.",
+     "s": 10.592,
+     "e": 10.751
+    }
+   ]
+  },
+  {
+   "vis": "barras",
+   "label": "COMIDA EL FINDE",
+   "from": 0.45,
+   "to": 0.8,
+   "color": "#ffc46b",
+   "say": "Y muchos comemos más el fin de semana.",
+   "show": "Y muchos comemos más el fin de semana.",
+   "start": 11.031,
+   "end": 13.406,
+   "words": [
+    {
+     "w": "Y",
+     "s": 11.031,
+     "e": 11.223
+    },
+    {
+     "w": "muchos",
+     "s": 11.223,
+     "e": 11.583
+    },
+    {
+     "w": "comemos",
+     "s": 11.583,
+     "e": 12.11
+    },
+    {
+     "w": "más",
+     "s": 12.11,
+     "e": 12.302
+    },
+    {
+     "w": "el",
+     "s": 12.302,
+     "e": 12.494
+    },
+    {
+     "w": "fin",
+     "s": 12.494,
+     "e": 12.687
+    },
+    {
+     "w": "de",
+     "s": 12.687,
+     "e": 12.879
+    },
+    {
+     "w": "semana.",
+     "s": 12.879,
+     "e": 13.406
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "El lunes ayuno y lo borro",
+   "say": "Mito: un ayuno largo el lunes borra los excesos. No los borra.",
+   "show": "Mito: un ayuno largo el lunes borra los excesos. No los borra.",
+   "start": 13.686,
+   "end": 17.146,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 13.686,
+     "e": 14.012
+    },
+    {
+     "w": "un",
+     "s": 14.012,
+     "e": 14.187
+    },
+    {
+     "w": "ayuno",
+     "s": 14.187,
+     "e": 14.665
+    },
+    {
+     "w": "largo",
+     "s": 14.665,
+     "e": 14.991
+    },
+    {
+     "w": "el",
+     "s": 14.991,
+     "e": 15.166
+    },
+    {
+     "w": "lunes",
+     "s": 15.166,
+     "e": 15.492
+    },
+    {
+     "w": "borra",
+     "s": 15.492,
+     "e": 15.818
+    },
+    {
+     "w": "los",
+     "s": 15.818,
+     "e": 15.993
+    },
+    {
+     "w": "excesos.",
+     "s": 15.993,
+     "e": 16.471
+    },
+    {
+     "w": "No",
+     "s": 16.471,
+     "e": 16.645
+    },
+    {
+     "w": "los",
+     "s": 16.645,
+     "e": 16.82
+    },
+    {
+     "w": "borra.",
+     "s": 16.82,
+     "e": 17.146
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "grey": true,
+   "say": "¿Cambiar mucho tus horarios el fin de semana afecta tu metabolismo? Zona gris.",
+   "show": "¿Cambiar mucho tus horarios el fin de semana afecta tu metabolismo? Zona gris.",
+   "start": 17.426,
+   "end": 21.84,
+   "words": [
+    {
+     "w": "¿Cambiar",
+     "s": 17.426,
+     "e": 17.766
+    },
+    {
+     "w": "mucho",
+     "s": 17.766,
+     "e": 18.105
+    },
+    {
+     "w": "tus",
+     "s": 18.105,
+     "e": 18.287
+    },
+    {
+     "w": "horarios",
+     "s": 18.287,
+     "e": 18.784
+    },
+    {
+     "w": "el",
+     "s": 18.784,
+     "e": 18.966
+    },
+    {
+     "w": "fin",
+     "s": 18.966,
+     "e": 19.147
+    },
+    {
+     "w": "de",
+     "s": 19.147,
+     "e": 19.329
+    },
+    {
+     "w": "semana",
+     "s": 19.329,
+     "e": 19.826
+    },
+    {
+     "w": "afecta",
+     "s": 19.826,
+     "e": 20.324
+    },
+    {
+     "w": "tu",
+     "s": 20.324,
+     "e": 20.505
+    },
+    {
+     "w": "metabolismo?",
+     "s": 20.505,
+     "e": 21.319
+    },
+    {
+     "w": "Zona",
+     "s": 21.319,
+     "e": 21.658
+    },
+    {
+     "w": "gris.",
+     "s": 21.658,
+     "e": 21.84
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "PLAN PARA EL FINDE",
+   "items": [
+    "12 h en vez de 16",
+    "Proteína y verduras",
+    "El alcohol cuenta"
+   ],
+   "icon": "✓",
+   "color": "#7ee0a8",
+   "say": "Plan simple: doce horas en vez de dieciséis, proteína y verduras primero, y el alcohol también cuenta.",
+   "show": "Plan simple: 12 horas en vez de 16, proteína y verduras primero, y el alcohol también cuenta.",
+   "start": 22.12,
+   "end": 27.67,
+   "words": [
+    {
+     "w": "Plan",
+     "s": 22.12,
+     "e": 22.299
+    },
+    {
+     "w": "simple:",
+     "s": 22.299,
+     "e": 22.635
+    },
+    {
+     "w": "12",
+     "s": 22.635,
+     "e": 23.127
+    },
+    {
+     "w": "horas",
+     "s": 23.127,
+     "e": 23.463
+    },
+    {
+     "w": "en",
+     "s": 23.463,
+     "e": 23.642
+    },
+    {
+     "w": "vez",
+     "s": 23.642,
+     "e": 23.822
+    },
+    {
+     "w": "de",
+     "s": 23.822,
+     "e": 24.001
+    },
+    {
+     "w": "16,",
+     "s": 24.001,
+     "e": 24.493
+    },
+    {
+     "w": "proteína",
+     "s": 24.493,
+     "e": 24.985
+    },
+    {
+     "w": "y",
+     "s": 24.985,
+     "e": 25.164
+    },
+    {
+     "w": "verduras",
+     "s": 25.164,
+     "e": 25.656
+    },
+    {
+     "w": "primero,",
+     "s": 25.656,
+     "e": 26.148
+    },
+    {
+     "w": "y",
+     "s": 26.148,
+     "e": 26.328
+    },
+    {
+     "w": "el",
+     "s": 26.328,
+     "e": 26.507
+    },
+    {
+     "w": "alcohol",
+     "s": 26.507,
+     "e": 26.999
+    },
+    {
+     "w": "también",
+     "s": 26.999,
+     "e": 27.335
+    },
+    {
+     "w": "cuenta.",
+     "s": 27.335,
+     "e": 27.67
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "ANTES, TU MÉDICO",
+   "items": [
+    "Diabetes con medicamentos",
+    "Embarazo o lactancia",
+    "Trastorno alimentario"
+   ],
+   "icon": "!",
+   "color": "#ffc46b",
+   "say": "Con diabetes con medicamentos, embarazo o un trastorno alimentario, consulta antes.",
+   "show": "Con diabetes con medicamentos, embarazo o un trastorno alimentario, consulta antes.",
+   "start": 27.95,
+   "end": 32.797,
+   "words": [
+    {
+     "w": "Con",
+     "s": 27.95,
+     "e": 28.132
+    },
+    {
+     "w": "diabetes",
+     "s": 28.132,
+     "e": 28.63
+    },
+    {
+     "w": "con",
+     "s": 28.63,
+     "e": 28.812
+    },
+    {
+     "w": "medicamentos,",
+     "s": 28.812,
+     "e": 29.627
+    },
+    {
+     "w": "embarazo",
+     "s": 29.627,
+     "e": 30.283
+    },
+    {
+     "w": "o",
+     "s": 30.283,
+     "e": 30.465
+    },
+    {
+     "w": "un",
+     "s": 30.465,
+     "e": 30.647
+    },
+    {
+     "w": "trastorno",
+     "s": 30.647,
+     "e": 31.145
+    },
+    {
+     "w": "alimentario,",
+     "s": 31.145,
+     "e": 31.959
+    },
+    {
+     "w": "consulta",
+     "s": 31.959,
+     "e": 32.457
+    },
+    {
+     "w": "antes.",
+     "s": 32.457,
+     "e": 32.797
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "AYUNO Y ALCOHOL",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: ayuno y alcohol.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: ayuno y alcohol.",
+   "start": 33.077,
+   "end": 37.366,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 33.077,
+     "e": 33.558
+    },
+    {
+     "w": "tu",
+     "s": 33.558,
+     "e": 33.733
+    },
+    {
+     "w": "ventana",
+     "s": 33.733,
+     "e": 34.214
+    },
+    {
+     "w": "en",
+     "s": 34.214,
+     "e": 34.39
+    },
+    {
+     "w": "el",
+     "s": 34.39,
+     "e": 34.565
+    },
+    {
+     "w": "link",
+     "s": 34.565,
+     "e": 34.741
+    },
+    {
+     "w": "de",
+     "s": 34.741,
+     "e": 34.916
+    },
+    {
+     "w": "mi",
+     "s": 34.916,
+     "e": 35.092
+    },
+    {
+     "w": "perfil.",
+     "s": 35.092,
+     "e": 35.42
+    },
+    {
+     "w": "Sígueme",
+     "s": 35.42,
+     "e": 35.9
+    },
+    {
+     "w": "para:",
+     "s": 35.9,
+     "e": 36.229
+    },
+    {
+     "w": "ayuno",
+     "s": 36.229,
+     "e": 36.709
+    },
+    {
+     "w": "y",
+     "s": 36.709,
+     "e": 36.885
+    },
+    {
+     "w": "alcohol.",
+     "s": 36.885,
+     "e": 37.366
+    }
+   ]
+  }
+ ],
+ "total": 38.76558333333333,
+ "scene3d": "cell"
+}

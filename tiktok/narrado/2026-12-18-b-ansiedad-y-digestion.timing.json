@@ -1,0 +1,672 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "INTESTINO-CEREBRO",
+   "big": "100M",
+   "size": 260,
+   "sub": "NEURONAS EN TU INTESTINO",
+   "pause": 0.2,
+   "say": "Más de cien millones de neuronas en tu intestino.",
+   "show": "Más de 100 millones de neuronas en tu intestino.",
+   "start": 0.45,
+   "end": 3.099,
+   "words": [
+    {
+     "w": "Más",
+     "s": 0.45,
+     "e": 0.6
+    },
+    {
+     "w": "de",
+     "s": 0.6,
+     "e": 0.749
+    },
+    {
+     "w": "100",
+     "s": 0.749,
+     "e": 1.29
+    },
+    {
+     "w": "millones",
+     "s": 1.29,
+     "e": 1.7
+    },
+    {
+     "w": "de",
+     "s": 1.7,
+     "e": 1.85
+    },
+    {
+     "w": "neuronas",
+     "s": 1.85,
+     "e": 2.26
+    },
+    {
+     "w": "en",
+     "s": 2.26,
+     "e": 2.409
+    },
+    {
+     "w": "tu",
+     "s": 2.409,
+     "e": 2.559
+    },
+    {
+     "w": "intestino.",
+     "s": 2.559,
+     "e": 3.099
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "SEGUNDO CEREBRO",
+   "say": "Le dicen segundo cerebro: maneja la digestión casi solo.",
+   "show": "Le dicen segundo cerebro: maneja la digestión casi solo.",
+   "start": 3.299,
+   "end": 6.674,
+   "words": [
+    {
+     "w": "Le",
+     "s": 3.299,
+     "e": 3.481
+    },
+    {
+     "w": "dicen",
+     "s": 3.481,
+     "e": 3.821
+    },
+    {
+     "w": "segundo",
+     "s": 3.821,
+     "e": 4.319
+    },
+    {
+     "w": "cerebro:",
+     "s": 4.319,
+     "e": 4.817
+    },
+    {
+     "w": "maneja",
+     "s": 4.817,
+     "e": 5.315
+    },
+    {
+     "w": "la",
+     "s": 5.315,
+     "e": 5.496
+    },
+    {
+     "w": "digestión",
+     "s": 5.496,
+     "e": 5.994
+    },
+    {
+     "w": "casi",
+     "s": 5.994,
+     "e": 6.334
+    },
+    {
+     "w": "solo.",
+     "s": 6.334,
+     "e": 6.674
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "CEREBRO",
+    "text": "Estrés, nervios"
+   },
+   "b": {
+    "title": "INTESTINO",
+    "text": "Cólicos, diarrea"
+   },
+   "say": "Conversa con el cerebro. Con estrés puede haber cólicos, diarrea o estreñimiento.",
+   "show": "Conversa con el cerebro. Con estrés puede haber cólicos, diarrea o estreñimiento.",
+   "start": 6.954,
+   "end": 11.481,
+   "words": [
+    {
+     "w": "Conversa",
+     "s": 6.954,
+     "e": 7.467
+    },
+    {
+     "w": "con",
+     "s": 7.467,
+     "e": 7.654
+    },
+    {
+     "w": "el",
+     "s": 7.654,
+     "e": 7.841
+    },
+    {
+     "w": "cerebro.",
+     "s": 7.841,
+     "e": 8.354
+    },
+    {
+     "w": "Con",
+     "s": 8.354,
+     "e": 8.542
+    },
+    {
+     "w": "estrés",
+     "s": 8.542,
+     "e": 8.892
+    },
+    {
+     "w": "puede",
+     "s": 8.892,
+     "e": 9.242
+    },
+    {
+     "w": "haber",
+     "s": 9.242,
+     "e": 9.592
+    },
+    {
+     "w": "cólicos,",
+     "s": 9.592,
+     "e": 10.105
+    },
+    {
+     "w": "diarrea",
+     "s": 10.105,
+     "e": 10.455
+    },
+    {
+     "w": "o",
+     "s": 10.455,
+     "e": 10.642
+    },
+    {
+     "w": "estreñimiento.",
+     "s": 10.642,
+     "e": 11.481
+    }
+   ]
+  },
+  {
+   "vis": "nivel",
+   "label": "IDA Y VUELTA",
+   "from": 0.3,
+   "to": 0.85,
+   "say": "Ansiedad y colon irritable suelen ir juntos. A veces lo digestivo llega primero.",
+   "show": "Ansiedad y colon irritable suelen ir juntos. A veces lo digestivo llega primero.",
+   "start": 11.761,
+   "end": 16.522,
+   "words": [
+    {
+     "w": "Ansiedad",
+     "s": 11.761,
+     "e": 12.261
+    },
+    {
+     "w": "y",
+     "s": 12.261,
+     "e": 12.444
+    },
+    {
+     "w": "colon",
+     "s": 12.444,
+     "e": 12.786
+    },
+    {
+     "w": "irritable",
+     "s": 12.786,
+     "e": 13.446
+    },
+    {
+     "w": "suelen",
+     "s": 13.446,
+     "e": 13.788
+    },
+    {
+     "w": "ir",
+     "s": 13.788,
+     "e": 13.97
+    },
+    {
+     "w": "juntos.",
+     "s": 13.97,
+     "e": 14.312
+    },
+    {
+     "w": "A",
+     "s": 14.312,
+     "e": 14.495
+    },
+    {
+     "w": "veces",
+     "s": 14.495,
+     "e": 14.837
+    },
+    {
+     "w": "lo",
+     "s": 14.837,
+     "e": 15.02
+    },
+    {
+     "w": "digestivo",
+     "s": 15.02,
+     "e": 15.68
+    },
+    {
+     "w": "llega",
+     "s": 15.68,
+     "e": 16.021
+    },
+    {
+     "w": "primero.",
+     "s": 16.021,
+     "e": 16.522
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "Si es por nervios, no es real",
+   "say": "Mito: si es por nervios, no es real. Es real y se puede tratar.",
+   "show": "Mito: si es por nervios, no es real. Es real y se puede tratar.",
+   "start": 16.802,
+   "end": 20.305,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 16.802,
+     "e": 17.177
+    },
+    {
+     "w": "si",
+     "s": 17.177,
+     "e": 17.377
+    },
+    {
+     "w": "es",
+     "s": 17.377,
+     "e": 17.578
+    },
+    {
+     "w": "por",
+     "s": 17.578,
+     "e": 17.778
+    },
+    {
+     "w": "nervios,",
+     "s": 17.778,
+     "e": 18.153
+    },
+    {
+     "w": "no",
+     "s": 18.153,
+     "e": 18.353
+    },
+    {
+     "w": "es",
+     "s": 18.353,
+     "e": 18.553
+    },
+    {
+     "w": "real.",
+     "s": 18.553,
+     "e": 18.754
+    },
+    {
+     "w": "Es",
+     "s": 18.754,
+     "e": 18.954
+    },
+    {
+     "w": "real",
+     "s": 18.954,
+     "e": 19.155
+    },
+    {
+     "w": "y",
+     "s": 19.155,
+     "e": 19.355
+    },
+    {
+     "w": "se",
+     "s": 19.355,
+     "e": 19.555
+    },
+    {
+     "w": "puede",
+     "s": 19.555,
+     "e": 19.93
+    },
+    {
+     "w": "tratar.",
+     "s": 19.93,
+     "e": 20.305
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "grey": true,
+   "say": "¿Cambiar tu microbiota calma la ansiedad? En personas, zona gris.",
+   "show": "¿Cambiar tu microbiota calma la ansiedad? En personas, zona gris.",
+   "start": 20.585,
+   "end": 24.125,
+   "words": [
+    {
+     "w": "¿Cambiar",
+     "s": 20.585,
+     "e": 20.939
+    },
+    {
+     "w": "tu",
+     "s": 20.939,
+     "e": 21.128
+    },
+    {
+     "w": "microbiota",
+     "s": 21.128,
+     "e": 21.812
+    },
+    {
+     "w": "calma",
+     "s": 21.812,
+     "e": 22.166
+    },
+    {
+     "w": "la",
+     "s": 22.166,
+     "e": 22.355
+    },
+    {
+     "w": "ansiedad?",
+     "s": 22.355,
+     "e": 22.874
+    },
+    {
+     "w": "En",
+     "s": 22.874,
+     "e": 23.063
+    },
+    {
+     "w": "personas,",
+     "s": 23.063,
+     "e": 23.582
+    },
+    {
+     "w": "zona",
+     "s": 23.582,
+     "e": 23.936
+    },
+    {
+     "w": "gris.",
+     "s": 23.936,
+     "e": 24.125
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "PUEDE AYUDAR",
+   "items": [
+    "Moverte a diario",
+    "Respirar lento",
+    "Psicoterapia"
+   ],
+   "icon": "✓",
+   "color": "#7ee0a8",
+   "say": "Puede ayudar moverte y respirar lento. La psicoterapia tiene buena evidencia en colon irritable.",
+   "show": "Puede ayudar moverte y respirar lento. La psicoterapia tiene buena evidencia en colon irritable.",
+   "start": 24.405,
+   "end": 29.828,
+   "words": [
+    {
+     "w": "Puede",
+     "s": 24.405,
+     "e": 24.719
+    },
+    {
+     "w": "ayudar",
+     "s": 24.719,
+     "e": 25.18
+    },
+    {
+     "w": "moverte",
+     "s": 25.18,
+     "e": 25.64
+    },
+    {
+     "w": "y",
+     "s": 25.64,
+     "e": 25.808
+    },
+    {
+     "w": "respirar",
+     "s": 25.808,
+     "e": 26.269
+    },
+    {
+     "w": "lento.",
+     "s": 26.269,
+     "e": 26.583
+    },
+    {
+     "w": "La",
+     "s": 26.583,
+     "e": 26.751
+    },
+    {
+     "w": "psicoterapia",
+     "s": 26.751,
+     "e": 27.504
+    },
+    {
+     "w": "tiene",
+     "s": 27.504,
+     "e": 27.818
+    },
+    {
+     "w": "buena",
+     "s": 27.818,
+     "e": 28.132
+    },
+    {
+     "w": "evidencia",
+     "s": 28.132,
+     "e": 28.739
+    },
+    {
+     "w": "en",
+     "s": 28.739,
+     "e": 28.907
+    },
+    {
+     "w": "colon",
+     "s": 28.907,
+     "e": 29.221
+    },
+    {
+     "w": "irritable.",
+     "s": 29.221,
+     "e": 29.828
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA SI",
+   "items": [
+    "Sangre en heces",
+    "Pérdida de peso",
+    "Dolor nocturno"
+   ],
+   "icon": "!",
+   "color": "#ffc46b",
+   "say": "Consulta si hay sangre en heces, pérdida de peso o dolor nocturno.",
+   "show": "Consulta si hay sangre en heces, pérdida de peso o dolor nocturno.",
+   "start": 30.108,
+   "end": 33.632,
+   "words": [
+    {
+     "w": "Consulta",
+     "s": 30.108,
+     "e": 30.574
+    },
+    {
+     "w": "si",
+     "s": 30.574,
+     "e": 30.744
+    },
+    {
+     "w": "hay",
+     "s": 30.744,
+     "e": 30.914
+    },
+    {
+     "w": "sangre",
+     "s": 30.914,
+     "e": 31.233
+    },
+    {
+     "w": "en",
+     "s": 31.233,
+     "e": 31.403
+    },
+    {
+     "w": "heces,",
+     "s": 31.403,
+     "e": 31.721
+    },
+    {
+     "w": "pérdida",
+     "s": 31.721,
+     "e": 32.188
+    },
+    {
+     "w": "de",
+     "s": 32.188,
+     "e": 32.358
+    },
+    {
+     "w": "peso",
+     "s": 32.358,
+     "e": 32.676
+    },
+    {
+     "w": "o",
+     "s": 32.676,
+     "e": 32.847
+    },
+    {
+     "w": "dolor",
+     "s": 32.847,
+     "e": 33.165
+    },
+    {
+     "w": "nocturno.",
+     "s": 33.165,
+     "e": 33.632
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "LOS ANTIBIÓTICOS",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: los antibióticos y tu intestino.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: los antibióticos y tu intestino.",
+   "start": 33.912,
+   "end": 38.993,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 33.912,
+     "e": 34.391
+    },
+    {
+     "w": "tu",
+     "s": 34.391,
+     "e": 34.566
+    },
+    {
+     "w": "ventana",
+     "s": 34.566,
+     "e": 35.045
+    },
+    {
+     "w": "en",
+     "s": 35.045,
+     "e": 35.22
+    },
+    {
+     "w": "el",
+     "s": 35.22,
+     "e": 35.395
+    },
+    {
+     "w": "link",
+     "s": 35.395,
+     "e": 35.57
+    },
+    {
+     "w": "de",
+     "s": 35.57,
+     "e": 35.745
+    },
+    {
+     "w": "mi",
+     "s": 35.745,
+     "e": 35.92
+    },
+    {
+     "w": "perfil.",
+     "s": 35.92,
+     "e": 36.247
+    },
+    {
+     "w": "Sígueme",
+     "s": 36.247,
+     "e": 36.726
+    },
+    {
+     "w": "para:",
+     "s": 36.726,
+     "e": 37.053
+    },
+    {
+     "w": "los",
+     "s": 37.053,
+     "e": 37.228
+    },
+    {
+     "w": "antibióticos",
+     "s": 37.228,
+     "e": 38.012
+    },
+    {
+     "w": "y",
+     "s": 38.012,
+     "e": 38.187
+    },
+    {
+     "w": "tu",
+     "s": 38.187,
+     "e": 38.362
+    },
+    {
+     "w": "intestino.",
+     "s": 38.362,
+     "e": 38.993
+    }
+   ]
+  }
+ ],
+ "total": 40.392875,
+ "scene3d": "cell"
+}

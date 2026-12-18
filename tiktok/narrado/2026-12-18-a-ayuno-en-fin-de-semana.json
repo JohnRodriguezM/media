@@ -1,0 +1,96 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO Y FIN DE SEMANA",
+   "big": "16h",
+   "sub": "¿Y EL SÁBADO?",
+   "pause": 0.2,
+   "say": "Dieciséis horas entre semana. ¿Y el sábado?",
+   "show": "16 horas entre semana. ¿Y el sábado?"
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "LUN-VIE",
+    "text": "Ventana fija"
+   },
+   "b": {
+    "title": "SÁB-DOM",
+    "text": "Planes y comidas"
+   },
+   "say": "Entre semana es fácil. El fin de semana llegan planes y comidas largas.",
+   "show": "Entre semana es fácil. El fin de semana llegan planes y comidas largas."
+  },
+  {
+   "vis": "dato",
+   "label": "PARA EL PESO",
+   "value": "7",
+   "unit": "DÍAS SUMAN",
+   "say": "Para el peso cuenta el total de la semana, no un solo día.",
+   "show": "Para el peso cuenta el total de la semana, no un solo día."
+  },
+  {
+   "vis": "barras",
+   "label": "COMIDA EL FINDE",
+   "from": 0.45,
+   "to": 0.8,
+   "color": "#ffc46b",
+   "say": "Y muchos comemos más el fin de semana.",
+   "show": "Y muchos comemos más el fin de semana."
+  },
+  {
+   "vis": "mito",
+   "text": "El lunes ayuno y lo borro",
+   "say": "Mito: un ayuno largo el lunes borra los excesos. No los borra.",
+   "show": "Mito: un ayuno largo el lunes borra los excesos. No los borra."
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "grey": true,
+   "say": "¿Cambiar mucho tus horarios el fin de semana afecta tu metabolismo? Zona gris.",
+   "show": "¿Cambiar mucho tus horarios el fin de semana afecta tu metabolismo? Zona gris."
+  },
+  {
+   "vis": "lista",
+   "title": "PLAN PARA EL FINDE",
+   "items": [
+    "12 h en vez de 16",
+    "Proteína y verduras",
+    "El alcohol cuenta"
+   ],
+   "icon": "✓",
+   "color": "#7ee0a8",
+   "say": "Plan simple: doce horas en vez de dieciséis, proteína y verduras primero, y el alcohol también cuenta.",
+   "show": "Plan simple: 12 horas en vez de 16, proteína y verduras primero, y el alcohol también cuenta."
+  },
+  {
+   "vis": "lista",
+   "title": "ANTES, TU MÉDICO",
+   "items": [
+    "Diabetes con medicamentos",
+    "Embarazo o lactancia",
+    "Trastorno alimentario"
+   ],
+   "icon": "!",
+   "color": "#ffc46b",
+   "say": "Con diabetes con medicamentos, embarazo o un trastorno alimentario, consulta antes.",
+   "show": "Con diabetes con medicamentos, embarazo o un trastorno alimentario, consulta antes."
+  },
+  {
+   "vis": "cierre",
+   "next": "AYUNO Y ALCOHOL",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: ayuno y alcohol.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: ayuno y alcohol."
+  }
+ ],
+ "description": "¿Ayunas 16 horas entre semana y el sábado se desordena todo? 👇\n\n→ Entre semana la ventana es fácil; el fin de semana llegan planes, comidas largas y tragos.\n→ Para el peso cuenta el total de la semana, no un solo día.\n⚠️ Muchos comemos más el sábado y el domingo, y eso puede frenar lo logrado.\n❌ Mito: \"un ayuno largo el lunes borra los excesos\". No los borra, y alternar excesos y restricción no ayuda.\n⚠️ ¿Cambiar mucho los horarios de comida y sueño el fin de semana afecta el metabolismo? Zona gris.\n→ Plan simple para el finde: 12 horas en vez de 16, proteína y verduras primero, y recuerda que el alcohol también tiene calorías.\n⚠️ Con diabetes con medicamentos, embarazo o lactancia, o un trastorno alimentario: no ayunes sin tu médico.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Tu ayuno sobrevive al fin de semana o se te desordena? Te leo en comentarios.\n\nPróximo video: AYUNO Y ALCOHOL\n\n#ayunointermitente #ayuno #ayuno16 #findesemana #perderpeso #metabolismo #salud #medicina #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "¿Ayunas 16 horas entre semana y el sábado se desordena todo? 👇\n\n→ Entre semana la ventana es fácil; el fin de semana llegan planes, comidas largas y tragos.\n→ Para el peso cuenta el total de la semana, no un solo día.\n⚠️ Muchos comemos más el sábado y el domingo, y eso puede frenar lo logrado.\n❌ Mito: \"un ayuno largo el lunes borra los excesos\". No los borra, y alternar excesos y restricción no ayuda.\n⚠️ ¿Cambiar mucho los horarios de comida y sueño el fin de semana afecta el metabolismo? Zona gris.\n→ Plan simple para el finde: 12 horas en vez de 16, proteína y verduras primero, y recuerda que el alcohol también tiene calorías.\n⚠️ Con diabetes con medicamentos, embarazo o lactancia, o un trastorno alimentario: no ayunes sin tu médico.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Tu ayuno sobrevive al fin de semana o se te desordena? Te leo en comentarios.\n\nPróximo video: AYUNO Y ALCOHOL\n\n#ayunointermitente #ayuno #perderpeso #salud #dosisdeciencia"
+}
