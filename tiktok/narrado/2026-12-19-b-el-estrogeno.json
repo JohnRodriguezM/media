@@ -1,0 +1,88 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "molecule",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "HORMONAS · ESTRÓGENO",
+   "big": "50",
+   "sub": "AÑOS: EL ESTRÓGENO CAE",
+   "pause": 0.2,
+   "say": "Hacia los cincuenta, el estrógeno cae.",
+   "show": "Hacia los 50, el estrógeno cae."
+  },
+  {
+   "vis": "texto",
+   "label": "NO SOLO LA REGLA",
+   "say": "No solo regula la menstruación: también cuida tus huesos y tus vasos.",
+   "show": "No solo regula la menstruación: también cuida tus huesos y tus vasos."
+  },
+  {
+   "vis": "barras",
+   "label": "ESTRÓGENO",
+   "from": 0.8,
+   "to": 0.15,
+   "color": "#73eff7",
+   "say": "En la menopausia, los ovarios casi dejan de fabricarlo.",
+   "show": "En la menopausia, los ovarios casi dejan de fabricarlo."
+  },
+  {
+   "vis": "nivel",
+   "label": "HUESO",
+   "from": 0.85,
+   "to": 0.55,
+   "say": "En los primeros años después, el hueso se pierde más rápido.",
+   "show": "En los primeros años después, el hueso se pierde más rápido."
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "ANTES",
+    "text": "Menos infartos"
+   },
+   "b": {
+    "title": "DESPUÉS",
+    "text": "La ventaja se acorta"
+   },
+   "say": "Antes, las mujeres tienen menos infartos que los hombres de su edad; después, menos ventaja.",
+   "show": "Antes, las mujeres tienen menos infartos que los hombres de su edad; después, menos ventaja."
+  },
+  {
+   "vis": "mito",
+   "text": "Los hombres no tienen estrógeno",
+   "say": "Mito: los hombres no tienen estrógeno. Sí tienen, y también protege sus huesos.",
+   "show": "Mito: los hombres no tienen estrógeno. Sí tienen, y también protege sus huesos."
+  },
+  {
+   "vis": "sello",
+   "mark": "!",
+   "text": "CON TU MÉDICO",
+   "color": "#ffc46b",
+   "say": "¿Terapia hormonal? Depende de tu edad y tu historia: se decide con tu médico.",
+   "show": "¿Terapia hormonal? Depende de tu edad y tu historia: se decide con tu médico."
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA SI",
+   "items": [
+    "Sangrado tras menopausia",
+    "Bochornos intensos",
+    "Fractura con golpe leve"
+   ],
+   "icon": "!",
+   "color": "#ffc46b",
+   "say": "Consulta si sangras tras la menopausia, tienes bochornos intensos o una fractura con un golpe leve.",
+   "show": "Consulta si sangras tras la menopausia, tienes bochornos intensos o una fractura con un golpe leve."
+  },
+  {
+   "vis": "cierre",
+   "next": "PICOS DE GLUCOSA",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: picos de glucosa.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: picos de glucosa."
+  }
+ ],
+ "description": "Hacia los 50, el estrógeno cae y no solo cambia la menstruación 👇\n\n→ El estrógeno también cuida los huesos y los vasos sanguíneos.\n→ En la menopausia (en promedio alrededor de los 50), los ovarios casi dejan de fabricarlo.\n⚠️ En los primeros años después de la menopausia, el hueso se pierde más rápido: más riesgo de osteoporosis.\n⚠️ Antes de la menopausia las mujeres tienen menos infartos que los hombres de su edad; después, esa ventaja se acorta.\n❌ Mito: \"los hombres no tienen estrógeno\". Sí tienen, y también protege sus huesos.\n⚠️ ¿Terapia hormonal? Sus beneficios y riesgos dependen de la edad, el tiempo desde la menopausia y tu historia médica: se decide con tu médico, no por tu cuenta.\n→ Consulta si sangras después de la menopausia, tienes bochornos que no te dejan dormir o trabajar, o una fractura con un golpe leve.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿A qué edad notaste tú (o alguien cercano) los primeros cambios? Te leo en comentarios.\n\nPróximo video: PICOS DE GLUCOSA\n\n#estrogeno #menopausia #hormonas #saludfemenina #osteoporosis #metabolismo #salud #medicina #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "Hacia los 50, el estrógeno cae y no solo cambia la menstruación 👇\n\n→ El estrógeno también cuida los huesos y los vasos sanguíneos.\n→ En la menopausia (en promedio alrededor de los 50), los ovarios casi dejan de fabricarlo.\n⚠️ En los primeros años después de la menopausia, el hueso se pierde más rápido: más riesgo de osteoporosis.\n⚠️ Antes de la menopausia las mujeres tienen menos infartos que los hombres de su edad; después, esa ventaja se acorta.\n❌ Mito: \"los hombres no tienen estrógeno\". Sí tienen, y también protege sus huesos.\n⚠️ ¿Terapia hormonal? Sus beneficios y riesgos dependen de la edad, el tiempo desde la menopausia y tu historia médica: se decide con tu médico, no por tu cuenta.\n→ Consulta si sangras después de la menopausia, tienes bochornos que no te dejan dormir o trabajar, o una fractura con un golpe leve.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿A qué edad notaste tú (o alguien cercano) los primeros cambios? Te leo en comentarios.\n\nPróximo video: PICOS DE GLUCOSA\n\n#estrogeno #menopausia #hormonas #salud #dosisdeciencia"
+}

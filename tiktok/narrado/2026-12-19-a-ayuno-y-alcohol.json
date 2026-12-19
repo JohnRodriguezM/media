@@ -1,0 +1,96 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO Y ALCOHOL",
+   "big": "150",
+   "sub": "CALORÍAS POR CERVEZA",
+   "pause": 0.2,
+   "say": "Una cerveza: unas ciento cincuenta calorías.",
+   "show": "Una cerveza: unas 150 calorías."
+  },
+  {
+   "vis": "texto",
+   "label": "ROMPE EL AYUNO",
+   "say": "El alcohol rompe el ayuno, aunque no parezca comida.",
+   "show": "El alcohol rompe el ayuno, aunque no parezca comida."
+  },
+  {
+   "vis": "dato",
+   "label": "CADA GRAMO DE ALCOHOL",
+   "value": "7",
+   "unit": "CALORÍAS",
+   "say": "Cada gramo de alcohol aporta siete calorías, más que el azúcar.",
+   "show": "Cada gramo de alcohol aporta 7 calorías, más que el azúcar."
+  },
+  {
+   "vis": "nivel",
+   "label": "USO DE GRASA",
+   "from": 0.8,
+   "to": 0.3,
+   "say": "Mientras tu hígado procesa el alcohol, usa menos grasa como energía.",
+   "show": "Mientras tu hígado procesa el alcohol, usa menos grasa como energía."
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "EN AYUNAS",
+    "text": "Sube más rápido"
+   },
+   "b": {
+    "title": "CON COMIDA",
+    "text": "Sube más lento"
+   },
+   "say": "En ayunas, el alcohol pasa más rápido a la sangre y se sube más.",
+   "show": "En ayunas, el alcohol pasa más rápido a la sangre y se sube más."
+  },
+  {
+   "vis": "sello",
+   "mark": "!",
+   "text": "AZÚCAR BAJA",
+   "color": "#ff8a8a",
+   "say": "Con diabetes y medicamentos, tomar sin comer puede bajar peligrosamente el azúcar.",
+   "show": "Con diabetes y medicamentos, tomar sin comer puede bajar peligrosamente el azúcar."
+  },
+  {
+   "vis": "mito",
+   "text": "Si ayuno, los tragos no cuentan",
+   "say": "Mito: si ayuno, los tragos no cuentan. Sí cuentan.",
+   "show": "Mito: si ayuno, los tragos no cuentan. Sí cuentan."
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "grey": true,
+   "say": "¿Un trago ocasional frena tus resultados? Zona gris.",
+   "show": "¿Un trago ocasional frena tus resultados? Zona gris."
+  },
+  {
+   "vis": "lista",
+   "title": "SI VAS A TOMAR",
+   "items": [
+    "Nunca en ayunas",
+    "Con comida",
+    "Agua entre tragos"
+   ],
+   "icon": "✓",
+   "color": "#7ee0a8",
+   "say": "Si vas a tomar: nunca en ayunas, con comida y agua entre tragos.",
+   "show": "Si vas a tomar: nunca en ayunas, con comida y agua entre tragos."
+  },
+  {
+   "vis": "cierre",
+   "next": "AYUNO E HIDRATACIÓN",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: ayuno e hidratación.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: ayuno e hidratación."
+  }
+ ],
+ "description": "¿Ayunas 16 horas y luego te tomas unas cervezas? 👇\n\n→ Una cerveza tiene unas 150 calorías: el alcohol rompe el ayuno aunque no lo sientas como comida.\n→ Cada gramo de alcohol aporta 7 calorías, más que el azúcar (4).\n→ Mientras el hígado procesa el alcohol, usa menos grasa como energía.\n⚠️ En ayunas el alcohol pasa más rápido a la sangre y se sube más.\n⚠️ Con diabetes y medicamentos (insulina u otros que bajan el azúcar), tomar alcohol sin comer puede causar hipoglucemia peligrosa.\n❌ Mito: \"si ayuno, los tragos no cuentan\". Sí cuentan.\n⚠️ ¿Un trago ocasional frena los resultados del ayuno? Zona gris: hay pocos estudios.\n→ Si vas a tomar: nunca en ayunas, con comida y agua entre tragos. En embarazo, nada de alcohol.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Rompes tu ayuno con comida o con un trago? Te leo en comentarios.\n\nPróximo video: AYUNO E HIDRATACIÓN\n\n#ayunointermitente #ayuno #alcohol #cerveza #perderpeso #metabolismo #salud #medicina #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "¿Ayunas 16 horas y luego te tomas unas cervezas? 👇\n\n→ Una cerveza tiene unas 150 calorías: el alcohol rompe el ayuno aunque no lo sientas como comida.\n→ Cada gramo de alcohol aporta 7 calorías, más que el azúcar (4).\n→ Mientras el hígado procesa el alcohol, usa menos grasa como energía.\n⚠️ En ayunas el alcohol pasa más rápido a la sangre y se sube más.\n⚠️ Con diabetes y medicamentos (insulina u otros que bajan el azúcar), tomar alcohol sin comer puede causar hipoglucemia peligrosa.\n❌ Mito: \"si ayuno, los tragos no cuentan\". Sí cuentan.\n⚠️ ¿Un trago ocasional frena los resultados del ayuno? Zona gris: hay pocos estudios.\n→ Si vas a tomar: nunca en ayunas, con comida y agua entre tragos. En embarazo, nada de alcohol.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Rompes tu ayuno con comida o con un trago? Te leo en comentarios.\n\nPróximo video: AYUNO E HIDRATACIÓN\n\n#ayunointermitente #ayuno #alcohol #salud #dosisdeciencia"
+}

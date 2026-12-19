@@ -1,0 +1,671 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "HORMONAS · ESTRÓGENO",
+   "big": "50",
+   "sub": "AÑOS: EL ESTRÓGENO CAE",
+   "pause": 0.2,
+   "say": "Hacia los cincuenta, el estrógeno cae.",
+   "show": "Hacia los 50, el estrógeno cae.",
+   "start": 0.45,
+   "end": 2.587,
+   "words": [
+    {
+     "w": "Hacia",
+     "s": 0.45,
+     "e": 0.806
+    },
+    {
+     "w": "los",
+     "s": 0.806,
+     "e": 0.997
+    },
+    {
+     "w": "50,",
+     "s": 0.997,
+     "e": 1.519
+    },
+    {
+     "w": "el",
+     "s": 1.519,
+     "e": 1.709
+    },
+    {
+     "w": "estrógeno",
+     "s": 1.709,
+     "e": 2.397
+    },
+    {
+     "w": "cae.",
+     "s": 2.397,
+     "e": 2.587
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "NO SOLO LA REGLA",
+   "say": "No solo regula la menstruación: también cuida tus huesos y tus vasos.",
+   "show": "No solo regula la menstruación: también cuida tus huesos y tus vasos.",
+   "start": 2.787,
+   "end": 6.631,
+   "words": [
+    {
+     "w": "No",
+     "s": 2.787,
+     "e": 2.981
+    },
+    {
+     "w": "solo",
+     "s": 2.981,
+     "e": 3.344
+    },
+    {
+     "w": "regula",
+     "s": 3.344,
+     "e": 3.875
+    },
+    {
+     "w": "la",
+     "s": 3.875,
+     "e": 4.069
+    },
+    {
+     "w": "menstruación:",
+     "s": 4.069,
+     "e": 4.6
+    },
+    {
+     "w": "también",
+     "s": 4.6,
+     "e": 4.962
+    },
+    {
+     "w": "cuida",
+     "s": 4.962,
+     "e": 5.325
+    },
+    {
+     "w": "tus",
+     "s": 5.325,
+     "e": 5.519
+    },
+    {
+     "w": "huesos",
+     "s": 5.519,
+     "e": 5.881
+    },
+    {
+     "w": "y",
+     "s": 5.881,
+     "e": 6.075
+    },
+    {
+     "w": "tus",
+     "s": 6.075,
+     "e": 6.269
+    },
+    {
+     "w": "vasos.",
+     "s": 6.269,
+     "e": 6.631
+    }
+   ]
+  },
+  {
+   "vis": "barras",
+   "label": "ESTRÓGENO",
+   "from": 0.8,
+   "to": 0.15,
+   "color": "#73eff7",
+   "say": "En la menopausia, los ovarios casi dejan de fabricarlo.",
+   "show": "En la menopausia, los ovarios casi dejan de fabricarlo.",
+   "start": 6.911,
+   "end": 10.094,
+   "words": [
+    {
+     "w": "En",
+     "s": 6.911,
+     "e": 7.091
+    },
+    {
+     "w": "la",
+     "s": 7.091,
+     "e": 7.271
+    },
+    {
+     "w": "menopausia,",
+     "s": 7.271,
+     "e": 7.92
+    },
+    {
+     "w": "los",
+     "s": 7.92,
+     "e": 8.1
+    },
+    {
+     "w": "ovarios",
+     "s": 8.1,
+     "e": 8.593
+    },
+    {
+     "w": "casi",
+     "s": 8.593,
+     "e": 8.929
+    },
+    {
+     "w": "dejan",
+     "s": 8.929,
+     "e": 9.265
+    },
+    {
+     "w": "de",
+     "s": 9.265,
+     "e": 9.445
+    },
+    {
+     "w": "fabricarlo.",
+     "s": 9.445,
+     "e": 10.094
+    }
+   ]
+  },
+  {
+   "vis": "nivel",
+   "label": "HUESO",
+   "from": 0.85,
+   "to": 0.55,
+   "say": "En los primeros años después, el hueso se pierde más rápido.",
+   "show": "En los primeros años después, el hueso se pierde más rápido.",
+   "start": 10.374,
+   "end": 13.727,
+   "words": [
+    {
+     "w": "En",
+     "s": 10.374,
+     "e": 10.561
+    },
+    {
+     "w": "los",
+     "s": 10.561,
+     "e": 10.748
+    },
+    {
+     "w": "primeros",
+     "s": 10.748,
+     "e": 11.259
+    },
+    {
+     "w": "años",
+     "s": 11.259,
+     "e": 11.608
+    },
+    {
+     "w": "después,",
+     "s": 11.608,
+     "e": 11.957
+    },
+    {
+     "w": "el",
+     "s": 11.957,
+     "e": 12.144
+    },
+    {
+     "w": "hueso",
+     "s": 12.144,
+     "e": 12.493
+    },
+    {
+     "w": "se",
+     "s": 12.493,
+     "e": 12.68
+    },
+    {
+     "w": "pierde",
+     "s": 12.68,
+     "e": 13.029
+    },
+    {
+     "w": "más",
+     "s": 13.029,
+     "e": 13.216
+    },
+    {
+     "w": "rápido.",
+     "s": 13.216,
+     "e": 13.727
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "ANTES",
+    "text": "Menos infartos"
+   },
+   "b": {
+    "title": "DESPUÉS",
+    "text": "La ventaja se acorta"
+   },
+   "say": "Antes, las mujeres tienen menos infartos que los hombres de su edad; después, menos ventaja.",
+   "show": "Antes, las mujeres tienen menos infartos que los hombres de su edad; después, menos ventaja.",
+   "start": 14.007,
+   "end": 19.11,
+   "words": [
+    {
+     "w": "Antes,",
+     "s": 14.007,
+     "e": 14.37
+    },
+    {
+     "w": "las",
+     "s": 14.37,
+     "e": 14.564
+    },
+    {
+     "w": "mujeres",
+     "s": 14.564,
+     "e": 15.095
+    },
+    {
+     "w": "tienen",
+     "s": 15.095,
+     "e": 15.458
+    },
+    {
+     "w": "menos",
+     "s": 15.458,
+     "e": 15.821
+    },
+    {
+     "w": "infartos",
+     "s": 15.821,
+     "e": 16.352
+    },
+    {
+     "w": "que",
+     "s": 16.352,
+     "e": 16.546
+    },
+    {
+     "w": "los",
+     "s": 16.546,
+     "e": 16.74
+    },
+    {
+     "w": "hombres",
+     "s": 16.74,
+     "e": 17.103
+    },
+    {
+     "w": "de",
+     "s": 17.103,
+     "e": 17.297
+    },
+    {
+     "w": "su",
+     "s": 17.297,
+     "e": 17.491
+    },
+    {
+     "w": "edad;",
+     "s": 17.491,
+     "e": 17.853
+    },
+    {
+     "w": "después,",
+     "s": 17.853,
+     "e": 18.216
+    },
+    {
+     "w": "menos",
+     "s": 18.216,
+     "e": 18.579
+    },
+    {
+     "w": "ventaja.",
+     "s": 18.579,
+     "e": 19.11
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "Los hombres no tienen estrógeno",
+   "say": "Mito: los hombres no tienen estrógeno. Sí tienen, y también protege sus huesos.",
+   "show": "Mito: los hombres no tienen estrógeno. Sí tienen, y también protege sus huesos.",
+   "start": 19.39,
+   "end": 23.896,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 19.39,
+     "e": 19.763
+    },
+    {
+     "w": "los",
+     "s": 19.763,
+     "e": 19.963
+    },
+    {
+     "w": "hombres",
+     "s": 19.963,
+     "e": 20.336
+    },
+    {
+     "w": "no",
+     "s": 20.336,
+     "e": 20.536
+    },
+    {
+     "w": "tienen",
+     "s": 20.536,
+     "e": 20.909
+    },
+    {
+     "w": "estrógeno.",
+     "s": 20.909,
+     "e": 21.63
+    },
+    {
+     "w": "Sí",
+     "s": 21.63,
+     "e": 21.829
+    },
+    {
+     "w": "tienen,",
+     "s": 21.829,
+     "e": 22.203
+    },
+    {
+     "w": "y",
+     "s": 22.203,
+     "e": 22.402
+    },
+    {
+     "w": "también",
+     "s": 22.402,
+     "e": 22.776
+    },
+    {
+     "w": "protege",
+     "s": 22.776,
+     "e": 23.323
+    },
+    {
+     "w": "sus",
+     "s": 23.323,
+     "e": 23.522
+    },
+    {
+     "w": "huesos.",
+     "s": 23.522,
+     "e": 23.895
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "!",
+   "text": "CON TU MÉDICO",
+   "color": "#ffc46b",
+   "say": "¿Terapia hormonal? Depende de tu edad y tu historia: se decide con tu médico.",
+   "show": "¿Terapia hormonal? Depende de tu edad y tu historia: se decide con tu médico.",
+   "start": 24.175,
+   "end": 28.403,
+   "words": [
+    {
+     "w": "¿Terapia",
+     "s": 24.175,
+     "e": 24.633
+    },
+    {
+     "w": "hormonal?",
+     "s": 24.633,
+     "e": 25.091
+    },
+    {
+     "w": "Depende",
+     "s": 25.091,
+     "e": 25.548
+    },
+    {
+     "w": "de",
+     "s": 25.548,
+     "e": 25.716
+    },
+    {
+     "w": "tu",
+     "s": 25.716,
+     "e": 25.883
+    },
+    {
+     "w": "edad",
+     "s": 25.883,
+     "e": 26.195
+    },
+    {
+     "w": "y",
+     "s": 26.195,
+     "e": 26.362
+    },
+    {
+     "w": "tu",
+     "s": 26.362,
+     "e": 26.529
+    },
+    {
+     "w": "historia:",
+     "s": 26.529,
+     "e": 26.987
+    },
+    {
+     "w": "se",
+     "s": 26.987,
+     "e": 27.154
+    },
+    {
+     "w": "decide",
+     "s": 27.154,
+     "e": 27.612
+    },
+    {
+     "w": "con",
+     "s": 27.612,
+     "e": 27.779
+    },
+    {
+     "w": "tu",
+     "s": 27.779,
+     "e": 27.946
+    },
+    {
+     "w": "médico.",
+     "s": 27.946,
+     "e": 28.403
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA SI",
+   "items": [
+    "Sangrado tras menopausia",
+    "Bochornos intensos",
+    "Fractura con golpe leve"
+   ],
+   "icon": "!",
+   "color": "#ffc46b",
+   "say": "Consulta si sangras tras la menopausia, tienes bochornos intensos o una fractura con un golpe leve.",
+   "show": "Consulta si sangras tras la menopausia, tienes bochornos intensos o una fractura con un golpe leve.",
+   "start": 28.683,
+   "end": 34.234,
+   "words": [
+    {
+     "w": "Consulta",
+     "s": 28.683,
+     "e": 29.192
+    },
+    {
+     "w": "si",
+     "s": 29.192,
+     "e": 29.377
+    },
+    {
+     "w": "sangras",
+     "s": 29.377,
+     "e": 29.724
+    },
+    {
+     "w": "tras",
+     "s": 29.724,
+     "e": 29.91
+    },
+    {
+     "w": "la",
+     "s": 29.91,
+     "e": 30.095
+    },
+    {
+     "w": "menopausia,",
+     "s": 30.095,
+     "e": 30.765
+    },
+    {
+     "w": "tienes",
+     "s": 30.765,
+     "e": 31.112
+    },
+    {
+     "w": "bochornos",
+     "s": 31.112,
+     "e": 31.62
+    },
+    {
+     "w": "intensos",
+     "s": 31.62,
+     "e": 32.128
+    },
+    {
+     "w": "o",
+     "s": 32.128,
+     "e": 32.314
+    },
+    {
+     "w": "una",
+     "s": 32.314,
+     "e": 32.661
+    },
+    {
+     "w": "fractura",
+     "s": 32.661,
+     "e": 33.169
+    },
+    {
+     "w": "con",
+     "s": 33.169,
+     "e": 33.355
+    },
+    {
+     "w": "un",
+     "s": 33.355,
+     "e": 33.54
+    },
+    {
+     "w": "golpe",
+     "s": 33.54,
+     "e": 33.887
+    },
+    {
+     "w": "leve.",
+     "s": 33.887,
+     "e": 34.234
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "PICOS DE GLUCOSA",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: picos de glucosa.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: picos de glucosa.",
+   "start": 34.514,
+   "end": 38.849,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 34.514,
+     "e": 35.018
+    },
+    {
+     "w": "tu",
+     "s": 35.018,
+     "e": 35.202
+    },
+    {
+     "w": "ventana",
+     "s": 35.202,
+     "e": 35.706
+    },
+    {
+     "w": "en",
+     "s": 35.706,
+     "e": 35.89
+    },
+    {
+     "w": "el",
+     "s": 35.89,
+     "e": 36.074
+    },
+    {
+     "w": "link",
+     "s": 36.074,
+     "e": 36.258
+    },
+    {
+     "w": "de",
+     "s": 36.258,
+     "e": 36.442
+    },
+    {
+     "w": "mi",
+     "s": 36.442,
+     "e": 36.625
+    },
+    {
+     "w": "perfil.",
+     "s": 36.625,
+     "e": 36.969
+    },
+    {
+     "w": "Sígueme",
+     "s": 36.969,
+     "e": 37.473
+    },
+    {
+     "w": "para:",
+     "s": 37.473,
+     "e": 37.817
+    },
+    {
+     "w": "picos",
+     "s": 37.817,
+     "e": 38.161
+    },
+    {
+     "w": "de",
+     "s": 38.161,
+     "e": 38.345
+    },
+    {
+     "w": "glucosa.",
+     "s": 38.345,
+     "e": 38.849
+    }
+   ]
+  }
+ ],
+ "total": 40.24879166666667,
+ "scene3d": "molecule"
+}

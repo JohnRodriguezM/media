@@ -1,0 +1,663 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO Y ALCOHOL",
+   "big": "150",
+   "sub": "CALORÍAS POR CERVEZA",
+   "pause": 0.2,
+   "say": "Una cerveza: unas ciento cincuenta calorías.",
+   "show": "Una cerveza: unas 150 calorías.",
+   "start": 0.45,
+   "end": 3.099,
+   "words": [
+    {
+     "w": "Una",
+     "s": 0.45,
+     "e": 0.836
+    },
+    {
+     "w": "cerveza:",
+     "s": 0.836,
+     "e": 1.402
+    },
+    {
+     "w": "unas",
+     "s": 1.402,
+     "e": 1.788
+    },
+    {
+     "w": "150",
+     "s": 1.788,
+     "e": 2.534
+    },
+    {
+     "w": "calorías.",
+     "s": 2.534,
+     "e": 3.099
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "ROMPE EL AYUNO",
+   "say": "El alcohol rompe el ayuno, aunque no parezca comida.",
+   "show": "El alcohol rompe el ayuno, aunque no parezca comida.",
+   "start": 3.299,
+   "end": 6.29,
+   "words": [
+    {
+     "w": "El",
+     "s": 3.299,
+     "e": 3.468
+    },
+    {
+     "w": "alcohol",
+     "s": 3.468,
+     "e": 3.931
+    },
+    {
+     "w": "rompe",
+     "s": 3.931,
+     "e": 4.247
+    },
+    {
+     "w": "el",
+     "s": 4.247,
+     "e": 4.416
+    },
+    {
+     "w": "ayuno,",
+     "s": 4.416,
+     "e": 4.879
+    },
+    {
+     "w": "aunque",
+     "s": 4.879,
+     "e": 5.195
+    },
+    {
+     "w": "no",
+     "s": 5.195,
+     "e": 5.364
+    },
+    {
+     "w": "parezca",
+     "s": 5.364,
+     "e": 5.827
+    },
+    {
+     "w": "comida.",
+     "s": 5.827,
+     "e": 6.29
+    }
+   ]
+  },
+  {
+   "vis": "dato",
+   "label": "CADA GRAMO DE ALCOHOL",
+   "value": "7",
+   "unit": "CALORÍAS",
+   "say": "Cada gramo de alcohol aporta siete calorías, más que el azúcar.",
+   "show": "Cada gramo de alcohol aporta 7 calorías, más que el azúcar.",
+   "start": 6.57,
+   "end": 10.051,
+   "words": [
+    {
+     "w": "Cada",
+     "s": 6.57,
+     "e": 6.887
+    },
+    {
+     "w": "gramo",
+     "s": 6.887,
+     "e": 7.203
+    },
+    {
+     "w": "de",
+     "s": 7.203,
+     "e": 7.372
+    },
+    {
+     "w": "alcohol",
+     "s": 7.372,
+     "e": 7.836
+    },
+    {
+     "w": "aporta",
+     "s": 7.836,
+     "e": 8.3
+    },
+    {
+     "w": "7",
+     "s": 8.3,
+     "e": 8.616
+    },
+    {
+     "w": "calorías,",
+     "s": 8.616,
+     "e": 9.08
+    },
+    {
+     "w": "más",
+     "s": 9.08,
+     "e": 9.249
+    },
+    {
+     "w": "que",
+     "s": 9.249,
+     "e": 9.418
+    },
+    {
+     "w": "el",
+     "s": 9.418,
+     "e": 9.587
+    },
+    {
+     "w": "azúcar.",
+     "s": 9.587,
+     "e": 10.051
+    }
+   ]
+  },
+  {
+   "vis": "nivel",
+   "label": "USO DE GRASA",
+   "from": 0.8,
+   "to": 0.3,
+   "say": "Mientras tu hígado procesa el alcohol, usa menos grasa como energía.",
+   "show": "Mientras tu hígado procesa el alcohol, usa menos grasa como energía.",
+   "start": 10.331,
+   "end": 14.282,
+   "words": [
+    {
+     "w": "Mientras",
+     "s": 10.331,
+     "e": 10.662
+    },
+    {
+     "w": "tu",
+     "s": 10.662,
+     "e": 10.839
+    },
+    {
+     "w": "hígado",
+     "s": 10.839,
+     "e": 11.325
+    },
+    {
+     "w": "procesa",
+     "s": 11.325,
+     "e": 11.81
+    },
+    {
+     "w": "el",
+     "s": 11.81,
+     "e": 11.987
+    },
+    {
+     "w": "alcohol,",
+     "s": 11.987,
+     "e": 12.472
+    },
+    {
+     "w": "usa",
+     "s": 12.472,
+     "e": 12.803
+    },
+    {
+     "w": "menos",
+     "s": 12.803,
+     "e": 13.134
+    },
+    {
+     "w": "grasa",
+     "s": 13.134,
+     "e": 13.465
+    },
+    {
+     "w": "como",
+     "s": 13.465,
+     "e": 13.797
+    },
+    {
+     "w": "energía.",
+     "s": 13.797,
+     "e": 14.282
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "EN AYUNAS",
+    "text": "Sube más rápido"
+   },
+   "b": {
+    "title": "CON COMIDA",
+    "text": "Sube más lento"
+   },
+   "say": "En ayunas, el alcohol pasa más rápido a la sangre y se sube más.",
+   "show": "En ayunas, el alcohol pasa más rápido a la sangre y se sube más.",
+   "start": 14.562,
+   "end": 18.145,
+   "words": [
+    {
+     "w": "En",
+     "s": 14.562,
+     "e": 14.726
+    },
+    {
+     "w": "ayunas,",
+     "s": 14.726,
+     "e": 15.176
+    },
+    {
+     "w": "el",
+     "s": 15.176,
+     "e": 15.34
+    },
+    {
+     "w": "alcohol",
+     "s": 15.34,
+     "e": 15.79
+    },
+    {
+     "w": "pasa",
+     "s": 15.79,
+     "e": 16.097
+    },
+    {
+     "w": "más",
+     "s": 16.097,
+     "e": 16.261
+    },
+    {
+     "w": "rápido",
+     "s": 16.261,
+     "e": 16.71
+    },
+    {
+     "w": "a",
+     "s": 16.71,
+     "e": 16.875
+    },
+    {
+     "w": "la",
+     "s": 16.875,
+     "e": 17.039
+    },
+    {
+     "w": "sangre",
+     "s": 17.039,
+     "e": 17.346
+    },
+    {
+     "w": "y",
+     "s": 17.346,
+     "e": 17.51
+    },
+    {
+     "w": "se",
+     "s": 17.51,
+     "e": 17.674
+    },
+    {
+     "w": "sube",
+     "s": 17.674,
+     "e": 17.981
+    },
+    {
+     "w": "más.",
+     "s": 17.981,
+     "e": 18.145
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "!",
+   "text": "AZÚCAR BAJA",
+   "color": "#ff8a8a",
+   "say": "Con diabetes y medicamentos, tomar sin comer puede bajar peligrosamente el azúcar.",
+   "show": "Con diabetes y medicamentos, tomar sin comer puede bajar peligrosamente el azúcar.",
+   "start": 18.425,
+   "end": 23.164,
+   "words": [
+    {
+     "w": "Con",
+     "s": 18.425,
+     "e": 18.602
+    },
+    {
+     "w": "diabetes",
+     "s": 18.602,
+     "e": 19.087
+    },
+    {
+     "w": "y",
+     "s": 19.087,
+     "e": 19.264
+    },
+    {
+     "w": "medicamentos,",
+     "s": 19.264,
+     "e": 20.056
+    },
+    {
+     "w": "tomar",
+     "s": 20.056,
+     "e": 20.387
+    },
+    {
+     "w": "sin",
+     "s": 20.387,
+     "e": 20.564
+    },
+    {
+     "w": "comer",
+     "s": 20.564,
+     "e": 20.895
+    },
+    {
+     "w": "puede",
+     "s": 20.895,
+     "e": 21.226
+    },
+    {
+     "w": "bajar",
+     "s": 21.226,
+     "e": 21.556
+    },
+    {
+     "w": "peligrosamente",
+     "s": 21.556,
+     "e": 22.503
+    },
+    {
+     "w": "el",
+     "s": 22.503,
+     "e": 22.68
+    },
+    {
+     "w": "azúcar.",
+     "s": 22.68,
+     "e": 23.164
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "Si ayuno, los tragos no cuentan",
+   "say": "Mito: si ayuno, los tragos no cuentan. Sí cuentan.",
+   "show": "Mito: si ayuno, los tragos no cuentan. Sí cuentan.",
+   "start": 23.444,
+   "end": 26.2,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 23.444,
+     "e": 23.807
+    },
+    {
+     "w": "si",
+     "s": 23.807,
+     "e": 24.0
+    },
+    {
+     "w": "ayuno,",
+     "s": 24.0,
+     "e": 24.531
+    },
+    {
+     "w": "los",
+     "s": 24.531,
+     "e": 24.725
+    },
+    {
+     "w": "tragos",
+     "s": 24.725,
+     "e": 25.088
+    },
+    {
+     "w": "no",
+     "s": 25.088,
+     "e": 25.281
+    },
+    {
+     "w": "cuentan.",
+     "s": 25.281,
+     "e": 25.644
+    },
+    {
+     "w": "Sí",
+     "s": 25.644,
+     "e": 25.838
+    },
+    {
+     "w": "cuentan.",
+     "s": 25.838,
+     "e": 26.2
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "grey": true,
+   "say": "¿Un trago ocasional frena tus resultados? Zona gris.",
+   "show": "¿Un trago ocasional frena tus resultados? Zona gris.",
+   "start": 26.48,
+   "end": 29.535,
+   "words": [
+    {
+     "w": "¿Un",
+     "s": 26.48,
+     "e": 26.673
+    },
+    {
+     "w": "trago",
+     "s": 26.673,
+     "e": 27.034
+    },
+    {
+     "w": "ocasional",
+     "s": 27.034,
+     "e": 27.731
+    },
+    {
+     "w": "frena",
+     "s": 27.731,
+     "e": 28.091
+    },
+    {
+     "w": "tus",
+     "s": 28.091,
+     "e": 28.284
+    },
+    {
+     "w": "resultados?",
+     "s": 28.284,
+     "e": 28.981
+    },
+    {
+     "w": "Zona",
+     "s": 28.981,
+     "e": 29.342
+    },
+    {
+     "w": "gris.",
+     "s": 29.342,
+     "e": 29.535
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "SI VAS A TOMAR",
+   "items": [
+    "Nunca en ayunas",
+    "Con comida",
+    "Agua entre tragos"
+   ],
+   "icon": "✓",
+   "color": "#7ee0a8",
+   "say": "Si vas a tomar: nunca en ayunas, con comida y agua entre tragos.",
+   "show": "Si vas a tomar: nunca en ayunas, con comida y agua entre tragos.",
+   "start": 29.815,
+   "end": 33.396,
+   "words": [
+    {
+     "w": "Si",
+     "s": 29.815,
+     "e": 29.987
+    },
+    {
+     "w": "vas",
+     "s": 29.987,
+     "e": 30.159
+    },
+    {
+     "w": "a",
+     "s": 30.159,
+     "e": 30.331
+    },
+    {
+     "w": "tomar:",
+     "s": 30.331,
+     "e": 30.652
+    },
+    {
+     "w": "nunca",
+     "s": 30.652,
+     "e": 30.974
+    },
+    {
+     "w": "en",
+     "s": 30.974,
+     "e": 31.146
+    },
+    {
+     "w": "ayunas,",
+     "s": 31.146,
+     "e": 31.617
+    },
+    {
+     "w": "con",
+     "s": 31.617,
+     "e": 31.789
+    },
+    {
+     "w": "comida",
+     "s": 31.789,
+     "e": 32.26
+    },
+    {
+     "w": "y",
+     "s": 32.26,
+     "e": 32.432
+    },
+    {
+     "w": "agua",
+     "s": 32.432,
+     "e": 32.753
+    },
+    {
+     "w": "entre",
+     "s": 32.753,
+     "e": 33.075
+    },
+    {
+     "w": "tragos.",
+     "s": 33.075,
+     "e": 33.397
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "AYUNO E HIDRATACIÓN",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: ayuno e hidratación.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: ayuno e hidratación.",
+   "start": 33.676,
+   "end": 38.161,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 33.676,
+     "e": 34.162
+    },
+    {
+     "w": "tu",
+     "s": 34.162,
+     "e": 34.339
+    },
+    {
+     "w": "ventana",
+     "s": 34.339,
+     "e": 34.824
+    },
+    {
+     "w": "en",
+     "s": 34.824,
+     "e": 35.002
+    },
+    {
+     "w": "el",
+     "s": 35.002,
+     "e": 35.179
+    },
+    {
+     "w": "link",
+     "s": 35.179,
+     "e": 35.356
+    },
+    {
+     "w": "de",
+     "s": 35.356,
+     "e": 35.533
+    },
+    {
+     "w": "mi",
+     "s": 35.533,
+     "e": 35.71
+    },
+    {
+     "w": "perfil.",
+     "s": 35.71,
+     "e": 36.042
+    },
+    {
+     "w": "Sígueme",
+     "s": 36.042,
+     "e": 36.527
+    },
+    {
+     "w": "para:",
+     "s": 36.527,
+     "e": 36.858
+    },
+    {
+     "w": "ayuno",
+     "s": 36.858,
+     "e": 37.344
+    },
+    {
+     "w": "e",
+     "s": 37.344,
+     "e": 37.521
+    },
+    {
+     "w": "hidratación.",
+     "s": 37.521,
+     "e": 38.161
+    }
+   ]
+  }
+ ],
+ "total": 39.560541666666666,
+ "scene3d": "cell"
+}
