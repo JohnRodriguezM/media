@@ -1,0 +1,84 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO E HIDRATACIÓN",
+   "big": "16h",
+   "sub": "¿Y EL AGUA?",
+   "pause": 0.2,
+   "say": "Dieciséis horas de ayuno. ¿Y el agua?",
+   "show": "16 horas de ayuno. ¿Y el agua?",
+   "size": 250
+  },
+  {
+   "vis": "texto",
+   "label": "NO ROMPE EL AYUNO",
+   "say": "El agua sola no rompe el ayuno: tómala sin miedo.",
+   "show": "El agua sola no rompe el ayuno: tómala sin miedo."
+  },
+  {
+   "vis": "dato",
+   "label": "DE TU AGUA VIENE",
+   "value": "≈20",
+   "unit": "% DE LA COMIDA",
+   "say": "Y ojo: cerca del veinte por ciento de tu agua llega con la comida.",
+   "show": "Y ojo: cerca del 20% de tu agua llega con la comida."
+  },
+  {
+   "vis": "nivel",
+   "label": "SODIO Y AGUA",
+   "from": 0.8,
+   "to": 0.45,
+   "say": "Al bajar la insulina, tus riñones sueltan más sodio y agua.",
+   "show": "Al bajar la insulina, tus riñones sueltan más sodio y agua."
+  },
+  {
+   "vis": "lista",
+   "title": "PUEDE FALTARTE AGUA",
+   "items": [
+    "Dolor de cabeza",
+    "Mareo al pararte",
+    "Orina oscura"
+   ],
+   "icon": "!",
+   "color": "#ffb86b",
+   "say": "Señales de que puede faltarte agua: dolor de cabeza, mareo al pararte y orina oscura.",
+   "show": "Señales de que puede faltarte agua: dolor de cabeza, mareo al pararte y orina oscura."
+  },
+  {
+   "vis": "mito",
+   "text": "8 vasos exactos para todos",
+   "say": "Mito: todos necesitamos ocho vasos exactos. Depende del calor, tu cuerpo y tu actividad.",
+   "show": "Mito: todos necesitamos 8 vasos exactos. Depende del calor, tu cuerpo y tu actividad."
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "grey": true,
+   "say": "¿Tomar mucha agua quita el hambre del ayuno? Zona gris.",
+   "show": "¿Tomar mucha agua quita el hambre del ayuno? Zona gris."
+  },
+  {
+   "vis": "sello",
+   "mark": "!",
+   "text": "CONSULTA",
+   "color": "#ff8a8a",
+   "say": "Con problemas del corazón o del riñón, pregunta a tu médico cuánta agua tomar.",
+   "show": "Con problemas del corazón o del riñón, pregunta a tu médico cuánta agua tomar."
+  },
+  {
+   "vis": "cierre",
+   "next": "3 MITOS DEL AYUNO",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: tres mitos del ayuno.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: 3 mitos del ayuno."
+  }
+ ],
+ "description": "¿Ayunas 16 horas y te olvidas del agua? 👇\n\n→ El agua sola no rompe el ayuno: puedes tomarla durante toda la ventana.\n→ Cerca del 20% del agua que recibes en el día llega con la comida: si no comes, también dejas de recibir esa parte.\n→ Al bajar la insulina, los riñones eliminan más sodio y agua; por eso al inicio de un ayuno es común orinar más.\n⚠️ Señales de que puede faltarte agua: dolor de cabeza, mareo al ponerte de pie, orina oscura.\n❌ Mito: \"todos necesitamos 8 vasos exactos\". Depende del calor, de tu cuerpo y de tu actividad; la sed y el color de la orina orientan.\n⚠️ ¿Tomar mucha agua quita el hambre del ayuno? Zona gris: los estudios son pocos y mixtos.\n⚠️ Si tienes problemas del corazón o del riñón (o tomas diuréticos), pregúntale a tu médico cuánta agua tomar. Con diabetes con medicamentos, embarazo, lactancia o TCA, consulta antes de ayunar.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Cuántos vasos de agua tomas en tus horas de ayuno? Te leo en comentarios.\n\nPróximo video: 3 MITOS DEL AYUNO\n\n#ayunointermitente #ayuno #hidratacion #agua #perderpeso #metabolismo #salud #medicina #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "¿Ayunas 16 horas y te olvidas del agua? 👇\n\n→ El agua sola no rompe el ayuno: puedes tomarla durante toda la ventana.\n→ Cerca del 20% del agua que recibes en el día llega con la comida: si no comes, también dejas de recibir esa parte.\n→ Al bajar la insulina, los riñones eliminan más sodio y agua; por eso al inicio de un ayuno es común orinar más.\n⚠️ Señales de que puede faltarte agua: dolor de cabeza, mareo al ponerte de pie, orina oscura.\n❌ Mito: \"todos necesitamos 8 vasos exactos\". Depende del calor, de tu cuerpo y de tu actividad; la sed y el color de la orina orientan.\n⚠️ ¿Tomar mucha agua quita el hambre del ayuno? Zona gris: los estudios son pocos y mixtos.\n⚠️ Si tienes problemas del corazón o del riñón (o tomas diuréticos), pregúntale a tu médico cuánta agua tomar. Con diabetes con medicamentos, embarazo, lactancia o TCA, consulta antes de ayunar.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Cuántos vasos de agua tomas en tus horas de ayuno? Te leo en comentarios.\n\nPróximo video: 3 MITOS DEL AYUNO\n\n#ayunointermitente #ayuno #hidratacion #salud #dosisdeciencia"
+}

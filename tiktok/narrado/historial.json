@@ -508,5 +508,25 @@
   "promete": "PICOS DE GLUCOSA",
   "zernio_post_id": null,
   "instagram_post_id": null
+ },
+ {
+  "fecha": "2026-12-20",
+  "franja": "A",
+  "slug": "2026-12-20-a-ayuno-e-hidratacion",
+  "serie": "Ayuno",
+  "tema": "Ayuno e hidratación (cumple la promesa 'AYUNO E HIDRATACIÓN'): 16 h ¿y el agua?, el agua sola no rompe el ayuno, ≈20% del agua llega con la comida, al bajar la insulina los riñones sueltan más sodio y agua, señales: dolor de cabeza/mareo al pararse/orina oscura, mito '8 vasos exactos para todos' (depende de calor, cuerpo y actividad), ¿mucha agua quita el hambre? zona gris, con problemas de corazón o riñón preguntar al médico cuánta agua",
+  "promete": "3 MITOS DEL AYUNO",
+  "zernio_post_id": null,
+  "instagram_post_id": null
+ },
+ {
+  "fecha": "2026-12-20",
+  "franja": "B",
+  "slug": "2026-12-20-b-sueno-y-memoria",
+  "serie": "Sueño y cerebro",
+  "tema": "Sueño y memoria (cumple la promesa 'SUEÑO Y MEMORIA'): 1 noche sin dormir y la memoria lo nota, al dormir el cerebro repasa lo del día y lo guarda, sin dormir cuesta más aprender cosas nuevas al día siguiente, adultos 7 h o más, el sueño profundo parece la etapa más ligada a guardar datos y hechos, mito 'trasnochar estudiando rinde más', dormir poco por años se asocia con más demencia pero causa = zona gris, horario fijo/cuarto oscuro/café temprano, consultar si olvidos crecientes o ronquido fuerte y despertar cansado",
+  "promete": "LOS CICLOS DEL SUEÑO",
+  "zernio_post_id": null,
+  "instagram_post_id": null
  }
 ]

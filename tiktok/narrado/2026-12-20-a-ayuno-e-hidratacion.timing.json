@@ -1,0 +1,657 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO E HIDRATACIÓN",
+   "big": "16h",
+   "sub": "¿Y EL AGUA?",
+   "pause": 0.2,
+   "say": "Dieciséis horas de ayuno. ¿Y el agua?",
+   "show": "16 horas de ayuno. ¿Y el agua?",
+   "size": 250,
+   "start": 0.45,
+   "end": 2.638,
+   "words": [
+    {
+     "w": "16",
+     "s": 0.45,
+     "e": 0.941
+    },
+    {
+     "w": "horas",
+     "s": 0.941,
+     "e": 1.275
+    },
+    {
+     "w": "de",
+     "s": 1.275,
+     "e": 1.455
+    },
+    {
+     "w": "ayuno.",
+     "s": 1.455,
+     "e": 1.945
+    },
+    {
+     "w": "¿Y",
+     "s": 1.945,
+     "e": 2.124
+    },
+    {
+     "w": "el",
+     "s": 2.124,
+     "e": 2.303
+    },
+    {
+     "w": "agua?",
+     "s": 2.303,
+     "e": 2.638
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "NO ROMPE EL AYUNO",
+   "say": "El agua sola no rompe el ayuno: tómala sin miedo.",
+   "show": "El agua sola no rompe el ayuno: tómala sin miedo.",
+   "start": 2.838,
+   "end": 5.488,
+   "words": [
+    {
+     "w": "El",
+     "s": 2.838,
+     "e": 2.995
+    },
+    {
+     "w": "agua",
+     "s": 2.995,
+     "e": 3.287
+    },
+    {
+     "w": "sola",
+     "s": 3.287,
+     "e": 3.579
+    },
+    {
+     "w": "no",
+     "s": 3.579,
+     "e": 3.735
+    },
+    {
+     "w": "rompe",
+     "s": 3.735,
+     "e": 4.027
+    },
+    {
+     "w": "el",
+     "s": 4.027,
+     "e": 4.183
+    },
+    {
+     "w": "ayuno:",
+     "s": 4.183,
+     "e": 4.611
+    },
+    {
+     "w": "tómala",
+     "s": 4.611,
+     "e": 5.039
+    },
+    {
+     "w": "sin",
+     "s": 5.039,
+     "e": 5.195
+    },
+    {
+     "w": "miedo.",
+     "s": 5.195,
+     "e": 5.488
+    }
+   ]
+  },
+  {
+   "vis": "dato",
+   "label": "DE TU AGUA VIENE",
+   "value": "≈20",
+   "unit": "% DE LA COMIDA",
+   "say": "Y ojo: cerca del veinte por ciento de tu agua llega con la comida.",
+   "show": "Y ojo: cerca del 20% de tu agua llega con la comida.",
+   "start": 5.768,
+   "end": 9.291,
+   "words": [
+    {
+     "w": "Y",
+     "s": 5.768,
+     "e": 5.953
+    },
+    {
+     "w": "ojo:",
+     "s": 5.953,
+     "e": 6.301
+    },
+    {
+     "w": "cerca",
+     "s": 6.301,
+     "e": 6.649
+    },
+    {
+     "w": "del",
+     "s": 6.649,
+     "e": 6.834
+    },
+    {
+     "w": "20%",
+     "s": 6.834,
+     "e": 7.344
+    },
+    {
+     "w": "de",
+     "s": 7.344,
+     "e": 7.53
+    },
+    {
+     "w": "tu",
+     "s": 7.53,
+     "e": 7.715
+    },
+    {
+     "w": "agua",
+     "s": 7.715,
+     "e": 8.063
+    },
+    {
+     "w": "llega",
+     "s": 8.063,
+     "e": 8.41
+    },
+    {
+     "w": "con",
+     "s": 8.41,
+     "e": 8.596
+    },
+    {
+     "w": "la",
+     "s": 8.596,
+     "e": 8.782
+    },
+    {
+     "w": "comida.",
+     "s": 8.782,
+     "e": 9.291
+    }
+   ]
+  },
+  {
+   "vis": "nivel",
+   "label": "SODIO Y AGUA",
+   "from": 0.8,
+   "to": 0.45,
+   "say": "Al bajar la insulina, tus riñones sueltan más sodio y agua.",
+   "show": "Al bajar la insulina, tus riñones sueltan más sodio y agua.",
+   "start": 9.571,
+   "end": 12.903,
+   "words": [
+    {
+     "w": "Al",
+     "s": 9.571,
+     "e": 9.748
+    },
+    {
+     "w": "bajar",
+     "s": 9.748,
+     "e": 10.079
+    },
+    {
+     "w": "la",
+     "s": 10.079,
+     "e": 10.256
+    },
+    {
+     "w": "insulina,",
+     "s": 10.256,
+     "e": 10.895
+    },
+    {
+     "w": "tus",
+     "s": 10.895,
+     "e": 11.072
+    },
+    {
+     "w": "riñones",
+     "s": 11.072,
+     "e": 11.557
+    },
+    {
+     "w": "sueltan",
+     "s": 11.557,
+     "e": 11.888
+    },
+    {
+     "w": "más",
+     "s": 11.888,
+     "e": 12.065
+    },
+    {
+     "w": "sodio",
+     "s": 12.065,
+     "e": 12.396
+    },
+    {
+     "w": "y",
+     "s": 12.396,
+     "e": 12.573
+    },
+    {
+     "w": "agua.",
+     "s": 12.573,
+     "e": 12.903
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "PUEDE FALTARTE AGUA",
+   "items": [
+    "Dolor de cabeza",
+    "Mareo al pararte",
+    "Orina oscura"
+   ],
+   "icon": "!",
+   "color": "#ffb86b",
+   "say": "Señales de que puede faltarte agua: dolor de cabeza, mareo al pararte y orina oscura.",
+   "show": "Señales de que puede faltarte agua: dolor de cabeza, mareo al pararte y orina oscura.",
+   "start": 13.183,
+   "end": 17.838,
+   "words": [
+    {
+     "w": "Señales",
+     "s": 13.183,
+     "e": 13.624
+    },
+    {
+     "w": "de",
+     "s": 13.624,
+     "e": 13.785
+    },
+    {
+     "w": "que",
+     "s": 13.785,
+     "e": 13.946
+    },
+    {
+     "w": "puede",
+     "s": 13.946,
+     "e": 14.247
+    },
+    {
+     "w": "faltarte",
+     "s": 14.247,
+     "e": 14.688
+    },
+    {
+     "w": "agua:",
+     "s": 14.688,
+     "e": 14.989
+    },
+    {
+     "w": "dolor",
+     "s": 14.989,
+     "e": 15.29
+    },
+    {
+     "w": "de",
+     "s": 15.29,
+     "e": 15.451
+    },
+    {
+     "w": "cabeza,",
+     "s": 15.451,
+     "e": 15.892
+    },
+    {
+     "w": "mareo",
+     "s": 15.892,
+     "e": 16.193
+    },
+    {
+     "w": "al",
+     "s": 16.193,
+     "e": 16.354
+    },
+    {
+     "w": "pararte",
+     "s": 16.354,
+     "e": 16.795
+    },
+    {
+     "w": "y",
+     "s": 16.795,
+     "e": 16.956
+    },
+    {
+     "w": "orina",
+     "s": 16.956,
+     "e": 17.397
+    },
+    {
+     "w": "oscura.",
+     "s": 17.397,
+     "e": 17.838
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "8 vasos exactos para todos",
+   "say": "Mito: todos necesitamos ocho vasos exactos. Depende del calor, tu cuerpo y tu actividad.",
+   "show": "Mito: todos necesitamos 8 vasos exactos. Depende del calor, tu cuerpo y tu actividad.",
+   "start": 18.118,
+   "end": 23.242,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 18.118,
+     "e": 18.451
+    },
+    {
+     "w": "todos",
+     "s": 18.451,
+     "e": 18.784
+    },
+    {
+     "w": "necesitamos",
+     "s": 18.784,
+     "e": 19.581
+    },
+    {
+     "w": "8",
+     "s": 19.581,
+     "e": 19.914
+    },
+    {
+     "w": "vasos",
+     "s": 19.914,
+     "e": 20.247
+    },
+    {
+     "w": "exactos.",
+     "s": 20.247,
+     "e": 20.734
+    },
+    {
+     "w": "Depende",
+     "s": 20.734,
+     "e": 21.222
+    },
+    {
+     "w": "del",
+     "s": 21.222,
+     "e": 21.4
+    },
+    {
+     "w": "calor,",
+     "s": 21.4,
+     "e": 21.733
+    },
+    {
+     "w": "tu",
+     "s": 21.733,
+     "e": 21.911
+    },
+    {
+     "w": "cuerpo",
+     "s": 21.911,
+     "e": 22.244
+    },
+    {
+     "w": "y",
+     "s": 22.244,
+     "e": 22.422
+    },
+    {
+     "w": "tu",
+     "s": 22.422,
+     "e": 22.6
+    },
+    {
+     "w": "actividad.",
+     "s": 22.6,
+     "e": 23.242
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "grey": true,
+   "say": "¿Tomar mucha agua quita el hambre del ayuno? Zona gris.",
+   "show": "¿Tomar mucha agua quita el hambre del ayuno? Zona gris.",
+   "start": 23.522,
+   "end": 26.427,
+   "words": [
+    {
+     "w": "¿Tomar",
+     "s": 23.522,
+     "e": 23.842
+    },
+    {
+     "w": "mucha",
+     "s": 23.842,
+     "e": 24.163
+    },
+    {
+     "w": "agua",
+     "s": 24.163,
+     "e": 24.483
+    },
+    {
+     "w": "quita",
+     "s": 24.483,
+     "e": 24.803
+    },
+    {
+     "w": "el",
+     "s": 24.803,
+     "e": 24.975
+    },
+    {
+     "w": "hambre",
+     "s": 24.975,
+     "e": 25.295
+    },
+    {
+     "w": "del",
+     "s": 25.295,
+     "e": 25.466
+    },
+    {
+     "w": "ayuno?",
+     "s": 25.466,
+     "e": 25.936
+    },
+    {
+     "w": "Zona",
+     "s": 25.936,
+     "e": 26.256
+    },
+    {
+     "w": "gris.",
+     "s": 26.256,
+     "e": 26.427
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "!",
+   "text": "CONSULTA",
+   "color": "#ff8a8a",
+   "say": "Con problemas del corazón o del riñón, pregunta a tu médico cuánta agua tomar.",
+   "show": "Con problemas del corazón o del riñón, pregunta a tu médico cuánta agua tomar.",
+   "start": 26.707,
+   "end": 31.106,
+   "words": [
+    {
+     "w": "Con",
+     "s": 26.707,
+     "e": 26.887
+    },
+    {
+     "w": "problemas",
+     "s": 26.887,
+     "e": 27.38
+    },
+    {
+     "w": "del",
+     "s": 27.38,
+     "e": 27.56
+    },
+    {
+     "w": "corazón",
+     "s": 27.56,
+     "e": 28.054
+    },
+    {
+     "w": "o",
+     "s": 28.054,
+     "e": 28.234
+    },
+    {
+     "w": "del",
+     "s": 28.234,
+     "e": 28.414
+    },
+    {
+     "w": "riñón,",
+     "s": 28.414,
+     "e": 28.75
+    },
+    {
+     "w": "pregunta",
+     "s": 28.75,
+     "e": 29.243
+    },
+    {
+     "w": "a",
+     "s": 29.243,
+     "e": 29.423
+    },
+    {
+     "w": "tu",
+     "s": 29.423,
+     "e": 29.603
+    },
+    {
+     "w": "médico",
+     "s": 29.603,
+     "e": 30.096
+    },
+    {
+     "w": "cuánta",
+     "s": 30.096,
+     "e": 30.433
+    },
+    {
+     "w": "agua",
+     "s": 30.433,
+     "e": 30.769
+    },
+    {
+     "w": "tomar.",
+     "s": 30.769,
+     "e": 31.106
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "3 MITOS DEL AYUNO",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: tres mitos del ayuno.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: 3 mitos del ayuno.",
+   "start": 31.386,
+   "end": 35.975,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 31.386,
+     "e": 31.88
+    },
+    {
+     "w": "tu",
+     "s": 31.88,
+     "e": 32.061
+    },
+    {
+     "w": "ventana",
+     "s": 32.061,
+     "e": 32.555
+    },
+    {
+     "w": "en",
+     "s": 32.555,
+     "e": 32.735
+    },
+    {
+     "w": "el",
+     "s": 32.735,
+     "e": 32.916
+    },
+    {
+     "w": "link",
+     "s": 32.916,
+     "e": 33.096
+    },
+    {
+     "w": "de",
+     "s": 33.096,
+     "e": 33.276
+    },
+    {
+     "w": "mi",
+     "s": 33.276,
+     "e": 33.457
+    },
+    {
+     "w": "perfil.",
+     "s": 33.457,
+     "e": 33.794
+    },
+    {
+     "w": "Sígueme",
+     "s": 33.794,
+     "e": 34.288
+    },
+    {
+     "w": "para:",
+     "s": 34.288,
+     "e": 34.626
+    },
+    {
+     "w": "3",
+     "s": 34.626,
+     "e": 34.963
+    },
+    {
+     "w": "mitos",
+     "s": 34.963,
+     "e": 35.3
+    },
+    {
+     "w": "del",
+     "s": 35.3,
+     "e": 35.481
+    },
+    {
+     "w": "ayuno.",
+     "s": 35.481,
+     "e": 35.975
+    }
+   ]
+  }
+ ],
+ "total": 37.374875,
+ "scene3d": "cell"
+}

@@ -1,0 +1,90 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "molecule",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "SUEÑO Y MEMORIA",
+   "big": "1",
+   "sub": "NOCHE SIN DORMIR",
+   "pause": 0.2,
+   "say": "Una noche sin dormir: tu memoria lo nota.",
+   "show": "1 noche sin dormir: tu memoria lo nota."
+  },
+  {
+   "vis": "texto",
+   "label": "EL CEREBRO GUARDA",
+   "say": "Mientras duermes, tu cerebro repasa lo del día y lo guarda.",
+   "show": "Mientras duermes, tu cerebro repasa lo del día y lo guarda."
+  },
+  {
+   "vis": "barras",
+   "label": "APRENDER ALGO NUEVO",
+   "from": 0.85,
+   "to": 0.5,
+   "color": "#73eff7",
+   "say": "Sin dormir, al día siguiente te cuesta más aprender cosas nuevas.",
+   "show": "Sin dormir, al día siguiente te cuesta más aprender cosas nuevas."
+  },
+  {
+   "vis": "dato",
+   "label": "ADULTOS NECESITAN",
+   "value": "7+",
+   "unit": "HORAS",
+   "say": "Los adultos necesitamos siete horas o más.",
+   "show": "Los adultos necesitamos 7 horas o más."
+  },
+  {
+   "vis": "texto",
+   "label": "SUEÑO PROFUNDO",
+   "say": "El sueño profundo parece la etapa más ligada a guardar datos y hechos.",
+   "show": "El sueño profundo parece la etapa más ligada a guardar datos y hechos."
+  },
+  {
+   "vis": "mito",
+   "text": "Trasnochar estudiando rinde más",
+   "say": "Mito: trasnochar estudiando rinde más. Sin sueño, recuerdas peor.",
+   "show": "Mito: trasnochar estudiando rinde más. Sin sueño, recuerdas peor."
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "grey": true,
+   "say": "Dormir poco por años se asocia con más demencia. ¿Es la causa? Zona gris.",
+   "show": "Dormir poco por años se asocia con más demencia. ¿Es la causa? Zona gris."
+  },
+  {
+   "vis": "lista",
+   "title": "PARA TU MEMORIA",
+   "items": [
+    "Horario fijo",
+    "Cuarto oscuro",
+    "Café temprano"
+   ],
+   "icon": "✓",
+   "color": "#7ee0a8",
+   "say": "Ayúdala con horario fijo, cuarto oscuro y café temprano.",
+   "show": "Ayúdala con horario fijo, cuarto oscuro y café temprano."
+  },
+  {
+   "vis": "sello",
+   "mark": "!",
+   "text": "CONSULTA",
+   "color": "#ff8a8a",
+   "say": "Si olvidas cada vez más, o roncas fuerte y despiertas cansado, consulta.",
+   "show": "Si olvidas cada vez más, o roncas fuerte y despiertas cansado, consulta."
+  },
+  {
+   "vis": "cierre",
+   "next": "LOS CICLOS DEL SUEÑO",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: los ciclos del sueño.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: los ciclos del sueño."
+  }
+ ],
+ "description": "¿Duermes poco y sientes que se te olvida todo? 👇\n\n→ Mientras duermes, tu cerebro repasa lo que viviste en el día y lo guarda como recuerdo.\n→ Después de una noche sin dormir cuesta más aprender cosas nuevas al día siguiente.\n→ Los adultos necesitamos 7 horas o más de sueño cada noche.\n→ El sueño profundo parece la etapa más ligada a guardar datos y hechos.\n❌ Mito: \"trasnochar estudiando rinde más\". Sin sueño, recuerdas peor.\n⚠️ Dormir poco durante años se asocia con más riesgo de demencia, pero no está probado que sea la causa: zona gris.\n→ Ayuda a tu memoria: horario fijo, cuarto oscuro y café solo en la mañana.\n⚠️ Si olvidas cosas cada vez más, o roncas fuerte y despiertas cansado, consulta a tu médico.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Cuántas horas dormiste anoche? Te leo en comentarios.\n\nPróximo video: LOS CICLOS DEL SUEÑO\n\n#sueño #memoria #dormirbien #cerebro #insomnio #salud #medicina #neurociencia #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "¿Duermes poco y sientes que se te olvida todo? 👇\n\n→ Mientras duermes, tu cerebro repasa lo que viviste en el día y lo guarda como recuerdo.\n→ Después de una noche sin dormir cuesta más aprender cosas nuevas al día siguiente.\n→ Los adultos necesitamos 7 horas o más de sueño cada noche.\n→ El sueño profundo parece la etapa más ligada a guardar datos y hechos.\n❌ Mito: \"trasnochar estudiando rinde más\". Sin sueño, recuerdas peor.\n⚠️ Dormir poco durante años se asocia con más riesgo de demencia, pero no está probado que sea la causa: zona gris.\n→ Ayuda a tu memoria: horario fijo, cuarto oscuro y café solo en la mañana.\n⚠️ Si olvidas cosas cada vez más, o roncas fuerte y despiertas cansado, consulta a tu médico.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Cuántas horas dormiste anoche? Te leo en comentarios.\n\nPróximo video: LOS CICLOS DEL SUEÑO\n\n#sueño #memoria #dormirbien #salud #dosisdeciencia"
+}

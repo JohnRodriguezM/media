@@ -1,0 +1,672 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "SUEÑO Y MEMORIA",
+   "big": "1",
+   "sub": "NOCHE SIN DORMIR",
+   "pause": 0.2,
+   "say": "Una noche sin dormir: tu memoria lo nota.",
+   "show": "1 noche sin dormir: tu memoria lo nota.",
+   "start": 0.45,
+   "end": 2.715,
+   "words": [
+    {
+     "w": "1",
+     "s": 0.45,
+     "e": 0.77
+    },
+    {
+     "w": "noche",
+     "s": 0.77,
+     "e": 1.091
+    },
+    {
+     "w": "sin",
+     "s": 1.091,
+     "e": 1.262
+    },
+    {
+     "w": "dormir:",
+     "s": 1.262,
+     "e": 1.583
+    },
+    {
+     "w": "tu",
+     "s": 1.583,
+     "e": 1.754
+    },
+    {
+     "w": "memoria",
+     "s": 1.754,
+     "e": 2.223
+    },
+    {
+     "w": "lo",
+     "s": 2.223,
+     "e": 2.395
+    },
+    {
+     "w": "nota.",
+     "s": 2.395,
+     "e": 2.715
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "EL CEREBRO GUARDA",
+   "say": "Mientras duermes, tu cerebro repasa lo del día y lo guarda.",
+   "show": "Mientras duermes, tu cerebro repasa lo del día y lo guarda.",
+   "start": 2.915,
+   "end": 6.119,
+   "words": [
+    {
+     "w": "Mientras",
+     "s": 2.915,
+     "e": 3.266
+    },
+    {
+     "w": "duermes,",
+     "s": 3.266,
+     "e": 3.616
+    },
+    {
+     "w": "tu",
+     "s": 3.616,
+     "e": 3.804
+    },
+    {
+     "w": "cerebro",
+     "s": 3.804,
+     "e": 4.318
+    },
+    {
+     "w": "repasa",
+     "s": 4.318,
+     "e": 4.831
+    },
+    {
+     "w": "lo",
+     "s": 4.831,
+     "e": 5.019
+    },
+    {
+     "w": "del",
+     "s": 5.019,
+     "e": 5.206
+    },
+    {
+     "w": "día",
+     "s": 5.206,
+     "e": 5.394
+    },
+    {
+     "w": "y",
+     "s": 5.394,
+     "e": 5.581
+    },
+    {
+     "w": "lo",
+     "s": 5.581,
+     "e": 5.769
+    },
+    {
+     "w": "guarda.",
+     "s": 5.769,
+     "e": 6.119
+    }
+   ]
+  },
+  {
+   "vis": "barras",
+   "label": "APRENDER ALGO NUEVO",
+   "from": 0.85,
+   "to": 0.5,
+   "color": "#73eff7",
+   "say": "Sin dormir, al día siguiente te cuesta más aprender cosas nuevas.",
+   "show": "Sin dormir, al día siguiente te cuesta más aprender cosas nuevas.",
+   "start": 6.399,
+   "end": 10.03,
+   "words": [
+    {
+     "w": "Sin",
+     "s": 6.399,
+     "e": 6.602
+    },
+    {
+     "w": "dormir,",
+     "s": 6.602,
+     "e": 6.98
+    },
+    {
+     "w": "al",
+     "s": 6.98,
+     "e": 7.182
+    },
+    {
+     "w": "día",
+     "s": 7.182,
+     "e": 7.384
+    },
+    {
+     "w": "siguiente",
+     "s": 7.384,
+     "e": 7.938
+    },
+    {
+     "w": "te",
+     "s": 7.938,
+     "e": 8.14
+    },
+    {
+     "w": "cuesta",
+     "s": 8.14,
+     "e": 8.518
+    },
+    {
+     "w": "más",
+     "s": 8.518,
+     "e": 8.72
+    },
+    {
+     "w": "aprender",
+     "s": 8.72,
+     "e": 9.274
+    },
+    {
+     "w": "cosas",
+     "s": 9.274,
+     "e": 9.652
+    },
+    {
+     "w": "nuevas.",
+     "s": 9.652,
+     "e": 10.03
+    }
+   ]
+  },
+  {
+   "vis": "dato",
+   "label": "ADULTOS NECESITAN",
+   "value": "7+",
+   "unit": "HORAS",
+   "say": "Los adultos necesitamos siete horas o más.",
+   "show": "Los adultos necesitamos 7 horas o más.",
+   "start": 10.31,
+   "end": 12.894,
+   "words": [
+    {
+     "w": "Los",
+     "s": 10.31,
+     "e": 10.495
+    },
+    {
+     "w": "adultos",
+     "s": 10.495,
+     "e": 11.002
+    },
+    {
+     "w": "necesitamos",
+     "s": 11.002,
+     "e": 11.831
+    },
+    {
+     "w": "7",
+     "s": 11.831,
+     "e": 12.177
+    },
+    {
+     "w": "horas",
+     "s": 12.177,
+     "e": 12.523
+    },
+    {
+     "w": "o",
+     "s": 12.523,
+     "e": 12.709
+    },
+    {
+     "w": "más.",
+     "s": 12.709,
+     "e": 12.894
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "SUEÑO PROFUNDO",
+   "say": "El sueño profundo parece la etapa más ligada a guardar datos y hechos.",
+   "show": "El sueño profundo parece la etapa más ligada a guardar datos y hechos.",
+   "start": 13.174,
+   "end": 17.208,
+   "words": [
+    {
+     "w": "El",
+     "s": 13.174,
+     "e": 13.346
+    },
+    {
+     "w": "sueño",
+     "s": 13.346,
+     "e": 13.668
+    },
+    {
+     "w": "profundo",
+     "s": 13.668,
+     "e": 14.139
+    },
+    {
+     "w": "parece",
+     "s": 14.139,
+     "e": 14.611
+    },
+    {
+     "w": "la",
+     "s": 14.611,
+     "e": 14.783
+    },
+    {
+     "w": "etapa",
+     "s": 14.783,
+     "e": 15.255
+    },
+    {
+     "w": "más",
+     "s": 15.255,
+     "e": 15.427
+    },
+    {
+     "w": "ligada",
+     "s": 15.427,
+     "e": 15.898
+    },
+    {
+     "w": "a",
+     "s": 15.898,
+     "e": 16.07
+    },
+    {
+     "w": "guardar",
+     "s": 16.07,
+     "e": 16.392
+    },
+    {
+     "w": "datos",
+     "s": 16.392,
+     "e": 16.714
+    },
+    {
+     "w": "y",
+     "s": 16.714,
+     "e": 16.886
+    },
+    {
+     "w": "hechos.",
+     "s": 16.886,
+     "e": 17.208
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "Trasnochar estudiando rinde más",
+   "say": "Mito: trasnochar estudiando rinde más. Sin sueño, recuerdas peor.",
+   "show": "Mito: trasnochar estudiando rinde más. Sin sueño, recuerdas peor.",
+   "start": 17.488,
+   "end": 21.29,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 17.488,
+     "e": 17.89
+    },
+    {
+     "w": "trasnochar",
+     "s": 17.89,
+     "e": 18.478
+    },
+    {
+     "w": "estudiando",
+     "s": 18.478,
+     "e": 19.253
+    },
+    {
+     "w": "rinde",
+     "s": 19.253,
+     "e": 19.655
+    },
+    {
+     "w": "más.",
+     "s": 19.655,
+     "e": 19.87
+    },
+    {
+     "w": "Sin",
+     "s": 19.87,
+     "e": 20.085
+    },
+    {
+     "w": "sueño,",
+     "s": 20.085,
+     "e": 20.486
+    },
+    {
+     "w": "recuerdas",
+     "s": 20.486,
+     "e": 21.075
+    },
+    {
+     "w": "peor.",
+     "s": 21.075,
+     "e": 21.29
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "grey": true,
+   "say": "Dormir poco por años se asocia con más demencia. ¿Es la causa? Zona gris.",
+   "show": "Dormir poco por años se asocia con más demencia. ¿Es la causa? Zona gris.",
+   "start": 21.57,
+   "end": 25.883,
+   "words": [
+    {
+     "w": "Dormir",
+     "s": 21.57,
+     "e": 21.939
+    },
+    {
+     "w": "poco",
+     "s": 21.939,
+     "e": 22.308
+    },
+    {
+     "w": "por",
+     "s": 22.308,
+     "e": 22.506
+    },
+    {
+     "w": "años",
+     "s": 22.506,
+     "e": 22.876
+    },
+    {
+     "w": "se",
+     "s": 22.876,
+     "e": 23.073
+    },
+    {
+     "w": "asocia",
+     "s": 23.073,
+     "e": 23.615
+    },
+    {
+     "w": "con",
+     "s": 23.615,
+     "e": 23.812
+    },
+    {
+     "w": "más",
+     "s": 23.812,
+     "e": 24.01
+    },
+    {
+     "w": "demencia.",
+     "s": 24.01,
+     "e": 24.551
+    },
+    {
+     "w": "¿Es",
+     "s": 24.551,
+     "e": 24.749
+    },
+    {
+     "w": "la",
+     "s": 24.749,
+     "e": 24.946
+    },
+    {
+     "w": "causa?",
+     "s": 24.946,
+     "e": 25.316
+    },
+    {
+     "w": "Zona",
+     "s": 25.316,
+     "e": 25.685
+    },
+    {
+     "w": "gris.",
+     "s": 25.685,
+     "e": 25.883
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "PARA TU MEMORIA",
+   "items": [
+    "Horario fijo",
+    "Cuarto oscuro",
+    "Café temprano"
+   ],
+   "icon": "✓",
+   "color": "#7ee0a8",
+   "say": "Ayúdala con horario fijo, cuarto oscuro y café temprano.",
+   "show": "Ayúdala con horario fijo, cuarto oscuro y café temprano.",
+   "start": 26.163,
+   "end": 29.345,
+   "words": [
+    {
+     "w": "Ayúdala",
+     "s": 26.163,
+     "e": 26.754
+    },
+    {
+     "w": "con",
+     "s": 26.754,
+     "e": 26.918
+    },
+    {
+     "w": "horario",
+     "s": 26.918,
+     "e": 27.366
+    },
+    {
+     "w": "fijo,",
+     "s": 27.366,
+     "e": 27.672
+    },
+    {
+     "w": "cuarto",
+     "s": 27.672,
+     "e": 27.978
+    },
+    {
+     "w": "oscuro",
+     "s": 27.978,
+     "e": 28.427
+    },
+    {
+     "w": "y",
+     "s": 28.427,
+     "e": 28.591
+    },
+    {
+     "w": "café",
+     "s": 28.591,
+     "e": 28.897
+    },
+    {
+     "w": "temprano.",
+     "s": 28.897,
+     "e": 29.345
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "!",
+   "text": "CONSULTA",
+   "color": "#ff8a8a",
+   "say": "Si olvidas cada vez más, o roncas fuerte y despiertas cansado, consulta.",
+   "show": "Si olvidas cada vez más, o roncas fuerte y despiertas cansado, consulta.",
+   "start": 29.625,
+   "end": 33.764,
+   "words": [
+    {
+     "w": "Si",
+     "s": 29.625,
+     "e": 29.817
+    },
+    {
+     "w": "olvidas",
+     "s": 29.817,
+     "e": 30.343
+    },
+    {
+     "w": "cada",
+     "s": 30.343,
+     "e": 30.702
+    },
+    {
+     "w": "vez",
+     "s": 30.702,
+     "e": 30.894
+    },
+    {
+     "w": "más,",
+     "s": 30.894,
+     "e": 31.086
+    },
+    {
+     "w": "o",
+     "s": 31.086,
+     "e": 31.277
+    },
+    {
+     "w": "roncas",
+     "s": 31.277,
+     "e": 31.636
+    },
+    {
+     "w": "fuerte",
+     "s": 31.636,
+     "e": 31.995
+    },
+    {
+     "w": "y",
+     "s": 31.995,
+     "e": 32.187
+    },
+    {
+     "w": "despiertas",
+     "s": 32.187,
+     "e": 32.712
+    },
+    {
+     "w": "cansado,",
+     "s": 32.712,
+     "e": 33.238
+    },
+    {
+     "w": "consulta.",
+     "s": 33.238,
+     "e": 33.764
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "LOS CICLOS DEL SUEÑO",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: los ciclos del sueño.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: los ciclos del sueño.",
+   "start": 34.044,
+   "end": 38.442,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 34.044,
+     "e": 34.552
+    },
+    {
+     "w": "tu",
+     "s": 34.552,
+     "e": 34.738
+    },
+    {
+     "w": "ventana",
+     "s": 34.738,
+     "e": 35.246
+    },
+    {
+     "w": "en",
+     "s": 35.246,
+     "e": 35.432
+    },
+    {
+     "w": "el",
+     "s": 35.432,
+     "e": 35.618
+    },
+    {
+     "w": "link",
+     "s": 35.618,
+     "e": 35.803
+    },
+    {
+     "w": "de",
+     "s": 35.803,
+     "e": 35.989
+    },
+    {
+     "w": "mi",
+     "s": 35.989,
+     "e": 36.174
+    },
+    {
+     "w": "perfil.",
+     "s": 36.174,
+     "e": 36.521
+    },
+    {
+     "w": "Sígueme",
+     "s": 36.521,
+     "e": 37.03
+    },
+    {
+     "w": "para:",
+     "s": 37.03,
+     "e": 37.377
+    },
+    {
+     "w": "los",
+     "s": 37.377,
+     "e": 37.563
+    },
+    {
+     "w": "ciclos",
+     "s": 37.563,
+     "e": 37.91
+    },
+    {
+     "w": "del",
+     "s": 37.91,
+     "e": 38.095
+    },
+    {
+     "w": "sueño.",
+     "s": 38.095,
+     "e": 38.442
+    }
+   ]
+  }
+ ],
+ "total": 39.842375,
+ "scene3d": "molecule"
+}
