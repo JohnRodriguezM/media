@@ -1,0 +1,88 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO",
+   "big": "3",
+   "sub": "MITOS QUE QUIZÁ CREES",
+   "pause": 0.2,
+   "size": 300,
+   "say": "Tres mitos del ayuno que quizá crees.",
+   "show": "3 mitos del ayuno que quizá crees."
+  },
+  {
+   "vis": "mito",
+   "text": "Ayunar apaga tu metabolismo",
+   "say": "Mito uno: ayunar apaga tu metabolismo.",
+   "show": "Mito 1: ayunar apaga tu metabolismo."
+  },
+  {
+   "vis": "nivel",
+   "label": "GASTO EN REPOSO",
+   "from": 0.75,
+   "to": 0.7,
+   "h": 16,
+   "say": "En ayunos de doce a dieciséis horas, tu gasto en reposo no se desploma.",
+   "show": "En ayunos de 12 a 16 horas, tu gasto en reposo no se desploma."
+  },
+  {
+   "vis": "mito",
+   "text": "Comer 6 veces lo acelera",
+   "say": "Mito dos: comer seis veces al día acelera el metabolismo.",
+   "show": "Mito 2: comer 6 veces al día acelera el metabolismo."
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "3 COMIDAS",
+    "text": "Gasto parecido"
+   },
+   "b": {
+    "title": "6 COMIDAS",
+    "text": "Gasto parecido"
+   },
+   "say": "Con las mismas calorías, comer tres o seis veces da un gasto parecido.",
+   "show": "Con las mismas calorías, comer 3 o 6 veces da un gasto parecido."
+  },
+  {
+   "vis": "texto",
+   "label": "¿SIN DESAYUNO ENGORDAS?",
+   "say": "Mito tres: saltarte el desayuno engorda. En estudios controlados, desayunar no ayudó a bajar de peso.",
+   "show": "Mito 3: saltarte el desayuno engorda. En estudios controlados, desayunar no ayudó a bajar de peso."
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "grey": true,
+   "say": "¿Comer más temprano en el día ayuda más? Zona gris.",
+   "show": "¿Comer más temprano en el día ayuda más? Zona gris."
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA ANTES",
+   "items": [
+    "Diabetes con medicamentos",
+    "Embarazo o lactancia",
+    "Trastorno alimentario"
+   ],
+   "icon": "!",
+   "color": "#ffb86b",
+   "say": "Si tienes diabetes con medicamentos, embarazo, lactancia o un trastorno alimentario, consulta antes de ayunar.",
+   "show": "Si tienes diabetes con medicamentos, embarazo, lactancia o un trastorno alimentario, consulta antes de ayunar."
+  },
+  {
+   "vis": "cierre",
+   "next": "¿CENAR TARDE ENGORDA?",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: ¿cenar tarde engorda?",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: ¿cenar tarde engorda?"
+  }
+ ],
+ "description": "¿Crees alguno de estos 3 mitos del ayuno? 👇\n\n❌ Mito 1: \"ayunar apaga tu metabolismo\". En ayunos de 12 a 16 horas, el gasto de energía en reposo no se desploma.\n❌ Mito 2: \"comer 6 veces al día acelera el metabolismo\". Con las mismas calorías, comer 3 o 6 veces da un gasto parecido.\n❌ Mito 3: \"saltarte el desayuno engorda\". En estudios controlados, desayunar no ayudó a bajar de peso; lo que más pesa es lo que comes en el día.\n⚠️ ¿Comer más temprano en el día ayuda más que comer tarde? Zona gris: hay estudios a favor, pero son pequeños y mixtos.\n⚠️ Si tienes diabetes con medicamentos, embarazo, lactancia o un trastorno alimentario, consulta con tu médico antes de ayunar. Ayunos de más de 24 horas, solo con supervisión médica.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Cuál de los 3 mitos creías? Te leo en comentarios.\n\nPróximo video: ¿CENAR TARDE ENGORDA?\n\n#ayunointermitente #ayuno #mitos #metabolismo #perderpeso #desayuno #salud #medicina #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "¿Crees alguno de estos 3 mitos del ayuno? 👇\n\n❌ Mito 1: \"ayunar apaga tu metabolismo\". En ayunos de 12 a 16 horas, el gasto de energía en reposo no se desploma.\n❌ Mito 2: \"comer 6 veces al día acelera el metabolismo\". Con las mismas calorías, comer 3 o 6 veces da un gasto parecido.\n❌ Mito 3: \"saltarte el desayuno engorda\". En estudios controlados, desayunar no ayudó a bajar de peso; lo que más pesa es lo que comes en el día.\n⚠️ ¿Comer más temprano en el día ayuda más que comer tarde? Zona gris: hay estudios a favor, pero son pequeños y mixtos.\n⚠️ Si tienes diabetes con medicamentos, embarazo, lactancia o un trastorno alimentario, consulta con tu médico antes de ayunar. Ayunos de más de 24 horas, solo con supervisión médica.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Cuál de los 3 mitos creías? Te leo en comentarios.\n\nPróximo video: ¿CENAR TARDE ENGORDA?\n\n#ayunointermitente #ayuno #metabolismo #salud #dosisdeciencia"
+}

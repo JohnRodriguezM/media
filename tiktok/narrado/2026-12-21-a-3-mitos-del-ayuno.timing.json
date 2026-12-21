@@ -1,0 +1,646 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO",
+   "big": "3",
+   "sub": "MITOS QUE QUIZÁ CREES",
+   "pause": 0.2,
+   "size": 300,
+   "say": "Tres mitos del ayuno que quizá crees.",
+   "show": "3 mitos del ayuno que quizá crees.",
+   "start": 0.45,
+   "end": 2.676,
+   "words": [
+    {
+     "w": "3",
+     "s": 0.45,
+     "e": 0.817
+    },
+    {
+     "w": "mitos",
+     "s": 0.817,
+     "e": 1.183
+    },
+    {
+     "w": "del",
+     "s": 1.183,
+     "e": 1.379
+    },
+    {
+     "w": "ayuno",
+     "s": 1.379,
+     "e": 1.917
+    },
+    {
+     "w": "que",
+     "s": 1.917,
+     "e": 2.113
+    },
+    {
+     "w": "quizá",
+     "s": 2.113,
+     "e": 2.48
+    },
+    {
+     "w": "crees.",
+     "s": 2.48,
+     "e": 2.676
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "Ayunar apaga tu metabolismo",
+   "say": "Mito uno: ayunar apaga tu metabolismo.",
+   "show": "Mito 1: ayunar apaga tu metabolismo.",
+   "start": 2.876,
+   "end": 5.266,
+   "words": [
+    {
+     "w": "Mito",
+     "s": 2.876,
+     "e": 3.18
+    },
+    {
+     "w": "1:",
+     "s": 3.18,
+     "e": 3.484
+    },
+    {
+     "w": "ayunar",
+     "s": 3.484,
+     "e": 3.929
+    },
+    {
+     "w": "apaga",
+     "s": 3.929,
+     "e": 4.375
+    },
+    {
+     "w": "tu",
+     "s": 4.375,
+     "e": 4.537
+    },
+    {
+     "w": "metabolismo.",
+     "s": 4.537,
+     "e": 5.266
+    }
+   ]
+  },
+  {
+   "vis": "nivel",
+   "label": "GASTO EN REPOSO",
+   "from": 0.75,
+   "to": 0.7,
+   "h": 16,
+   "say": "En ayunos de doce a dieciséis horas, tu gasto en reposo no se desploma.",
+   "show": "En ayunos de 12 a 16 horas, tu gasto en reposo no se desploma.",
+   "start": 5.546,
+   "end": 9.453,
+   "words": [
+    {
+     "w": "En",
+     "s": 5.546,
+     "e": 5.705
+    },
+    {
+     "w": "ayunos",
+     "s": 5.705,
+     "e": 6.144
+    },
+    {
+     "w": "de",
+     "s": 6.144,
+     "e": 6.303
+    },
+    {
+     "w": "12",
+     "s": 6.303,
+     "e": 6.742
+    },
+    {
+     "w": "a",
+     "s": 6.742,
+     "e": 6.901
+    },
+    {
+     "w": "16",
+     "s": 6.901,
+     "e": 7.34
+    },
+    {
+     "w": "horas,",
+     "s": 7.34,
+     "e": 7.639
+    },
+    {
+     "w": "tu",
+     "s": 7.639,
+     "e": 7.798
+    },
+    {
+     "w": "gasto",
+     "s": 7.798,
+     "e": 8.097
+    },
+    {
+     "w": "en",
+     "s": 8.097,
+     "e": 8.257
+    },
+    {
+     "w": "reposo",
+     "s": 8.257,
+     "e": 8.696
+    },
+    {
+     "w": "no",
+     "s": 8.696,
+     "e": 8.855
+    },
+    {
+     "w": "se",
+     "s": 8.855,
+     "e": 9.015
+    },
+    {
+     "w": "desploma.",
+     "s": 9.015,
+     "e": 9.453
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "Comer 6 veces lo acelera",
+   "say": "Mito dos: comer seis veces al día acelera el metabolismo.",
+   "show": "Mito 2: comer 6 veces al día acelera el metabolismo.",
+   "start": 9.733,
+   "end": 13.172,
+   "words": [
+    {
+     "w": "Mito",
+     "s": 9.733,
+     "e": 10.048
+    },
+    {
+     "w": "2:",
+     "s": 10.048,
+     "e": 10.363
+    },
+    {
+     "w": "comer",
+     "s": 10.363,
+     "e": 10.677
+    },
+    {
+     "w": "6",
+     "s": 10.677,
+     "e": 10.992
+    },
+    {
+     "w": "veces",
+     "s": 10.992,
+     "e": 11.306
+    },
+    {
+     "w": "al",
+     "s": 11.306,
+     "e": 11.475
+    },
+    {
+     "w": "día",
+     "s": 11.475,
+     "e": 11.643
+    },
+    {
+     "w": "acelera",
+     "s": 11.643,
+     "e": 12.25
+    },
+    {
+     "w": "el",
+     "s": 12.25,
+     "e": 12.419
+    },
+    {
+     "w": "metabolismo.",
+     "s": 12.419,
+     "e": 13.172
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "3 COMIDAS",
+    "text": "Gasto parecido"
+   },
+   "b": {
+    "title": "6 COMIDAS",
+    "text": "Gasto parecido"
+   },
+   "say": "Con las mismas calorías, comer tres o seis veces da un gasto parecido.",
+   "show": "Con las mismas calorías, comer 3 o 6 veces da un gasto parecido.",
+   "start": 13.452,
+   "end": 17.424,
+   "words": [
+    {
+     "w": "Con",
+     "s": 13.452,
+     "e": 13.628
+    },
+    {
+     "w": "las",
+     "s": 13.628,
+     "e": 13.804
+    },
+    {
+     "w": "mismas",
+     "s": 13.804,
+     "e": 14.133
+    },
+    {
+     "w": "calorías,",
+     "s": 14.133,
+     "e": 14.615
+    },
+    {
+     "w": "comer",
+     "s": 14.615,
+     "e": 14.945
+    },
+    {
+     "w": "3",
+     "s": 14.945,
+     "e": 15.274
+    },
+    {
+     "w": "o",
+     "s": 15.274,
+     "e": 15.45
+    },
+    {
+     "w": "6",
+     "s": 15.45,
+     "e": 15.779
+    },
+    {
+     "w": "veces",
+     "s": 15.779,
+     "e": 16.108
+    },
+    {
+     "w": "da",
+     "s": 16.108,
+     "e": 16.284
+    },
+    {
+     "w": "un",
+     "s": 16.284,
+     "e": 16.46
+    },
+    {
+     "w": "gasto",
+     "s": 16.46,
+     "e": 16.789
+    },
+    {
+     "w": "parecido.",
+     "s": 16.789,
+     "e": 17.424
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "¿SIN DESAYUNO ENGORDAS?",
+   "say": "Mito tres: saltarte el desayuno engorda. En estudios controlados, desayunar no ayudó a bajar de peso.",
+   "show": "Mito 3: saltarte el desayuno engorda. En estudios controlados, desayunar no ayudó a bajar de peso.",
+   "start": 17.704,
+   "end": 23.511,
+   "words": [
+    {
+     "w": "Mito",
+     "s": 17.704,
+     "e": 18.021
+    },
+    {
+     "w": "3:",
+     "s": 18.021,
+     "e": 18.338
+    },
+    {
+     "w": "saltarte",
+     "s": 18.338,
+     "e": 18.802
+    },
+    {
+     "w": "el",
+     "s": 18.802,
+     "e": 18.972
+    },
+    {
+     "w": "desayuno",
+     "s": 18.972,
+     "e": 19.583
+    },
+    {
+     "w": "engorda.",
+     "s": 19.583,
+     "e": 20.047
+    },
+    {
+     "w": "En",
+     "s": 20.047,
+     "e": 20.217
+    },
+    {
+     "w": "estudios",
+     "s": 20.217,
+     "e": 20.681
+    },
+    {
+     "w": "controlados,",
+     "s": 20.681,
+     "e": 21.293
+    },
+    {
+     "w": "desayunar",
+     "s": 21.293,
+     "e": 21.904
+    },
+    {
+     "w": "no",
+     "s": 21.904,
+     "e": 22.074
+    },
+    {
+     "w": "ayudó",
+     "s": 22.074,
+     "e": 22.538
+    },
+    {
+     "w": "a",
+     "s": 22.538,
+     "e": 22.708
+    },
+    {
+     "w": "bajar",
+     "s": 22.708,
+     "e": 23.024
+    },
+    {
+     "w": "de",
+     "s": 23.024,
+     "e": 23.194
+    },
+    {
+     "w": "peso.",
+     "s": 23.194,
+     "e": 23.511
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "grey": true,
+   "say": "¿Comer más temprano en el día ayuda más? Zona gris.",
+   "show": "¿Comer más temprano en el día ayuda más? Zona gris.",
+   "start": 23.791,
+   "end": 26.679,
+   "words": [
+    {
+     "w": "¿Comer",
+     "s": 23.791,
+     "e": 24.146
+    },
+    {
+     "w": "más",
+     "s": 24.146,
+     "e": 24.335
+    },
+    {
+     "w": "temprano",
+     "s": 24.335,
+     "e": 24.855
+    },
+    {
+     "w": "en",
+     "s": 24.855,
+     "e": 25.045
+    },
+    {
+     "w": "el",
+     "s": 25.045,
+     "e": 25.235
+    },
+    {
+     "w": "día",
+     "s": 25.235,
+     "e": 25.425
+    },
+    {
+     "w": "ayuda",
+     "s": 25.425,
+     "e": 25.944
+    },
+    {
+     "w": "más?",
+     "s": 25.944,
+     "e": 26.134
+    },
+    {
+     "w": "Zona",
+     "s": 26.134,
+     "e": 26.489
+    },
+    {
+     "w": "gris.",
+     "s": 26.489,
+     "e": 26.679
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA ANTES",
+   "items": [
+    "Diabetes con medicamentos",
+    "Embarazo o lactancia",
+    "Trastorno alimentario"
+   ],
+   "icon": "!",
+   "color": "#ffb86b",
+   "say": "Si tienes diabetes con medicamentos, embarazo, lactancia o un trastorno alimentario, consulta antes de ayunar.",
+   "show": "Si tienes diabetes con medicamentos, embarazo, lactancia o un trastorno alimentario, consulta antes de ayunar.",
+   "start": 26.959,
+   "end": 33.317,
+   "words": [
+    {
+     "w": "Si",
+     "s": 26.959,
+     "e": 27.141
+    },
+    {
+     "w": "tienes",
+     "s": 27.141,
+     "e": 27.48
+    },
+    {
+     "w": "diabetes",
+     "s": 27.48,
+     "e": 27.978
+    },
+    {
+     "w": "con",
+     "s": 27.978,
+     "e": 28.159
+    },
+    {
+     "w": "medicamentos,",
+     "s": 28.159,
+     "e": 28.973
+    },
+    {
+     "w": "embarazo,",
+     "s": 28.973,
+     "e": 29.629
+    },
+    {
+     "w": "lactancia",
+     "s": 29.629,
+     "e": 30.126
+    },
+    {
+     "w": "o",
+     "s": 30.126,
+     "e": 30.308
+    },
+    {
+     "w": "un",
+     "s": 30.308,
+     "e": 30.49
+    },
+    {
+     "w": "trastorno",
+     "s": 30.49,
+     "e": 30.987
+    },
+    {
+     "w": "alimentario,",
+     "s": 30.987,
+     "e": 31.801
+    },
+    {
+     "w": "consulta",
+     "s": 31.801,
+     "e": 32.298
+    },
+    {
+     "w": "antes",
+     "s": 32.298,
+     "e": 32.638
+    },
+    {
+     "w": "de",
+     "s": 32.638,
+     "e": 32.82
+    },
+    {
+     "w": "ayunar.",
+     "s": 32.82,
+     "e": 33.317
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "¿CENAR TARDE ENGORDA?",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: ¿cenar tarde engorda?",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: ¿cenar tarde engorda?",
+   "start": 33.597,
+   "end": 38.103,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 33.597,
+     "e": 34.102
+    },
+    {
+     "w": "tu",
+     "s": 34.102,
+     "e": 34.287
+    },
+    {
+     "w": "ventana",
+     "s": 34.287,
+     "e": 34.792
+    },
+    {
+     "w": "en",
+     "s": 34.792,
+     "e": 34.976
+    },
+    {
+     "w": "el",
+     "s": 34.976,
+     "e": 35.161
+    },
+    {
+     "w": "link",
+     "s": 35.161,
+     "e": 35.345
+    },
+    {
+     "w": "de",
+     "s": 35.345,
+     "e": 35.529
+    },
+    {
+     "w": "mi",
+     "s": 35.529,
+     "e": 35.714
+    },
+    {
+     "w": "perfil.",
+     "s": 35.714,
+     "e": 36.058
+    },
+    {
+     "w": "Sígueme",
+     "s": 36.058,
+     "e": 36.564
+    },
+    {
+     "w": "para:",
+     "s": 36.564,
+     "e": 36.908
+    },
+    {
+     "w": "¿cenar",
+     "s": 36.908,
+     "e": 37.253
+    },
+    {
+     "w": "tarde",
+     "s": 37.253,
+     "e": 37.598
+    },
+    {
+     "w": "engorda?",
+     "s": 37.598,
+     "e": 38.103
+    }
+   ]
+  }
+ ],
+ "total": 39.50275,
+ "scene3d": "cell"
+}

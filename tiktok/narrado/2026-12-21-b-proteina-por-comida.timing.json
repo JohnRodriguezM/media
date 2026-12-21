@@ -1,0 +1,680 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "EJERCICIO Y MÚSCULO",
+   "big": "30g",
+   "sub": "DE PROTEÍNA POR COMIDA",
+   "pause": 0.2,
+   "size": 250,
+   "say": "¿Treinta gramos de proteína en cada comida?",
+   "show": "¿30 gramos de proteína en cada comida?",
+   "start": 0.45,
+   "end": 2.952,
+   "words": [
+    {
+     "w": "¿30",
+     "s": 0.45,
+     "e": 0.941
+    },
+    {
+     "w": "gramos",
+     "s": 0.941,
+     "e": 1.276
+    },
+    {
+     "w": "de",
+     "s": 1.276,
+     "e": 1.456
+    },
+    {
+     "w": "proteína",
+     "s": 1.456,
+     "e": 1.947
+    },
+    {
+     "w": "en",
+     "s": 1.947,
+     "e": 2.126
+    },
+    {
+     "w": "cada",
+     "s": 2.126,
+     "e": 2.461
+    },
+    {
+     "w": "comida?",
+     "s": 2.461,
+     "e": 2.952
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "DESAYUNO",
+    "text": "Poca proteína"
+   },
+   "b": {
+    "title": "CENA",
+    "text": "Casi toda"
+   },
+   "say": "Muchos comemos poca proteína en el desayuno y casi toda en la cena.",
+   "show": "Muchos comemos poca proteína en el desayuno y casi toda en la cena.",
+   "start": 3.152,
+   "end": 6.954,
+   "words": [
+    {
+     "w": "Muchos",
+     "s": 3.152,
+     "e": 3.455
+    },
+    {
+     "w": "comemos",
+     "s": 3.455,
+     "e": 3.9
+    },
+    {
+     "w": "poca",
+     "s": 3.9,
+     "e": 4.203
+    },
+    {
+     "w": "proteína",
+     "s": 4.203,
+     "e": 4.647
+    },
+    {
+     "w": "en",
+     "s": 4.647,
+     "e": 4.81
+    },
+    {
+     "w": "el",
+     "s": 4.81,
+     "e": 4.972
+    },
+    {
+     "w": "desayuno",
+     "s": 4.972,
+     "e": 5.557
+    },
+    {
+     "w": "y",
+     "s": 5.557,
+     "e": 5.719
+    },
+    {
+     "w": "casi",
+     "s": 5.719,
+     "e": 6.023
+    },
+    {
+     "w": "toda",
+     "s": 6.023,
+     "e": 6.326
+    },
+    {
+     "w": "en",
+     "s": 6.326,
+     "e": 6.488
+    },
+    {
+     "w": "la",
+     "s": 6.488,
+     "e": 6.65
+    },
+    {
+     "w": "cena.",
+     "s": 6.65,
+     "e": 6.954
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "SEÑAL PARA EL MÚSCULO",
+   "say": "Cada comida con proteína le da al músculo una señal para repararse.",
+   "show": "Cada comida con proteína le da al músculo una señal para repararse.",
+   "start": 7.234,
+   "end": 11.247,
+   "words": [
+    {
+     "w": "Cada",
+     "s": 7.234,
+     "e": 7.555
+    },
+    {
+     "w": "comida",
+     "s": 7.555,
+     "e": 8.027
+    },
+    {
+     "w": "con",
+     "s": 8.027,
+     "e": 8.199
+    },
+    {
+     "w": "proteína",
+     "s": 8.199,
+     "e": 8.671
+    },
+    {
+     "w": "le",
+     "s": 8.671,
+     "e": 8.843
+    },
+    {
+     "w": "da",
+     "s": 8.843,
+     "e": 9.016
+    },
+    {
+     "w": "al",
+     "s": 9.016,
+     "e": 9.188
+    },
+    {
+     "w": "músculo",
+     "s": 9.188,
+     "e": 9.659
+    },
+    {
+     "w": "una",
+     "s": 9.659,
+     "e": 9.981
+    },
+    {
+     "w": "señal",
+     "s": 9.981,
+     "e": 10.303
+    },
+    {
+     "w": "para",
+     "s": 10.303,
+     "e": 10.625
+    },
+    {
+     "w": "repararse.",
+     "s": 10.625,
+     "e": 11.247
+    }
+   ]
+  },
+  {
+   "vis": "dato",
+   "label": "REFERENCIA COMÚN",
+   "value": "25-30",
+   "unit": "GRAMOS POR COMIDA",
+   "say": "Una referencia común: de veinticinco a treinta gramos por comida.",
+   "show": "Una referencia común: de 25 a 30 gramos por comida.",
+   "start": 11.527,
+   "end": 15.217,
+   "words": [
+    {
+     "w": "Una",
+     "s": 11.527,
+     "e": 11.864
+    },
+    {
+     "w": "referencia",
+     "s": 11.864,
+     "e": 12.516
+    },
+    {
+     "w": "común:",
+     "s": 12.516,
+     "e": 12.854
+    },
+    {
+     "w": "de",
+     "s": 12.854,
+     "e": 13.034
+    },
+    {
+     "w": "25",
+     "s": 13.034,
+     "e": 13.529
+    },
+    {
+     "w": "a",
+     "s": 13.529,
+     "e": 13.71
+    },
+    {
+     "w": "30",
+     "s": 13.71,
+     "e": 14.204
+    },
+    {
+     "w": "gramos",
+     "s": 14.204,
+     "e": 14.542
+    },
+    {
+     "w": "por",
+     "s": 14.542,
+     "e": 14.722
+    },
+    {
+     "w": "comida.",
+     "s": 14.722,
+     "e": 15.217
+    }
+   ]
+  },
+  {
+   "vis": "barras",
+   "label": "RESPUESTA DEL MÚSCULO",
+   "from": 0.8,
+   "to": 0.5,
+   "color": "#ff8a6b",
+   "say": "Con la edad, el músculo responde menos y necesita un poco más.",
+   "show": "Con la edad, el músculo responde menos y necesita un poco más.",
+   "start": 15.497,
+   "end": 19.035,
+   "words": [
+    {
+     "w": "Con",
+     "s": 15.497,
+     "e": 15.668
+    },
+    {
+     "w": "la",
+     "s": 15.668,
+     "e": 15.839
+    },
+    {
+     "w": "edad,",
+     "s": 15.839,
+     "e": 16.159
+    },
+    {
+     "w": "el",
+     "s": 16.159,
+     "e": 16.33
+    },
+    {
+     "w": "músculo",
+     "s": 16.33,
+     "e": 16.798
+    },
+    {
+     "w": "responde",
+     "s": 16.798,
+     "e": 17.266
+    },
+    {
+     "w": "menos",
+     "s": 17.266,
+     "e": 17.586
+    },
+    {
+     "w": "y",
+     "s": 17.586,
+     "e": 17.757
+    },
+    {
+     "w": "necesita",
+     "s": 17.757,
+     "e": 18.374
+    },
+    {
+     "w": "un",
+     "s": 18.374,
+     "e": 18.545
+    },
+    {
+     "w": "poco",
+     "s": 18.545,
+     "e": 18.864
+    },
+    {
+     "w": "más.",
+     "s": 18.864,
+     "e": 19.035
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "FUENTES DE PROTEÍNA",
+   "items": [
+    "Huevo, pollo, pescado",
+    "Frijoles, lentejas",
+    "Leche, yogur, queso"
+   ],
+   "icon": "→",
+   "color": "#7fd8a8",
+   "say": "Puede venir de huevo, pollo, pescado, frijoles, lentejas o lácteos.",
+   "show": "Puede venir de huevo, pollo, pescado, frijoles, lentejas o lácteos.",
+   "start": 19.315,
+   "end": 23.074,
+   "words": [
+    {
+     "w": "Puede",
+     "s": 19.315,
+     "e": 19.674
+    },
+    {
+     "w": "venir",
+     "s": 19.674,
+     "e": 20.033
+    },
+    {
+     "w": "de",
+     "s": 20.033,
+     "e": 20.226
+    },
+    {
+     "w": "huevo,",
+     "s": 20.226,
+     "e": 20.585
+    },
+    {
+     "w": "pollo,",
+     "s": 20.585,
+     "e": 20.944
+    },
+    {
+     "w": "pescado,",
+     "s": 20.944,
+     "e": 21.47
+    },
+    {
+     "w": "frijoles,",
+     "s": 21.47,
+     "e": 21.996
+    },
+    {
+     "w": "lentejas",
+     "s": 21.996,
+     "e": 22.522
+    },
+    {
+     "w": "o",
+     "s": 22.522,
+     "e": 22.715
+    },
+    {
+     "w": "lácteos.",
+     "s": 22.715,
+     "e": 23.074
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "Más proteína = más músculo",
+   "say": "Mito: más proteína, más músculo. Sin ejercicio de fuerza, rinde poco.",
+   "show": "Mito: más proteína, más músculo. Sin ejercicio de fuerza, rinde poco.",
+   "start": 23.354,
+   "end": 27.411,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 23.354,
+     "e": 23.723
+    },
+    {
+     "w": "más",
+     "s": 23.723,
+     "e": 23.92
+    },
+    {
+     "w": "proteína,",
+     "s": 23.92,
+     "e": 24.46
+    },
+    {
+     "w": "más",
+     "s": 24.46,
+     "e": 24.658
+    },
+    {
+     "w": "músculo.",
+     "s": 24.658,
+     "e": 25.198
+    },
+    {
+     "w": "Sin",
+     "s": 25.198,
+     "e": 25.395
+    },
+    {
+     "w": "ejercicio",
+     "s": 25.395,
+     "e": 26.107
+    },
+    {
+     "w": "de",
+     "s": 26.107,
+     "e": 26.305
+    },
+    {
+     "w": "fuerza,",
+     "s": 26.305,
+     "e": 26.673
+    },
+    {
+     "w": "rinde",
+     "s": 26.673,
+     "e": 27.042
+    },
+    {
+     "w": "poco.",
+     "s": 27.042,
+     "e": 27.411
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "grey": true,
+   "say": "¿Repartirla importa más que el total del día? Zona gris.",
+   "show": "¿Repartirla importa más que el total del día? Zona gris.",
+   "start": 27.691,
+   "end": 30.783,
+   "words": [
+    {
+     "w": "¿Repartirla",
+     "s": 27.691,
+     "e": 28.385
+    },
+    {
+     "w": "importa",
+     "s": 28.385,
+     "e": 28.911
+    },
+    {
+     "w": "más",
+     "s": 28.911,
+     "e": 29.104
+    },
+    {
+     "w": "que",
+     "s": 29.104,
+     "e": 29.296
+    },
+    {
+     "w": "el",
+     "s": 29.296,
+     "e": 29.488
+    },
+    {
+     "w": "total",
+     "s": 29.488,
+     "e": 29.847
+    },
+    {
+     "w": "del",
+     "s": 29.847,
+     "e": 30.04
+    },
+    {
+     "w": "día?",
+     "s": 30.04,
+     "e": 30.232
+    },
+    {
+     "w": "Zona",
+     "s": 30.232,
+     "e": 30.591
+    },
+    {
+     "w": "gris.",
+     "s": 30.591,
+     "e": 30.783
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "!",
+   "text": "CONSULTA",
+   "color": "#ff8a8a",
+   "say": "Con enfermedad del riñón, pregunta a tu médico cuánta proteína comer.",
+   "show": "Con enfermedad del riñón, pregunta a tu médico cuánta proteína comer.",
+   "start": 31.063,
+   "end": 34.95,
+   "words": [
+    {
+     "w": "Con",
+     "s": 31.063,
+     "e": 31.245
+    },
+    {
+     "w": "enfermedad",
+     "s": 31.245,
+     "e": 31.899
+    },
+    {
+     "w": "del",
+     "s": 31.899,
+     "e": 32.08
+    },
+    {
+     "w": "riñón,",
+     "s": 32.08,
+     "e": 32.419
+    },
+    {
+     "w": "pregunta",
+     "s": 32.419,
+     "e": 32.916
+    },
+    {
+     "w": "a",
+     "s": 32.916,
+     "e": 33.097
+    },
+    {
+     "w": "tu",
+     "s": 33.097,
+     "e": 33.279
+    },
+    {
+     "w": "médico",
+     "s": 33.279,
+     "e": 33.775
+    },
+    {
+     "w": "cuánta",
+     "s": 33.775,
+     "e": 34.114
+    },
+    {
+     "w": "proteína",
+     "s": 34.114,
+     "e": 34.611
+    },
+    {
+     "w": "comer.",
+     "s": 34.611,
+     "e": 34.95
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "LA RECUPERACIÓN",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: la recuperación.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: la recuperación.",
+   "start": 35.23,
+   "end": 39.415,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 35.23,
+     "e": 35.719
+    },
+    {
+     "w": "tu",
+     "s": 35.719,
+     "e": 35.898
+    },
+    {
+     "w": "ventana",
+     "s": 35.898,
+     "e": 36.387
+    },
+    {
+     "w": "en",
+     "s": 36.387,
+     "e": 36.566
+    },
+    {
+     "w": "el",
+     "s": 36.566,
+     "e": 36.744
+    },
+    {
+     "w": "link",
+     "s": 36.744,
+     "e": 36.923
+    },
+    {
+     "w": "de",
+     "s": 36.923,
+     "e": 37.101
+    },
+    {
+     "w": "mi",
+     "s": 37.101,
+     "e": 37.28
+    },
+    {
+     "w": "perfil.",
+     "s": 37.28,
+     "e": 37.614
+    },
+    {
+     "w": "Sígueme",
+     "s": 37.614,
+     "e": 38.103
+    },
+    {
+     "w": "para:",
+     "s": 38.103,
+     "e": 38.437
+    },
+    {
+     "w": "la",
+     "s": 38.437,
+     "e": 38.615
+    },
+    {
+     "w": "recuperación.",
+     "s": 38.615,
+     "e": 39.415
+    }
+   ]
+  }
+ ],
+ "total": 40.81529166666667,
+ "scene3d": "cell"
+}

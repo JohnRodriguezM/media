@@ -1,0 +1,98 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "EJERCICIO Y MÚSCULO",
+   "big": "30g",
+   "sub": "DE PROTEÍNA POR COMIDA",
+   "pause": 0.2,
+   "size": 250,
+   "say": "¿Treinta gramos de proteína en cada comida?",
+   "show": "¿30 gramos de proteína en cada comida?"
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "DESAYUNO",
+    "text": "Poca proteína"
+   },
+   "b": {
+    "title": "CENA",
+    "text": "Casi toda"
+   },
+   "say": "Muchos comemos poca proteína en el desayuno y casi toda en la cena.",
+   "show": "Muchos comemos poca proteína en el desayuno y casi toda en la cena."
+  },
+  {
+   "vis": "texto",
+   "label": "SEÑAL PARA EL MÚSCULO",
+   "say": "Cada comida con proteína le da al músculo una señal para repararse.",
+   "show": "Cada comida con proteína le da al músculo una señal para repararse."
+  },
+  {
+   "vis": "dato",
+   "label": "REFERENCIA COMÚN",
+   "value": "25-30",
+   "unit": "GRAMOS POR COMIDA",
+   "say": "Una referencia común: de veinticinco a treinta gramos por comida.",
+   "show": "Una referencia común: de 25 a 30 gramos por comida."
+  },
+  {
+   "vis": "barras",
+   "label": "RESPUESTA DEL MÚSCULO",
+   "from": 0.8,
+   "to": 0.5,
+   "color": "#ff8a6b",
+   "say": "Con la edad, el músculo responde menos y necesita un poco más.",
+   "show": "Con la edad, el músculo responde menos y necesita un poco más."
+  },
+  {
+   "vis": "lista",
+   "title": "FUENTES DE PROTEÍNA",
+   "items": [
+    "Huevo, pollo, pescado",
+    "Frijoles, lentejas",
+    "Leche, yogur, queso"
+   ],
+   "icon": "→",
+   "color": "#7fd8a8",
+   "say": "Puede venir de huevo, pollo, pescado, frijoles, lentejas o lácteos.",
+   "show": "Puede venir de huevo, pollo, pescado, frijoles, lentejas o lácteos."
+  },
+  {
+   "vis": "mito",
+   "text": "Más proteína = más músculo",
+   "say": "Mito: más proteína, más músculo. Sin ejercicio de fuerza, rinde poco.",
+   "show": "Mito: más proteína, más músculo. Sin ejercicio de fuerza, rinde poco."
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "grey": true,
+   "say": "¿Repartirla importa más que el total del día? Zona gris.",
+   "show": "¿Repartirla importa más que el total del día? Zona gris."
+  },
+  {
+   "vis": "sello",
+   "mark": "!",
+   "text": "CONSULTA",
+   "color": "#ff8a8a",
+   "say": "Con enfermedad del riñón, pregunta a tu médico cuánta proteína comer.",
+   "show": "Con enfermedad del riñón, pregunta a tu médico cuánta proteína comer."
+  },
+  {
+   "vis": "cierre",
+   "next": "LA RECUPERACIÓN",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: la recuperación.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: la recuperación."
+  }
+ ],
+ "description": "¿Tu proteína se concentra toda en la cena? 👇\n\n→ Muchos comemos poca proteína en el desayuno y casi toda en la cena.\n→ Cada comida con proteína le da al músculo una señal para repararse y construir.\n→ Una referencia común: unos 25 a 30 gramos de proteína por comida (no es una regla exacta; depende de tu tamaño, edad y actividad).\n→ Con la edad, el músculo responde menos a la proteína y suele necesitar un poco más por comida.\n→ Fuentes: huevo, pollo, pescado, frijoles, lentejas, leche, yogur o queso.\n❌ Mito: \"más proteína = más músculo\". Sin ejercicio de fuerza, la proteína extra rinde poco.\n⚠️ ¿Repartirla en el día importa más que el total diario? Zona gris: los estudios son mixtos; el total del día sigue contando.\n⚠️ Si tienes enfermedad del riñón, pregúntale a tu médico cuánta proteína comer.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Qué desayunaste hoy? ¿Tenía proteína? Te leo en comentarios.\n\nPróximo video: LA RECUPERACIÓN\n\n#proteina #musculo #sarcopenia #ejercicio #fuerza #nutricion #salud #medicina #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "¿Tu proteína se concentra toda en la cena? 👇\n\n→ Muchos comemos poca proteína en el desayuno y casi toda en la cena.\n→ Cada comida con proteína le da al músculo una señal para repararse y construir.\n→ Una referencia común: unos 25 a 30 gramos de proteína por comida (no es una regla exacta; depende de tu tamaño, edad y actividad).\n→ Con la edad, el músculo responde menos a la proteína y suele necesitar un poco más por comida.\n→ Fuentes: huevo, pollo, pescado, frijoles, lentejas, leche, yogur o queso.\n❌ Mito: \"más proteína = más músculo\". Sin ejercicio de fuerza, la proteína extra rinde poco.\n⚠️ ¿Repartirla en el día importa más que el total diario? Zona gris: los estudios son mixtos; el total del día sigue contando.\n⚠️ Si tienes enfermedad del riñón, pregúntale a tu médico cuánta proteína comer.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Qué desayunaste hoy? ¿Tenía proteína? Te leo en comentarios.\n\nPróximo video: LA RECUPERACIÓN\n\n#proteina #musculo #ejercicio #salud #dosisdeciencia"
+}
