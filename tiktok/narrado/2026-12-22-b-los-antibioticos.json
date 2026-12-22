@@ -1,0 +1,98 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "INTESTINO-CEREBRO",
+   "big": "7",
+   "size": 300,
+   "sub": "DÍAS DE ANTIBIÓTICO",
+   "pause": 0.2,
+   "say": "Siete días de antibiótico. ¿Y tu intestino?",
+   "show": "7 días de antibiótico. ¿Y tu intestino?"
+  },
+  {
+   "vis": "texto",
+   "label": "NO SOLO LA INFECCIÓN",
+   "say": "El antibiótico no solo ataca la infección: también golpea bacterias de tu intestino.",
+   "show": "El antibiótico no solo ataca la infección: también golpea bacterias de tu intestino."
+  },
+  {
+   "vis": "barras",
+   "label": "VARIEDAD DE BACTERIAS",
+   "from": 0.85,
+   "to": 0.45,
+   "color": "#73eff7",
+   "say": "Durante el tratamiento, la variedad de tu microbiota baja.",
+   "show": "Durante el tratamiento, la variedad de tu microbiota baja."
+  },
+  {
+   "vis": "nivel",
+   "label": "RECUPERACIÓN",
+   "from": 0.45,
+   "to": 0.85,
+   "say": "En un estudio, casi toda volvió en unas seis semanas; algunas tardaron más.",
+   "show": "En un estudio, casi toda volvió en unas 6 semanas; algunas tardaron más."
+  },
+  {
+   "vis": "mito",
+   "text": "El antibiótico cura la gripa",
+   "say": "Mito: el antibiótico cura la gripa. Es un virus; ahí no sirve.",
+   "show": "Mito: el antibiótico cura la gripa. Es un virus; ahí no sirve."
+  },
+  {
+   "vis": "sello",
+   "mark": "!",
+   "text": "¡OJO!",
+   "color": "#ff6b57",
+   "say": "Usarlos de más ayuda a que las bacterias se vuelvan resistentes.",
+   "show": "Usarlos de más ayuda a que las bacterias se vuelvan resistentes."
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "grey": true,
+   "say": "¿Afectan tu ánimo? En personas, zona gris.",
+   "show": "¿Afectan tu ánimo? En personas, zona gris."
+  },
+  {
+   "vis": "lista",
+   "title": "REGLAS",
+   "items": [
+    "Solo con receta",
+    "Como indicó el médico",
+    "Nada de sobrantes"
+   ],
+   "icon": "✓",
+   "color": "#7ee0a8",
+   "say": "Solo con receta, como te indicó el médico, y nada de sobrantes.",
+   "show": "Solo con receta, como te indicó el médico, y nada de sobrantes."
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA SI",
+   "items": [
+    "Diarrea fuerte o con sangre",
+    "Fiebre",
+    "Ronchas o hinchazón"
+   ],
+   "icon": "!",
+   "color": "#ffc46b",
+   "say": "Consulta si tienes diarrea fuerte o con sangre, fiebre, ronchas o hinchazón.",
+   "show": "Consulta si tienes diarrea fuerte o con sangre, fiebre, ronchas o hinchazón."
+  },
+  {
+   "vis": "cierre",
+   "next": "EL MICROBIOMA",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: el microbioma.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: el microbioma."
+  }
+ ],
+ "description": "7 días de antibiótico: ¿qué le pasa a tu intestino? 👇\n\n→ El antibiótico no solo ataca la infección: también golpea bacterias de tu intestino.\n→ Durante el tratamiento baja la variedad de tu microbiota.\n→ En un estudio con adultos sanos, casi toda se recuperó en unas 6 semanas; algunas especies tardaron más.\n❌ Mito: \"el antibiótico cura la gripa\". La gripa y el resfriado son virus: ahí no sirve.\n⚠️ Usarlos de más ayuda a que las bacterias se vuelvan resistentes.\n⚠️ ¿Los antibióticos afectan el ánimo? En personas es zona gris.\n✅ Solo con receta, tómalo como te indicó el médico y no uses sobrantes.\n⚠️ Consulta si tienes diarrea fuerte o con sangre, fiebre, ronchas o hinchazón.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Alguna vez tomaste antibiótico para una gripa? Te leo en comentarios.\n\nPróximo video: EL MICROBIOMA\n\n#antibioticos #microbiota #intestino #saluddigestiva #bacterias #salud #medicina #ciencia #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "7 días de antibiótico: ¿qué le pasa a tu intestino? 👇\n\n→ El antibiótico no solo ataca la infección: también golpea bacterias de tu intestino.\n→ Durante el tratamiento baja la variedad de tu microbiota.\n→ En un estudio con adultos sanos, casi toda se recuperó en unas 6 semanas; algunas especies tardaron más.\n❌ Mito: \"el antibiótico cura la gripa\". La gripa y el resfriado son virus: ahí no sirve.\n⚠️ Usarlos de más ayuda a que las bacterias se vuelvan resistentes.\n⚠️ ¿Los antibióticos afectan el ánimo? En personas es zona gris.\n✅ Solo con receta, tómalo como te indicó el médico y no uses sobrantes.\n⚠️ Consulta si tienes diarrea fuerte o con sangre, fiebre, ronchas o hinchazón.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Alguna vez tomaste antibiótico para una gripa? Te leo en comentarios.\n\nPróximo video: EL MICROBIOMA\n\n#microbiota #intestino #antibioticos #salud #dosisdeciencia"
+}

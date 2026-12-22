@@ -1,0 +1,103 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO",
+   "big": "10",
+   "size": 300,
+   "sub": "PM · ¿CENAR TARDE ENGORDA?",
+   "pause": 0.2,
+   "say": "¿Cenar a las diez de la noche engorda?",
+   "show": "¿Cenar a las 10 de la noche engorda?"
+  },
+  {
+   "vis": "texto",
+   "label": "LO QUE MÁS PESA",
+   "say": "Lo que más pesa es cuánto comes en el día.",
+   "show": "Lo que más pesa es cuánto comes en el día."
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "8 PM",
+    "text": "Mismas calorías"
+   },
+   "b": {
+    "title": "10 PM",
+    "text": "Mismas calorías"
+   },
+   "say": "Con las mismas calorías, la hora importa menos.",
+   "show": "Con las mismas calorías, la hora importa menos."
+  },
+  {
+   "vis": "barras",
+   "label": "GLUCOSA: DÍA VS NOCHE",
+   "from": 0.5,
+   "to": 0.8,
+   "color": "#ffc46b",
+   "say": "Pero de noche manejas peor la glucosa: la misma comida la sube más.",
+   "show": "Pero de noche manejas peor la glucosa: la misma comida la sube más."
+  },
+  {
+   "vis": "nivel",
+   "label": "HAMBRE",
+   "from": 0.4,
+   "to": 0.75,
+   "say": "Y en un estudio pequeño, comer tarde dio más hambre.",
+   "show": "Y en un estudio pequeño, comer tarde dio más hambre."
+  },
+  {
+   "vis": "mito",
+   "text": "Después de las 6, todo engorda",
+   "say": "Mito: después de las seis, todo se vuelve grasa.",
+   "show": "Mito: después de las 6, todo se vuelve grasa."
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "grey": true,
+   "say": "¿Cenar temprano adelgaza más? Zona gris.",
+   "show": "¿Cenar temprano adelgaza más? Zona gris."
+  },
+  {
+   "vis": "lista",
+   "title": "SI CENAS TARDE",
+   "items": [
+    "Plato más ligero",
+    "2-3 h antes de dormir",
+    "Proteína y verduras"
+   ],
+   "icon": "✓",
+   "color": "#7ee0a8",
+   "say": "Si cenas tarde: plato ligero, proteína y verduras, y dos o tres horas antes de dormir.",
+   "show": "Si cenas tarde: plato ligero, proteína y verduras, y 2 o 3 horas antes de dormir."
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA ANTES",
+   "items": [
+    "Diabetes con medicamentos",
+    "Embarazo o lactancia",
+    "Trastorno alimentario"
+   ],
+   "icon": "!",
+   "color": "#ffb86b",
+   "say": "Con diabetes con medicamentos, embarazo o trastorno alimentario, consulta antes.",
+   "show": "Con diabetes con medicamentos, embarazo o trastorno alimentario, consulta antes."
+  },
+  {
+   "vis": "cierre",
+   "next": "HÍGADO GRASO",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: ayuno e hígado graso.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: ayuno e hígado graso."
+  }
+ ],
+ "description": "¿Cenar tarde engorda? Esto dice la ciencia 👇\n\n→ Lo que más pesa para tu peso es cuánto comes en todo el día.\n→ Con las mismas calorías, la hora de la cena pesa menos que la cantidad.\n⚠️ De noche el cuerpo maneja peor la glucosa: la misma comida la sube más que en la mañana.\n⚠️ En un estudio pequeño, comer tarde dio más hambre.\n❌ Mito: \"después de las 6, todo lo que comes se vuelve grasa\".\n⚠️ ¿Cenar temprano adelgaza más? Zona gris: los estudios son pequeños y mixtos.\n✅ Si cenas tarde: plato más ligero, proteína y verduras, y que pasen 2-3 horas antes de dormir (también ayuda con la acidez).\n⚠️ Si tienes diabetes con medicamentos, embarazo, lactancia o un trastorno alimentario, consulta con tu médico antes de ayunar.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿A qué hora cenas normalmente? Te leo en comentarios.\n\nPróximo video: AYUNO E HÍGADO GRASO\n\n#ayunointermitente #ayuno #cena #glucosa #perderpeso #nutricion #salud #medicina #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "¿Cenar tarde engorda? Esto dice la ciencia 👇\n\n→ Lo que más pesa para tu peso es cuánto comes en todo el día.\n→ Con las mismas calorías, la hora de la cena pesa menos que la cantidad.\n⚠️ De noche el cuerpo maneja peor la glucosa: la misma comida la sube más que en la mañana.\n⚠️ En un estudio pequeño, comer tarde dio más hambre.\n❌ Mito: \"después de las 6, todo lo que comes se vuelve grasa\".\n⚠️ ¿Cenar temprano adelgaza más? Zona gris: los estudios son pequeños y mixtos.\n✅ Si cenas tarde: plato más ligero, proteína y verduras, y que pasen 2-3 horas antes de dormir (también ayuda con la acidez).\n⚠️ Si tienes diabetes con medicamentos, embarazo, lactancia o un trastorno alimentario, consulta con tu médico antes de ayunar.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿A qué hora cenas normalmente? Te leo en comentarios.\n\nPróximo video: AYUNO E HÍGADO GRASO\n\n#ayunointermitente #ayuno #cena #salud #dosisdeciencia"
+}
