@@ -1,0 +1,690 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO",
+   "big": "16h",
+   "size": 300,
+   "sub": "SIN COMER · ¿Y TU HÍGADO?",
+   "pause": 0.2,
+   "say": "Dieciséis horas sin comer: ¿y tu hígado graso?",
+   "show": "16 horas sin comer: ¿y tu hígado graso?",
+   "start": 0.45,
+   "end": 3.057,
+   "words": [
+    {
+     "w": "16",
+     "s": 0.45,
+     "e": 0.957
+    },
+    {
+     "w": "horas",
+     "s": 0.957,
+     "e": 1.303
+    },
+    {
+     "w": "sin",
+     "s": 1.303,
+     "e": 1.488
+    },
+    {
+     "w": "comer:",
+     "s": 1.488,
+     "e": 1.834
+    },
+    {
+     "w": "¿y",
+     "s": 1.834,
+     "e": 2.019
+    },
+    {
+     "w": "tu",
+     "s": 2.019,
+     "e": 2.204
+    },
+    {
+     "w": "hígado",
+     "s": 2.204,
+     "e": 2.711
+    },
+    {
+     "w": "graso?",
+     "s": 2.711,
+     "e": 3.057
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "GRASA DENTRO DEL HÍGADO",
+   "say": "El hígado graso es grasa guardada dentro del hígado.",
+   "show": "El hígado graso es grasa guardada dentro del hígado.",
+   "start": 3.257,
+   "end": 6.311,
+   "words": [
+    {
+     "w": "El",
+     "s": 3.257,
+     "e": 3.438
+    },
+    {
+     "w": "hígado",
+     "s": 3.438,
+     "e": 3.935
+    },
+    {
+     "w": "graso",
+     "s": 3.935,
+     "e": 4.275
+    },
+    {
+     "w": "es",
+     "s": 4.275,
+     "e": 4.456
+    },
+    {
+     "w": "grasa",
+     "s": 4.456,
+     "e": 4.796
+    },
+    {
+     "w": "guardada",
+     "s": 4.796,
+     "e": 5.293
+    },
+    {
+     "w": "dentro",
+     "s": 5.293,
+     "e": 5.632
+    },
+    {
+     "w": "del",
+     "s": 5.632,
+     "e": 5.814
+    },
+    {
+     "w": "hígado.",
+     "s": 5.814,
+     "e": 6.311
+    }
+   ]
+  },
+  {
+   "vis": "barras",
+   "label": "GRASA EN EL HÍGADO",
+   "from": 0.8,
+   "to": 0.55,
+   "color": "#7ee0a8",
+   "say": "En estudios, el ayuno redujo la grasa del hígado.",
+   "show": "En estudios, el ayuno redujo la grasa del hígado.",
+   "start": 6.591,
+   "end": 9.305,
+   "words": [
+    {
+     "w": "En",
+     "s": 6.591,
+     "e": 6.753
+    },
+    {
+     "w": "estudios,",
+     "s": 6.753,
+     "e": 7.194
+    },
+    {
+     "w": "el",
+     "s": 7.194,
+     "e": 7.356
+    },
+    {
+     "w": "ayuno",
+     "s": 7.356,
+     "e": 7.797
+    },
+    {
+     "w": "redujo",
+     "s": 7.797,
+     "e": 8.239
+    },
+    {
+     "w": "la",
+     "s": 8.239,
+     "e": 8.4
+    },
+    {
+     "w": "grasa",
+     "s": 8.4,
+     "e": 8.702
+    },
+    {
+     "w": "del",
+     "s": 8.702,
+     "e": 8.863
+    },
+    {
+     "w": "hígado.",
+     "s": 8.863,
+     "e": 9.305
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "AYUNO",
+    "text": "Comes menos"
+   },
+   "b": {
+    "title": "DIETA",
+    "text": "Mismas calorías"
+   },
+   "say": "Pero frente a una dieta con las mismas calorías, no ganó claramente.",
+   "show": "Pero frente a una dieta con las mismas calorías, no ganó claramente.",
+   "start": 9.585,
+   "end": 13.449,
+   "words": [
+    {
+     "w": "Pero",
+     "s": 9.585,
+     "e": 9.92
+    },
+    {
+     "w": "frente",
+     "s": 9.92,
+     "e": 10.255
+    },
+    {
+     "w": "a",
+     "s": 10.255,
+     "e": 10.434
+    },
+    {
+     "w": "una",
+     "s": 10.434,
+     "e": 10.769
+    },
+    {
+     "w": "dieta",
+     "s": 10.769,
+     "e": 11.104
+    },
+    {
+     "w": "con",
+     "s": 11.104,
+     "e": 11.283
+    },
+    {
+     "w": "las",
+     "s": 11.283,
+     "e": 11.462
+    },
+    {
+     "w": "mismas",
+     "s": 11.462,
+     "e": 11.797
+    },
+    {
+     "w": "calorías,",
+     "s": 11.797,
+     "e": 12.288
+    },
+    {
+     "w": "no",
+     "s": 12.288,
+     "e": 12.467
+    },
+    {
+     "w": "ganó",
+     "s": 12.467,
+     "e": 12.802
+    },
+    {
+     "w": "claramente.",
+     "s": 12.802,
+     "e": 13.449
+    }
+   ]
+  },
+  {
+   "vis": "dato",
+   "label": "LA CLAVE: BAJAR DE PESO",
+   "value": "≈5",
+   "unit": "% DE TU PESO",
+   "say": "Bajar cerca del cinco por ciento de tu peso ya reduce esa grasa.",
+   "show": "Bajar cerca del 5 por ciento de tu peso ya reduce esa grasa.",
+   "start": 13.729,
+   "end": 17.592,
+   "words": [
+    {
+     "w": "Bajar",
+     "s": 13.729,
+     "e": 14.075
+    },
+    {
+     "w": "cerca",
+     "s": 14.075,
+     "e": 14.422
+    },
+    {
+     "w": "del",
+     "s": 14.422,
+     "e": 14.608
+    },
+    {
+     "w": "5",
+     "s": 14.608,
+     "e": 14.955
+    },
+    {
+     "w": "por",
+     "s": 14.955,
+     "e": 15.14
+    },
+    {
+     "w": "ciento",
+     "s": 15.14,
+     "e": 15.487
+    },
+    {
+     "w": "de",
+     "s": 15.487,
+     "e": 15.672
+    },
+    {
+     "w": "tu",
+     "s": 15.672,
+     "e": 15.858
+    },
+    {
+     "w": "peso",
+     "s": 15.858,
+     "e": 16.205
+    },
+    {
+     "w": "ya",
+     "s": 16.205,
+     "e": 16.39
+    },
+    {
+     "w": "reduce",
+     "s": 16.39,
+     "e": 16.899
+    },
+    {
+     "w": "esa",
+     "s": 16.899,
+     "e": 17.245
+    },
+    {
+     "w": "grasa.",
+     "s": 17.245,
+     "e": 17.592
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "En tu ventana, come lo que sea",
+   "say": "Mito: si ayunas, en tu ventana puedes comer lo que sea.",
+   "show": "Mito: si ayunas, en tu ventana puedes comer lo que sea.",
+   "start": 17.872,
+   "end": 21.055,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 17.872,
+     "e": 18.22
+    },
+    {
+     "w": "si",
+     "s": 18.22,
+     "e": 18.407
+    },
+    {
+     "w": "ayunas,",
+     "s": 18.407,
+     "e": 18.917
+    },
+    {
+     "w": "en",
+     "s": 18.917,
+     "e": 19.103
+    },
+    {
+     "w": "tu",
+     "s": 19.103,
+     "e": 19.289
+    },
+    {
+     "w": "ventana",
+     "s": 19.289,
+     "e": 19.8
+    },
+    {
+     "w": "puedes",
+     "s": 19.8,
+     "e": 20.148
+    },
+    {
+     "w": "comer",
+     "s": 20.148,
+     "e": 20.496
+    },
+    {
+     "w": "lo",
+     "s": 20.496,
+     "e": 20.682
+    },
+    {
+     "w": "que",
+     "s": 20.682,
+     "e": 20.869
+    },
+    {
+     "w": "sea.",
+     "s": 20.869,
+     "e": 21.055
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "LO QUE MÁS AYUDA",
+   "items": [
+    "Menos bebidas azucaradas",
+    "Moverte cada día",
+    "Menos alcohol"
+   ],
+   "icon": "✓",
+   "color": "#7ee0a8",
+   "say": "Lo que más ayuda: menos bebidas azucaradas, moverte cada día y menos alcohol.",
+   "show": "Lo que más ayuda: menos bebidas azucaradas, moverte cada día y menos alcohol.",
+   "start": 21.335,
+   "end": 25.977,
+   "words": [
+    {
+     "w": "Lo",
+     "s": 21.335,
+     "e": 21.513
+    },
+    {
+     "w": "que",
+     "s": 21.513,
+     "e": 21.691
+    },
+    {
+     "w": "más",
+     "s": 21.691,
+     "e": 21.87
+    },
+    {
+     "w": "ayuda:",
+     "s": 21.87,
+     "e": 22.358
+    },
+    {
+     "w": "menos",
+     "s": 22.358,
+     "e": 22.691
+    },
+    {
+     "w": "bebidas",
+     "s": 22.691,
+     "e": 23.179
+    },
+    {
+     "w": "azucaradas,",
+     "s": 23.179,
+     "e": 23.977
+    },
+    {
+     "w": "moverte",
+     "s": 23.977,
+     "e": 24.466
+    },
+    {
+     "w": "cada",
+     "s": 24.466,
+     "e": 24.799
+    },
+    {
+     "w": "día",
+     "s": 24.799,
+     "e": 24.977
+    },
+    {
+     "w": "y",
+     "s": 24.977,
+     "e": 25.155
+    },
+    {
+     "w": "menos",
+     "s": 25.155,
+     "e": 25.489
+    },
+    {
+     "w": "alcohol.",
+     "s": 25.489,
+     "e": 25.977
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "grey": true,
+   "say": "¿El mejor horario de ayuno para el hígado? Zona gris.",
+   "show": "¿El mejor horario de ayuno para el hígado? Zona gris.",
+   "start": 26.257,
+   "end": 28.97,
+   "words": [
+    {
+     "w": "¿El",
+     "s": 26.257,
+     "e": 26.409
+    },
+    {
+     "w": "mejor",
+     "s": 26.409,
+     "e": 26.694
+    },
+    {
+     "w": "horario",
+     "s": 26.694,
+     "e": 27.111
+    },
+    {
+     "w": "de",
+     "s": 27.111,
+     "e": 27.263
+    },
+    {
+     "w": "ayuno",
+     "s": 27.263,
+     "e": 27.68
+    },
+    {
+     "w": "para",
+     "s": 27.68,
+     "e": 27.964
+    },
+    {
+     "w": "el",
+     "s": 27.964,
+     "e": 28.116
+    },
+    {
+     "w": "hígado?",
+     "s": 28.116,
+     "e": 28.533
+    },
+    {
+     "w": "Zona",
+     "s": 28.533,
+     "e": 28.818
+    },
+    {
+     "w": "gris.",
+     "s": 28.818,
+     "e": 28.97
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA ANTES",
+   "items": [
+    "Diabetes con medicamentos",
+    "Cirrosis",
+    "Embarazo o trastorno alimentario"
+   ],
+   "icon": "!",
+   "color": "#ffb86b",
+   "say": "Con diabetes con medicamentos, cirrosis, embarazo o trastorno alimentario, consulta antes.",
+   "show": "Con diabetes con medicamentos, cirrosis, embarazo o trastorno alimentario, consulta antes.",
+   "start": 29.25,
+   "end": 34.431,
+   "words": [
+    {
+     "w": "Con",
+     "s": 29.25,
+     "e": 29.433
+    },
+    {
+     "w": "diabetes",
+     "s": 29.433,
+     "e": 29.932
+    },
+    {
+     "w": "con",
+     "s": 29.932,
+     "e": 30.115
+    },
+    {
+     "w": "medicamentos,",
+     "s": 30.115,
+     "e": 30.932
+    },
+    {
+     "w": "cirrosis,",
+     "s": 30.932,
+     "e": 31.432
+    },
+    {
+     "w": "embarazo",
+     "s": 31.432,
+     "e": 32.09
+    },
+    {
+     "w": "o",
+     "s": 32.09,
+     "e": 32.273
+    },
+    {
+     "w": "trastorno",
+     "s": 32.273,
+     "e": 32.773
+    },
+    {
+     "w": "alimentario,",
+     "s": 32.773,
+     "e": 33.59
+    },
+    {
+     "w": "consulta",
+     "s": 33.59,
+     "e": 34.09
+    },
+    {
+     "w": "antes.",
+     "s": 34.09,
+     "e": 34.431
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "AYUNO EN NAVIDAD",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: ayuno en Navidad.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: ayuno en Navidad.",
+   "start": 34.711,
+   "end": 38.939,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 34.711,
+     "e": 35.185
+    },
+    {
+     "w": "tu",
+     "s": 35.185,
+     "e": 35.358
+    },
+    {
+     "w": "ventana",
+     "s": 35.358,
+     "e": 35.832
+    },
+    {
+     "w": "en",
+     "s": 35.832,
+     "e": 36.005
+    },
+    {
+     "w": "el",
+     "s": 36.005,
+     "e": 36.178
+    },
+    {
+     "w": "link",
+     "s": 36.178,
+     "e": 36.351
+    },
+    {
+     "w": "de",
+     "s": 36.351,
+     "e": 36.524
+    },
+    {
+     "w": "mi",
+     "s": 36.524,
+     "e": 36.697
+    },
+    {
+     "w": "perfil.",
+     "s": 36.697,
+     "e": 37.021
+    },
+    {
+     "w": "Sígueme",
+     "s": 37.021,
+     "e": 37.495
+    },
+    {
+     "w": "para:",
+     "s": 37.495,
+     "e": 37.818
+    },
+    {
+     "w": "ayuno",
+     "s": 37.818,
+     "e": 38.292
+    },
+    {
+     "w": "en",
+     "s": 38.292,
+     "e": 38.465
+    },
+    {
+     "w": "Navidad.",
+     "s": 38.465,
+     "e": 38.939
+    }
+   ]
+  }
+ ],
+ "total": 40.339,
+ "scene3d": "cell"
+}

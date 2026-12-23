@@ -1,0 +1,103 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO",
+   "big": "16h",
+   "size": 300,
+   "sub": "SIN COMER · ¿Y TU HÍGADO?",
+   "pause": 0.2,
+   "say": "Dieciséis horas sin comer: ¿y tu hígado graso?",
+   "show": "16 horas sin comer: ¿y tu hígado graso?"
+  },
+  {
+   "vis": "texto",
+   "label": "GRASA DENTRO DEL HÍGADO",
+   "say": "El hígado graso es grasa guardada dentro del hígado.",
+   "show": "El hígado graso es grasa guardada dentro del hígado."
+  },
+  {
+   "vis": "barras",
+   "label": "GRASA EN EL HÍGADO",
+   "from": 0.8,
+   "to": 0.55,
+   "color": "#7ee0a8",
+   "say": "En estudios, el ayuno redujo la grasa del hígado.",
+   "show": "En estudios, el ayuno redujo la grasa del hígado."
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "AYUNO",
+    "text": "Comes menos"
+   },
+   "b": {
+    "title": "DIETA",
+    "text": "Mismas calorías"
+   },
+   "say": "Pero frente a una dieta con las mismas calorías, no ganó claramente.",
+   "show": "Pero frente a una dieta con las mismas calorías, no ganó claramente."
+  },
+  {
+   "vis": "dato",
+   "label": "LA CLAVE: BAJAR DE PESO",
+   "value": "≈5",
+   "unit": "% DE TU PESO",
+   "say": "Bajar cerca del cinco por ciento de tu peso ya reduce esa grasa.",
+   "show": "Bajar cerca del 5 por ciento de tu peso ya reduce esa grasa."
+  },
+  {
+   "vis": "mito",
+   "text": "En tu ventana, come lo que sea",
+   "say": "Mito: si ayunas, en tu ventana puedes comer lo que sea.",
+   "show": "Mito: si ayunas, en tu ventana puedes comer lo que sea."
+  },
+  {
+   "vis": "lista",
+   "title": "LO QUE MÁS AYUDA",
+   "items": [
+    "Menos bebidas azucaradas",
+    "Moverte cada día",
+    "Menos alcohol"
+   ],
+   "icon": "✓",
+   "color": "#7ee0a8",
+   "say": "Lo que más ayuda: menos bebidas azucaradas, moverte cada día y menos alcohol.",
+   "show": "Lo que más ayuda: menos bebidas azucaradas, moverte cada día y menos alcohol."
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "grey": true,
+   "say": "¿El mejor horario de ayuno para el hígado? Zona gris.",
+   "show": "¿El mejor horario de ayuno para el hígado? Zona gris."
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA ANTES",
+   "items": [
+    "Diabetes con medicamentos",
+    "Cirrosis",
+    "Embarazo o trastorno alimentario"
+   ],
+   "icon": "!",
+   "color": "#ffb86b",
+   "say": "Con diabetes con medicamentos, cirrosis, embarazo o trastorno alimentario, consulta antes.",
+   "show": "Con diabetes con medicamentos, cirrosis, embarazo o trastorno alimentario, consulta antes."
+  },
+  {
+   "vis": "cierre",
+   "next": "AYUNO EN NAVIDAD",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: ayuno en Navidad.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: ayuno en Navidad."
+  }
+ ],
+ "description": "Ayuno e hígado graso: esto dice la ciencia 👇\n\n→ El hígado graso es grasa acumulada dentro del hígado.\n→ En estudios, el ayuno intermitente redujo la grasa del hígado.\n⚠️ Pero frente a una dieta con las mismas calorías, no mostró una ventaja clara: lo que más pesa es comer menos y bajar de peso.\n→ Bajar cerca del 5% de tu peso ya suele reducir la grasa del hígado.\n❌ Mito: \"si ayunas, en tu ventana puedes comer lo que sea\".\n✅ Lo que más ayuda: menos bebidas azucaradas, moverte cada día y menos alcohol.\n⚠️ ¿Qué horario de ayuno es mejor para el hígado? Zona gris: faltan estudios grandes.\n⚠️ Si tienes diabetes con medicamentos, cirrosis, embarazo, lactancia o un trastorno alimentario, consulta con tu médico antes de ayunar.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Te han dicho alguna vez que tienes hígado graso? Te leo en comentarios.\n\nPróximo video: AYUNO EN NAVIDAD\n\n#ayunointermitente #ayuno #higadograso #higado #perderpeso #salud #medicina #metabolismo #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "Ayuno e hígado graso: esto dice la ciencia 👇\n\n→ El hígado graso es grasa acumulada dentro del hígado.\n→ En estudios, el ayuno intermitente redujo la grasa del hígado.\n⚠️ Pero frente a una dieta con las mismas calorías, no mostró una ventaja clara: lo que más pesa es comer menos y bajar de peso.\n→ Bajar cerca del 5% de tu peso ya suele reducir la grasa del hígado.\n❌ Mito: \"si ayunas, en tu ventana puedes comer lo que sea\".\n✅ Lo que más ayuda: menos bebidas azucaradas, moverte cada día y menos alcohol.\n⚠️ ¿Qué horario de ayuno es mejor para el hígado? Zona gris: faltan estudios grandes.\n⚠️ Si tienes diabetes con medicamentos, cirrosis, embarazo, lactancia o un trastorno alimentario, consulta con tu médico antes de ayunar.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Te han dicho alguna vez que tienes hígado graso? Te leo en comentarios.\n\nPróximo video: AYUNO EN NAVIDAD\n\n#ayunointermitente #ayuno #higadograso #salud #dosisdeciencia"
+}

@@ -1,0 +1,27 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "molecule",
+ "beats": [
+  {"vis": "gancho", "kicker": "HORMONAS", "big": "30", "size": 300, "sub": "MIN · PICOS DE GLUCOSA", "pause": 0.2,
+   "say": "Comes, y en treinta minutos tu glucosa sube.", "show": "Comes, y en 30 minutos tu glucosa sube.", "particles": "glucosa"},
+  {"vis": "texto", "label": "SUBIR ES NORMAL",
+   "say": "Que suba después de comer es normal: la insulina la regresa.", "show": "Que suba después de comer es normal: la insulina la regresa."},
+  {"vis": "dato", "label": "SIN DIABETES, A LAS 2 H", "value": "<140", "unit": "MG/DL",
+   "say": "Sin diabetes, a las dos horas suele estar debajo de ciento cuarenta.", "show": "Sin diabetes, a las 2 horas suele estar debajo de 140."},
+  {"vis": "compara", "a": {"title": "ARROZ SOLO", "text": "Pico más alto"}, "b": {"title": "VERDURAS PRIMERO", "text": "Pico más bajo"},
+   "say": "Comer primero verduras y proteína bajó el pico en estudios pequeños.", "show": "Comer primero verduras y proteína bajó el pico en estudios pequeños."},
+  {"vis": "nivel", "label": "GLUCOSA TRAS COMER", "from": 0.8, "to": 0.5, "particles": "glucosa",
+   "say": "Y caminar diez minutos después de comer también ayuda a bajarla.", "show": "Y caminar 10 minutos después de comer también ayuda a bajarla."},
+  {"vis": "mito", "text": "Todo pico de glucosa te daña",
+   "say": "Mito: todo pico de glucosa te hace daño.", "show": "Mito: todo pico de glucosa te hace daño."},
+  {"vis": "sello", "mark": "?", "text": "ZONA GRIS", "color": "#b9b9c8", "grey": true,
+   "say": "¿Usar un sensor de glucosa sin tener diabetes? Zona gris.", "show": "¿Usar un sensor de glucosa sin tener diabetes? Zona gris."},
+  {"vis": "lista", "title": "PIDE UN EXAMEN SI", "items": ["Mucha sed", "Orinas mucho", "Diabetes en tu familia"], "icon": "!", "color": "#ffb86b",
+   "say": "Si tienes mucha sed, orinas mucho o hay diabetes en tu familia, pide un examen de glucosa.", "show": "Si tienes mucha sed, orinas mucho o hay diabetes en tu familia, pide un examen de glucosa."},
+  {"vis": "cierre", "next": "LA FRUCTOSA", "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: la fructosa.", "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: la fructosa."}
+ ],
+ "description": "Picos de glucosa: qué es normal y qué no 👇\n\n→ Después de comer, la glucosa sube (suele llegar a su punto más alto entre 30 y 60 minutos) y la insulina la regresa. Eso es normal.\n→ En personas sin diabetes, a las 2 horas suele estar por debajo de 140 mg/dL.\n→ Comer primero verduras y proteína, y los carbohidratos al final, bajó el pico en estudios pequeños.\n✅ Caminar unos 10 minutos después de comer también ayuda a bajar la glucosa.\n❌ Mito: \"todo pico de glucosa te hace daño\".\n⚠️ ¿Usar un sensor de glucosa sin tener diabetes? Zona gris: aún no se sabe si mejora la salud.\n⚠️ Si tienes mucha sed, orinas mucho o hay diabetes en tu familia, pide a tu médico un examen de glucosa.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Sueles caminar después de comer? Te leo en comentarios.\n\nPróximo video: LA FRUCTOSA\n\n#glucosa #insulina #diabetes #metabolismo #hormonas #salud #medicina #ayunointermitente #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "Picos de glucosa: qué es normal y qué no 👇\n\n→ Después de comer, la glucosa sube (suele llegar a su punto más alto entre 30 y 60 minutos) y la insulina la regresa. Eso es normal.\n→ En personas sin diabetes, a las 2 horas suele estar por debajo de 140 mg/dL.\n→ Comer primero verduras y proteína, y los carbohidratos al final, bajó el pico en estudios pequeños.\n✅ Caminar unos 10 minutos después de comer también ayuda a bajar la glucosa.\n❌ Mito: \"todo pico de glucosa te hace daño\".\n⚠️ ¿Usar un sensor de glucosa sin tener diabetes? Zona gris: aún no se sabe si mejora la salud.\n⚠️ Si tienes mucha sed, orinas mucho o hay diabetes en tu familia, pide a tu médico un examen de glucosa.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Sueles caminar después de comer? Te leo en comentarios.\n\nPróximo video: LA FRUCTOSA\n\n#glucosa #insulina #metabolismo #salud #dosisdeciencia"
+}

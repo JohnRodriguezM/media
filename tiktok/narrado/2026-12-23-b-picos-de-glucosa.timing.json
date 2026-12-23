@@ -1,0 +1,624 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "HORMONAS",
+   "big": "30",
+   "size": 300,
+   "sub": "MIN · PICOS DE GLUCOSA",
+   "pause": 0.2,
+   "say": "Comes, y en treinta minutos tu glucosa sube.",
+   "show": "Comes, y en 30 minutos tu glucosa sube.",
+   "particles": "glucosa",
+   "start": 0.45,
+   "end": 3.059,
+   "words": [
+    {
+     "w": "Comes,",
+     "s": 0.45,
+     "e": 0.776
+    },
+    {
+     "w": "y",
+     "s": 0.776,
+     "e": 0.951
+    },
+    {
+     "w": "en",
+     "s": 0.951,
+     "e": 1.125
+    },
+    {
+     "w": "30",
+     "s": 1.125,
+     "e": 1.603
+    },
+    {
+     "w": "minutos",
+     "s": 1.603,
+     "e": 2.081
+    },
+    {
+     "w": "tu",
+     "s": 2.081,
+     "e": 2.255
+    },
+    {
+     "w": "glucosa",
+     "s": 2.255,
+     "e": 2.733
+    },
+    {
+     "w": "sube.",
+     "s": 2.733,
+     "e": 3.059
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "SUBIR ES NORMAL",
+   "say": "Que suba después de comer es normal: la insulina la regresa.",
+   "show": "Que suba después de comer es normal: la insulina la regresa.",
+   "start": 3.259,
+   "end": 6.525,
+   "words": [
+    {
+     "w": "Que",
+     "s": 3.259,
+     "e": 3.432
+    },
+    {
+     "w": "suba",
+     "s": 3.432,
+     "e": 3.757
+    },
+    {
+     "w": "después",
+     "s": 3.757,
+     "e": 4.081
+    },
+    {
+     "w": "de",
+     "s": 4.081,
+     "e": 4.255
+    },
+    {
+     "w": "comer",
+     "s": 4.255,
+     "e": 4.579
+    },
+    {
+     "w": "es",
+     "s": 4.579,
+     "e": 4.752
+    },
+    {
+     "w": "normal:",
+     "s": 4.752,
+     "e": 5.077
+    },
+    {
+     "w": "la",
+     "s": 5.077,
+     "e": 5.25
+    },
+    {
+     "w": "insulina",
+     "s": 5.25,
+     "e": 5.876
+    },
+    {
+     "w": "la",
+     "s": 5.876,
+     "e": 6.049
+    },
+    {
+     "w": "regresa.",
+     "s": 6.049,
+     "e": 6.525
+    }
+   ]
+  },
+  {
+   "vis": "dato",
+   "label": "SIN DIABETES, A LAS 2 H",
+   "value": "<140",
+   "unit": "MG/DL",
+   "say": "Sin diabetes, a las dos horas suele estar debajo de ciento cuarenta.",
+   "show": "Sin diabetes, a las 2 horas suele estar debajo de 140.",
+   "start": 6.805,
+   "end": 10.457,
+   "words": [
+    {
+     "w": "Sin",
+     "s": 6.805,
+     "e": 6.982
+    },
+    {
+     "w": "diabetes,",
+     "s": 6.982,
+     "e": 7.469
+    },
+    {
+     "w": "a",
+     "s": 7.469,
+     "e": 7.646
+    },
+    {
+     "w": "las",
+     "s": 7.646,
+     "e": 7.824
+    },
+    {
+     "w": "2",
+     "s": 7.824,
+     "e": 8.156
+    },
+    {
+     "w": "horas",
+     "s": 8.156,
+     "e": 8.488
+    },
+    {
+     "w": "suele",
+     "s": 8.488,
+     "e": 8.82
+    },
+    {
+     "w": "estar",
+     "s": 8.82,
+     "e": 9.152
+    },
+    {
+     "w": "debajo",
+     "s": 9.152,
+     "e": 9.638
+    },
+    {
+     "w": "de",
+     "s": 9.638,
+     "e": 9.816
+    },
+    {
+     "w": "140.",
+     "s": 9.816,
+     "e": 10.457
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "ARROZ SOLO",
+    "text": "Pico más alto"
+   },
+   "b": {
+    "title": "VERDURAS PRIMERO",
+    "text": "Pico más bajo"
+   },
+   "say": "Comer primero verduras y proteína bajó el pico en estudios pequeños.",
+   "show": "Comer primero verduras y proteína bajó el pico en estudios pequeños.",
+   "start": 10.737,
+   "end": 14.573,
+   "words": [
+    {
+     "w": "Comer",
+     "s": 10.737,
+     "e": 11.058
+    },
+    {
+     "w": "primero",
+     "s": 11.058,
+     "e": 11.529
+    },
+    {
+     "w": "verduras",
+     "s": 11.529,
+     "e": 12.0
+    },
+    {
+     "w": "y",
+     "s": 12.0,
+     "e": 12.172
+    },
+    {
+     "w": "proteína",
+     "s": 12.172,
+     "e": 12.644
+    },
+    {
+     "w": "bajó",
+     "s": 12.644,
+     "e": 12.965
+    },
+    {
+     "w": "el",
+     "s": 12.965,
+     "e": 13.137
+    },
+    {
+     "w": "pico",
+     "s": 13.137,
+     "e": 13.459
+    },
+    {
+     "w": "en",
+     "s": 13.459,
+     "e": 13.631
+    },
+    {
+     "w": "estudios",
+     "s": 13.631,
+     "e": 14.102
+    },
+    {
+     "w": "pequeños.",
+     "s": 14.102,
+     "e": 14.573
+    }
+   ]
+  },
+  {
+   "vis": "nivel",
+   "label": "GLUCOSA TRAS COMER",
+   "from": 0.8,
+   "to": 0.5,
+   "particles": "glucosa",
+   "say": "Y caminar diez minutos después de comer también ayuda a bajarla.",
+   "show": "Y caminar 10 minutos después de comer también ayuda a bajarla.",
+   "start": 14.853,
+   "end": 18.55,
+   "words": [
+    {
+     "w": "Y",
+     "s": 14.853,
+     "e": 15.019
+    },
+    {
+     "w": "caminar",
+     "s": 15.019,
+     "e": 15.473
+    },
+    {
+     "w": "10",
+     "s": 15.473,
+     "e": 15.927
+    },
+    {
+     "w": "minutos",
+     "s": 15.927,
+     "e": 16.381
+    },
+    {
+     "w": "después",
+     "s": 16.381,
+     "e": 16.691
+    },
+    {
+     "w": "de",
+     "s": 16.691,
+     "e": 16.856
+    },
+    {
+     "w": "comer",
+     "s": 16.856,
+     "e": 17.166
+    },
+    {
+     "w": "también",
+     "s": 17.166,
+     "e": 17.476
+    },
+    {
+     "w": "ayuda",
+     "s": 17.476,
+     "e": 17.93
+    },
+    {
+     "w": "a",
+     "s": 17.93,
+     "e": 18.096
+    },
+    {
+     "w": "bajarla.",
+     "s": 18.096,
+     "e": 18.55
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "Todo pico de glucosa te daña",
+   "say": "Mito: todo pico de glucosa te hace daño.",
+   "show": "Mito: todo pico de glucosa te hace daño.",
+   "start": 18.83,
+   "end": 21.184,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 18.83,
+     "e": 19.142
+    },
+    {
+     "w": "todo",
+     "s": 19.142,
+     "e": 19.455
+    },
+    {
+     "w": "pico",
+     "s": 19.455,
+     "e": 19.767
+    },
+    {
+     "w": "de",
+     "s": 19.767,
+     "e": 19.934
+    },
+    {
+     "w": "glucosa",
+     "s": 19.934,
+     "e": 20.392
+    },
+    {
+     "w": "te",
+     "s": 20.392,
+     "e": 20.559
+    },
+    {
+     "w": "hace",
+     "s": 20.559,
+     "e": 20.871
+    },
+    {
+     "w": "daño.",
+     "s": 20.871,
+     "e": 21.184
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "grey": true,
+   "say": "¿Usar un sensor de glucosa sin tener diabetes? Zona gris.",
+   "show": "¿Usar un sensor de glucosa sin tener diabetes? Zona gris.",
+   "start": 21.464,
+   "end": 24.668,
+   "words": [
+    {
+     "w": "¿Usar",
+     "s": 21.464,
+     "e": 21.817
+    },
+    {
+     "w": "un",
+     "s": 21.817,
+     "e": 22.006
+    },
+    {
+     "w": "sensor",
+     "s": 22.006,
+     "e": 22.359
+    },
+    {
+     "w": "de",
+     "s": 22.359,
+     "e": 22.548
+    },
+    {
+     "w": "glucosa",
+     "s": 22.548,
+     "e": 23.066
+    },
+    {
+     "w": "sin",
+     "s": 23.066,
+     "e": 23.255
+    },
+    {
+     "w": "tener",
+     "s": 23.255,
+     "e": 23.608
+    },
+    {
+     "w": "diabetes?",
+     "s": 23.608,
+     "e": 24.126
+    },
+    {
+     "w": "Zona",
+     "s": 24.126,
+     "e": 24.479
+    },
+    {
+     "w": "gris.",
+     "s": 24.479,
+     "e": 24.668
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "PIDE UN EXAMEN SI",
+   "items": [
+    "Mucha sed",
+    "Orinas mucho",
+    "Diabetes en tu familia"
+   ],
+   "icon": "!",
+   "color": "#ffb86b",
+   "say": "Si tienes mucha sed, orinas mucho o hay diabetes en tu familia, pide un examen de glucosa.",
+   "show": "Si tienes mucha sed, orinas mucho o hay diabetes en tu familia, pide un examen de glucosa.",
+   "start": 24.948,
+   "end": 29.986,
+   "words": [
+    {
+     "w": "Si",
+     "s": 24.948,
+     "e": 25.121
+    },
+    {
+     "w": "tienes",
+     "s": 25.121,
+     "e": 25.443
+    },
+    {
+     "w": "mucha",
+     "s": 25.443,
+     "e": 25.766
+    },
+    {
+     "w": "sed,",
+     "s": 25.766,
+     "e": 25.939
+    },
+    {
+     "w": "orinas",
+     "s": 25.939,
+     "e": 26.412
+    },
+    {
+     "w": "mucho",
+     "s": 26.412,
+     "e": 26.735
+    },
+    {
+     "w": "o",
+     "s": 26.735,
+     "e": 26.908
+    },
+    {
+     "w": "hay",
+     "s": 26.908,
+     "e": 27.08
+    },
+    {
+     "w": "diabetes",
+     "s": 27.08,
+     "e": 27.553
+    },
+    {
+     "w": "en",
+     "s": 27.553,
+     "e": 27.726
+    },
+    {
+     "w": "tu",
+     "s": 27.726,
+     "e": 27.899
+    },
+    {
+     "w": "familia,",
+     "s": 27.899,
+     "e": 28.372
+    },
+    {
+     "w": "pide",
+     "s": 28.372,
+     "e": 28.695
+    },
+    {
+     "w": "un",
+     "s": 28.695,
+     "e": 28.867
+    },
+    {
+     "w": "examen",
+     "s": 28.867,
+     "e": 29.34
+    },
+    {
+     "w": "de",
+     "s": 29.34,
+     "e": 29.513
+    },
+    {
+     "w": "glucosa.",
+     "s": 29.513,
+     "e": 29.986
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "LA FRUCTOSA",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: la fructosa.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: la fructosa.",
+   "start": 30.266,
+   "end": 34.196,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 30.266,
+     "e": 30.762
+    },
+    {
+     "w": "tu",
+     "s": 30.762,
+     "e": 30.943
+    },
+    {
+     "w": "ventana",
+     "s": 30.943,
+     "e": 31.44
+    },
+    {
+     "w": "en",
+     "s": 31.44,
+     "e": 31.621
+    },
+    {
+     "w": "el",
+     "s": 31.621,
+     "e": 31.802
+    },
+    {
+     "w": "link",
+     "s": 31.802,
+     "e": 31.983
+    },
+    {
+     "w": "de",
+     "s": 31.983,
+     "e": 32.164
+    },
+    {
+     "w": "mi",
+     "s": 32.164,
+     "e": 32.345
+    },
+    {
+     "w": "perfil.",
+     "s": 32.345,
+     "e": 32.684
+    },
+    {
+     "w": "Sígueme",
+     "s": 32.684,
+     "e": 33.18
+    },
+    {
+     "w": "para:",
+     "s": 33.18,
+     "e": 33.518
+    },
+    {
+     "w": "la",
+     "s": 33.518,
+     "e": 33.699
+    },
+    {
+     "w": "fructosa.",
+     "s": 33.699,
+     "e": 34.196
+    }
+   ]
+  }
+ ],
+ "total": 35.59558333333333,
+ "scene3d": "molecule"
+}
