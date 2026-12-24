@@ -1,0 +1,629 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "AYUNO EN NAVIDAD",
+   "big": "24",
+   "size": 300,
+   "sub": "DE DICIEMBRE · ¿AYUNAS?",
+   "pause": 0.2,
+   "say": "Veinticuatro de diciembre: ¿ayunas o cenas?",
+   "show": "24 de diciembre: ¿ayunas o cenas?",
+   "start": 0.45,
+   "end": 2.864,
+   "words": [
+    {
+     "w": "24",
+     "s": 0.45,
+     "e": 0.997
+    },
+    {
+     "w": "de",
+     "s": 0.997,
+     "e": 1.197
+    },
+    {
+     "w": "diciembre:",
+     "s": 1.197,
+     "e": 1.744
+    },
+    {
+     "w": "¿ayunas",
+     "s": 1.744,
+     "e": 2.291
+    },
+    {
+     "w": "o",
+     "s": 2.291,
+     "e": 2.491
+    },
+    {
+     "w": "cenas?",
+     "s": 2.491,
+     "e": 2.864
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "UNA NOCHE NO TE DEFINE",
+   "say": "Una cena grande no borra meses de buenos hábitos.",
+   "show": "Una cena grande no borra meses de buenos hábitos.",
+   "start": 3.064,
+   "end": 5.863,
+   "words": [
+    {
+     "w": "Una",
+     "s": 3.064,
+     "e": 3.392
+    },
+    {
+     "w": "cena",
+     "s": 3.392,
+     "e": 3.72
+    },
+    {
+     "w": "grande",
+     "s": 3.72,
+     "e": 4.048
+    },
+    {
+     "w": "no",
+     "s": 4.048,
+     "e": 4.223
+    },
+    {
+     "w": "borra",
+     "s": 4.223,
+     "e": 4.551
+    },
+    {
+     "w": "meses",
+     "s": 4.551,
+     "e": 4.879
+    },
+    {
+     "w": "de",
+     "s": 4.879,
+     "e": 5.055
+    },
+    {
+     "w": "buenos",
+     "s": 5.055,
+     "e": 5.382
+    },
+    {
+     "w": "hábitos.",
+     "s": 5.382,
+     "e": 5.863
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "No comer todo el día para compensar",
+   "say": "Mito: no comer en todo el día para compensar. Muchos llegan con más hambre y comen de más.",
+   "show": "Mito: no comer en todo el día para compensar. Muchos llegan con más hambre y comen de más.",
+   "start": 6.143,
+   "end": 11.075,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 6.143,
+     "e": 6.488
+    },
+    {
+     "w": "no",
+     "s": 6.488,
+     "e": 6.673
+    },
+    {
+     "w": "comer",
+     "s": 6.673,
+     "e": 7.018
+    },
+    {
+     "w": "en",
+     "s": 7.018,
+     "e": 7.203
+    },
+    {
+     "w": "todo",
+     "s": 7.203,
+     "e": 7.549
+    },
+    {
+     "w": "el",
+     "s": 7.549,
+     "e": 7.733
+    },
+    {
+     "w": "día",
+     "s": 7.733,
+     "e": 7.918
+    },
+    {
+     "w": "para",
+     "s": 7.918,
+     "e": 8.264
+    },
+    {
+     "w": "compensar.",
+     "s": 8.264,
+     "e": 8.77
+    },
+    {
+     "w": "Muchos",
+     "s": 8.77,
+     "e": 9.115
+    },
+    {
+     "w": "llegan",
+     "s": 9.115,
+     "e": 9.46
+    },
+    {
+     "w": "con",
+     "s": 9.46,
+     "e": 9.645
+    },
+    {
+     "w": "más",
+     "s": 9.645,
+     "e": 9.83
+    },
+    {
+     "w": "hambre",
+     "s": 9.83,
+     "e": 10.175
+    },
+    {
+     "w": "y",
+     "s": 10.175,
+     "e": 10.36
+    },
+    {
+     "w": "comen",
+     "s": 10.36,
+     "e": 10.705
+    },
+    {
+     "w": "de",
+     "s": 10.705,
+     "e": 10.89
+    },
+    {
+     "w": "más.",
+     "s": 10.89,
+     "e": 11.075
+    }
+   ]
+  },
+  {
+   "vis": "linea",
+   "h": 12,
+   "label": "CENA 10 PM",
+   "label2": "DESAYUNO 10 AM",
+   "say": "Si cenas tarde, doce horas también cuentan: de diez de la noche a diez de la mañana.",
+   "show": "Si cenas tarde, 12 horas también cuentan: de 10 de la noche a 10 de la mañana.",
+   "start": 11.355,
+   "end": 15.881,
+   "words": [
+    {
+     "w": "Si",
+     "s": 11.355,
+     "e": 11.51
+    },
+    {
+     "w": "cenas",
+     "s": 11.51,
+     "e": 11.8
+    },
+    {
+     "w": "tarde,",
+     "s": 11.8,
+     "e": 12.09
+    },
+    {
+     "w": "12",
+     "s": 12.09,
+     "e": 12.515
+    },
+    {
+     "w": "horas",
+     "s": 12.515,
+     "e": 12.805
+    },
+    {
+     "w": "también",
+     "s": 12.805,
+     "e": 13.095
+    },
+    {
+     "w": "cuentan:",
+     "s": 13.095,
+     "e": 13.385
+    },
+    {
+     "w": "de",
+     "s": 13.385,
+     "e": 13.541
+    },
+    {
+     "w": "10",
+     "s": 13.541,
+     "e": 13.966
+    },
+    {
+     "w": "de",
+     "s": 13.966,
+     "e": 14.121
+    },
+    {
+     "w": "la",
+     "s": 14.121,
+     "e": 14.276
+    },
+    {
+     "w": "noche",
+     "s": 14.276,
+     "e": 14.566
+    },
+    {
+     "w": "a",
+     "s": 14.566,
+     "e": 14.721
+    },
+    {
+     "w": "10",
+     "s": 14.721,
+     "e": 15.146
+    },
+    {
+     "w": "de",
+     "s": 15.146,
+     "e": 15.301
+    },
+    {
+     "w": "la",
+     "s": 15.301,
+     "e": 15.456
+    },
+    {
+     "w": "mañana.",
+     "s": 15.456,
+     "e": 15.881
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "EN LA CENA",
+   "items": [
+    "Verduras y proteína primero",
+    "Postre pequeño",
+    "Agua entre copas"
+   ],
+   "icon": "✓",
+   "color": "#7ee0a8",
+   "say": "En la cena: verduras y proteína primero, postre pequeño y agua entre copas.",
+   "show": "En la cena: verduras y proteína primero, postre pequeño y agua entre copas.",
+   "start": 16.161,
+   "end": 20.517,
+   "words": [
+    {
+     "w": "En",
+     "s": 16.161,
+     "e": 16.341
+    },
+    {
+     "w": "la",
+     "s": 16.341,
+     "e": 16.52
+    },
+    {
+     "w": "cena:",
+     "s": 16.52,
+     "e": 16.855
+    },
+    {
+     "w": "verduras",
+     "s": 16.855,
+     "e": 17.346
+    },
+    {
+     "w": "y",
+     "s": 17.346,
+     "e": 17.525
+    },
+    {
+     "w": "proteína",
+     "s": 17.525,
+     "e": 18.016
+    },
+    {
+     "w": "primero,",
+     "s": 18.016,
+     "e": 18.507
+    },
+    {
+     "w": "postre",
+     "s": 18.507,
+     "e": 18.842
+    },
+    {
+     "w": "pequeño",
+     "s": 18.842,
+     "e": 19.333
+    },
+    {
+     "w": "y",
+     "s": 19.333,
+     "e": 19.512
+    },
+    {
+     "w": "agua",
+     "s": 19.512,
+     "e": 19.847
+    },
+    {
+     "w": "entre",
+     "s": 19.847,
+     "e": 20.182
+    },
+    {
+     "w": "copas.",
+     "s": 20.182,
+     "e": 20.517
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "CASTIGO",
+    "text": "Ayuno largo"
+   },
+   "b": {
+    "title": "RUTINA",
+    "text": "Tu horario normal"
+   },
+   "say": "Al día siguiente, nada de castigos: vuelve a tu horario normal.",
+   "show": "Al día siguiente, nada de castigos: vuelve a tu horario normal.",
+   "start": 20.797,
+   "end": 24.321,
+   "words": [
+    {
+     "w": "Al",
+     "s": 20.797,
+     "e": 20.985
+    },
+    {
+     "w": "día",
+     "s": 20.985,
+     "e": 21.172
+    },
+    {
+     "w": "siguiente,",
+     "s": 21.172,
+     "e": 21.684
+    },
+    {
+     "w": "nada",
+     "s": 21.684,
+     "e": 22.034
+    },
+    {
+     "w": "de",
+     "s": 22.034,
+     "e": 22.222
+    },
+    {
+     "w": "castigos:",
+     "s": 22.222,
+     "e": 22.734
+    },
+    {
+     "w": "vuelve",
+     "s": 22.734,
+     "e": 23.084
+    },
+    {
+     "w": "a",
+     "s": 23.084,
+     "e": 23.271
+    },
+    {
+     "w": "tu",
+     "s": 23.271,
+     "e": 23.459
+    },
+    {
+     "w": "horario",
+     "s": 23.459,
+     "e": 23.971
+    },
+    {
+     "w": "normal.",
+     "s": 23.971,
+     "e": 24.321
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA ANTES",
+   "items": [
+    "Diabetes con medicamentos",
+    "Embarazo o lactancia",
+    "Trastorno alimentario"
+   ],
+   "icon": "!",
+   "color": "#ffb86b",
+   "say": "Con diabetes con medicamentos, embarazo, lactancia o trastorno alimentario, no ayunes sin tu médico.",
+   "show": "Con diabetes con medicamentos, embarazo, lactancia o trastorno alimentario, no ayunes sin tu médico.",
+   "start": 24.601,
+   "end": 30.361,
+   "words": [
+    {
+     "w": "Con",
+     "s": 24.601,
+     "e": 24.78
+    },
+    {
+     "w": "diabetes",
+     "s": 24.78,
+     "e": 25.269
+    },
+    {
+     "w": "con",
+     "s": 25.269,
+     "e": 25.447
+    },
+    {
+     "w": "medicamentos,",
+     "s": 25.447,
+     "e": 26.247
+    },
+    {
+     "w": "embarazo,",
+     "s": 26.247,
+     "e": 26.891
+    },
+    {
+     "w": "lactancia",
+     "s": 26.891,
+     "e": 27.38
+    },
+    {
+     "w": "o",
+     "s": 27.38,
+     "e": 27.559
+    },
+    {
+     "w": "trastorno",
+     "s": 27.559,
+     "e": 28.048
+    },
+    {
+     "w": "alimentario,",
+     "s": 28.048,
+     "e": 28.847
+    },
+    {
+     "w": "no",
+     "s": 28.847,
+     "e": 29.025
+    },
+    {
+     "w": "ayunes",
+     "s": 29.025,
+     "e": 29.514
+    },
+    {
+     "w": "sin",
+     "s": 29.514,
+     "e": 29.693
+    },
+    {
+     "w": "tu",
+     "s": 29.693,
+     "e": 29.872
+    },
+    {
+     "w": "médico.",
+     "s": 29.872,
+     "e": 30.361
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "EMPEZAR A AYUNAR",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: cómo empezar a ayunar.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: cómo empezar a ayunar.",
+   "start": 30.641,
+   "end": 35.189,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 30.641,
+     "e": 31.114
+    },
+    {
+     "w": "tu",
+     "s": 31.114,
+     "e": 31.287
+    },
+    {
+     "w": "ventana",
+     "s": 31.287,
+     "e": 31.761
+    },
+    {
+     "w": "en",
+     "s": 31.761,
+     "e": 31.933
+    },
+    {
+     "w": "el",
+     "s": 31.933,
+     "e": 32.106
+    },
+    {
+     "w": "link",
+     "s": 32.106,
+     "e": 32.279
+    },
+    {
+     "w": "de",
+     "s": 32.279,
+     "e": 32.452
+    },
+    {
+     "w": "mi",
+     "s": 32.452,
+     "e": 32.625
+    },
+    {
+     "w": "perfil.",
+     "s": 32.625,
+     "e": 32.948
+    },
+    {
+     "w": "Sígueme",
+     "s": 32.948,
+     "e": 33.422
+    },
+    {
+     "w": "para:",
+     "s": 33.422,
+     "e": 33.745
+    },
+    {
+     "w": "cómo",
+     "s": 33.745,
+     "e": 34.068
+    },
+    {
+     "w": "empezar",
+     "s": 34.068,
+     "e": 34.542
+    },
+    {
+     "w": "a",
+     "s": 34.542,
+     "e": 34.715
+    },
+    {
+     "w": "ayunar.",
+     "s": 34.715,
+     "e": 35.189
+    }
+   ]
+  }
+ ],
+ "total": 36.588541666666664,
+ "scene3d": "cell"
+}

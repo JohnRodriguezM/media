@@ -1,0 +1,27 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "molecule",
+ "beats": [
+  {"vis": "gancho", "kicker": "CICLOS DEL SUEÑO", "big": "90", "size": 300, "sub": "MINUTOS POR CICLO (APROX.)", "pause": 0.2,
+   "say": "Unos noventa minutos dura cada ciclo de sueño.", "show": "Unos 90 minutos dura cada ciclo de sueño."},
+  {"vis": "dato", "label": "EN UNA NOCHE COMPLETA", "value": "4-6", "unit": "CICLOS",
+   "say": "En una noche completa pasas por cuatro a seis ciclos.", "show": "En una noche completa pasas por 4 a 6 ciclos."},
+  {"vis": "lista", "title": "CADA CICLO", "items": ["Sueño ligero", "Sueño profundo", "Sueño REM"], "icon": "→", "color": "#73eff7",
+   "say": "Cada ciclo tiene sueño ligero, sueño profundo y sueño REM, cuando más se sueña.", "show": "Cada ciclo tiene sueño ligero, sueño profundo y sueño REM, cuando más se sueña."},
+  {"vis": "barras", "label": "SUEÑO PROFUNDO", "from": 0.8, "to": 0.25, "color": "#73eff7",
+   "say": "El sueño profundo domina la primera mitad de la noche.", "show": "El sueño profundo domina la primera mitad de la noche."},
+  {"vis": "barras", "label": "SUEÑO REM", "from": 0.25, "to": 0.8, "color": "#b79cff",
+   "say": "Y el REM se alarga hacia la madrugada.", "show": "Y el REM se alarga hacia la madrugada."},
+  {"vis": "texto", "label": "MADRUGAR = MENOS REM",
+   "say": "Si recortas la madrugada, pierdes sobre todo sueño REM.", "show": "Si recortas la madrugada, pierdes sobre todo sueño REM."},
+  {"vis": "mito", "text": "Múltiplos exactos de 90 minutos",
+   "say": "Mito: dormir en múltiplos exactos de noventa minutos garantiza despertar descansado. Tus ciclos no son tan exactos.", "show": "Mito: dormir en múltiplos exactos de 90 minutos garantiza despertar descansado. Tus ciclos no son tan exactos."},
+  {"vis": "sello", "mark": "!", "text": "CONSULTA", "color": "#ff8a8a",
+   "say": "Si roncas fuerte, te ahogas de noche o despiertas cansado siempre, consulta.", "show": "Si roncas fuerte, te ahogas de noche o despiertas cansado siempre, consulta."},
+  {"vis": "cierre", "next": "EL INSOMNIO", "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: el insomnio.", "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: el insomnio."}
+ ],
+ "description": "Los ciclos del sueño, explicados en 40 segundos 😴👇\n\n→ Cada ciclo de sueño dura cerca de 90 minutos (varía entre personas y a lo largo de la noche).\n→ En una noche completa pasas por unos 4 a 6 ciclos.\n→ Cada ciclo tiene sueño ligero, sueño profundo y sueño REM, la etapa en la que más se sueña.\n→ El sueño profundo domina la primera mitad de la noche; el REM se alarga hacia la madrugada.\n⚠️ Si recortas las últimas horas de sueño, pierdes sobre todo sueño REM.\n❌ Mito: \"dormir en múltiplos exactos de 90 minutos garantiza despertar descansado\". Tus ciclos no son tan exactos.\n⚠️ Si roncas fuerte, te ahogas de noche o despiertas cansado siempre, consulta a tu médico.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Te despiertas antes de que suene la alarma? Te leo en comentarios.\n\nPróximo video: EL INSOMNIO\n\n#sueño #dormirbien #suenorem #cerebro #descanso #salud #medicina #neurociencia #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "Los ciclos del sueño, explicados en 40 segundos 😴👇\n\n→ Cada ciclo de sueño dura cerca de 90 minutos (varía entre personas y a lo largo de la noche).\n→ En una noche completa pasas por unos 4 a 6 ciclos.\n→ Cada ciclo tiene sueño ligero, sueño profundo y sueño REM, la etapa en la que más se sueña.\n→ El sueño profundo domina la primera mitad de la noche; el REM se alarga hacia la madrugada.\n⚠️ Si recortas las últimas horas de sueño, pierdes sobre todo sueño REM.\n❌ Mito: \"dormir en múltiplos exactos de 90 minutos garantiza despertar descansado\". Tus ciclos no son tan exactos.\n⚠️ Si roncas fuerte, te ahogas de noche o despiertas cansado siempre, consulta a tu médico.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Te despiertas antes de que suene la alarma? Te leo en comentarios.\n\nPróximo video: EL INSOMNIO\n\n#sueño #dormirbien #cerebro #salud #dosisdeciencia"
+}

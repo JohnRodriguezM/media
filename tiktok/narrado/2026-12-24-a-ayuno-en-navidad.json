@@ -1,0 +1,25 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {"vis": "gancho", "kicker": "AYUNO EN NAVIDAD", "big": "24", "size": 300, "sub": "DE DICIEMBRE · ¿AYUNAS?", "pause": 0.2,
+   "say": "Veinticuatro de diciembre: ¿ayunas o cenas?", "show": "24 de diciembre: ¿ayunas o cenas?"},
+  {"vis": "texto", "label": "UNA NOCHE NO TE DEFINE",
+   "say": "Una cena grande no borra meses de buenos hábitos.", "show": "Una cena grande no borra meses de buenos hábitos."},
+  {"vis": "mito", "text": "No comer todo el día para compensar",
+   "say": "Mito: no comer en todo el día para compensar. Muchos llegan con más hambre y comen de más.", "show": "Mito: no comer en todo el día para compensar. Muchos llegan con más hambre y comen de más."},
+  {"vis": "linea", "h": 12, "label": "CENA 10 PM", "label2": "DESAYUNO 10 AM",
+   "say": "Si cenas tarde, doce horas también cuentan: de diez de la noche a diez de la mañana.", "show": "Si cenas tarde, 12 horas también cuentan: de 10 de la noche a 10 de la mañana."},
+  {"vis": "lista", "title": "EN LA CENA", "items": ["Verduras y proteína primero", "Postre pequeño", "Agua entre copas"], "icon": "✓", "color": "#7ee0a8",
+   "say": "En la cena: verduras y proteína primero, postre pequeño y agua entre copas.", "show": "En la cena: verduras y proteína primero, postre pequeño y agua entre copas."},
+  {"vis": "compara", "a": {"title": "CASTIGO", "text": "Ayuno largo"}, "b": {"title": "RUTINA", "text": "Tu horario normal"},
+   "say": "Al día siguiente, nada de castigos: vuelve a tu horario normal.", "show": "Al día siguiente, nada de castigos: vuelve a tu horario normal."},
+  {"vis": "lista", "title": "CONSULTA ANTES", "items": ["Diabetes con medicamentos", "Embarazo o lactancia", "Trastorno alimentario"], "icon": "!", "color": "#ffb86b",
+   "say": "Con diabetes con medicamentos, embarazo, lactancia o trastorno alimentario, no ayunes sin tu médico.", "show": "Con diabetes con medicamentos, embarazo, lactancia o trastorno alimentario, no ayunes sin tu médico."},
+  {"vis": "cierre", "next": "EMPEZAR A AYUNAR", "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: cómo empezar a ayunar.", "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: cómo empezar a ayunar."}
+ ],
+ "description": "Ayuno en Navidad: lo que sí y lo que no 🎄👇\n\n→ Una cena grande no borra meses de buenos hábitos.\n❌ Mito: \"no comer en todo el día para compensar\". Muchas personas llegan con más hambre y terminan comiendo de más.\n→ Si cenas tarde, 12 horas de ayuno también cuentan: por ejemplo, de 10 de la noche a 10 de la mañana.\n✅ En la cena: verduras y proteína primero, postre en porción pequeña y agua entre copas.\n→ Al día siguiente, nada de castigos ni ayunos largos: vuelve a tu horario normal.\n⚠️ Si tienes diabetes con medicamentos, estás embarazada o lactando, o tienes un trastorno alimentario, no ayunes sin hablar con tu médico.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿A qué hora es la cena de Nochebuena en tu casa? Te leo en comentarios.\n\nPróximo video: CÓMO EMPEZAR A AYUNAR\n\n#ayunointermitente #ayuno #navidad #nochebuena #cenanavideña #salud #medicina #habitossaludables #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "Ayuno en Navidad: lo que sí y lo que no 🎄👇\n\n→ Una cena grande no borra meses de buenos hábitos.\n❌ Mito: \"no comer en todo el día para compensar\". Muchas personas llegan con más hambre y terminan comiendo de más.\n→ Si cenas tarde, 12 horas de ayuno también cuentan: por ejemplo, de 10 de la noche a 10 de la mañana.\n✅ En la cena: verduras y proteína primero, postre en porción pequeña y agua entre copas.\n→ Al día siguiente, nada de castigos ni ayunos largos: vuelve a tu horario normal.\n⚠️ Si tienes diabetes con medicamentos, estás embarazada o lactando, o tienes un trastorno alimentario, no ayunes sin hablar con tu médico.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿A qué hora es la cena de Nochebuena en tu casa? Te leo en comentarios.\n\nPróximo video: CÓMO EMPEZAR A AYUNAR\n\n#ayunointermitente #ayuno #navidad #salud #dosisdeciencia"
+}

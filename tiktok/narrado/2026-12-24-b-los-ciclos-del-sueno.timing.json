@@ -1,0 +1,623 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "CICLOS DEL SUEÑO",
+   "big": "90",
+   "size": 300,
+   "sub": "MINUTOS POR CICLO (APROX.)",
+   "pause": 0.2,
+   "say": "Unos noventa minutos dura cada ciclo de sueño.",
+   "show": "Unos 90 minutos dura cada ciclo de sueño.",
+   "start": 0.45,
+   "end": 3.227,
+   "words": [
+    {
+     "w": "Unos",
+     "s": 0.45,
+     "e": 0.778
+    },
+    {
+     "w": "90",
+     "s": 0.778,
+     "e": 1.259
+    },
+    {
+     "w": "minutos",
+     "s": 1.259,
+     "e": 1.739
+    },
+    {
+     "w": "dura",
+     "s": 1.739,
+     "e": 2.068
+    },
+    {
+     "w": "cada",
+     "s": 2.068,
+     "e": 2.396
+    },
+    {
+     "w": "ciclo",
+     "s": 2.396,
+     "e": 2.724
+    },
+    {
+     "w": "de",
+     "s": 2.724,
+     "e": 2.899
+    },
+    {
+     "w": "sueño.",
+     "s": 2.899,
+     "e": 3.227
+    }
+   ]
+  },
+  {
+   "vis": "dato",
+   "label": "EN UNA NOCHE COMPLETA",
+   "value": "4-6",
+   "unit": "CICLOS",
+   "say": "En una noche completa pasas por cuatro a seis ciclos.",
+   "show": "En una noche completa pasas por 4 a 6 ciclos.",
+   "start": 3.427,
+   "end": 6.354,
+   "words": [
+    {
+     "w": "En",
+     "s": 3.427,
+     "e": 3.6
+    },
+    {
+     "w": "una",
+     "s": 3.6,
+     "e": 3.923
+    },
+    {
+     "w": "noche",
+     "s": 3.923,
+     "e": 4.245
+    },
+    {
+     "w": "completa",
+     "s": 4.245,
+     "e": 4.718
+    },
+    {
+     "w": "pasas",
+     "s": 4.718,
+     "e": 5.041
+    },
+    {
+     "w": "por",
+     "s": 5.041,
+     "e": 5.213
+    },
+    {
+     "w": "4",
+     "s": 5.213,
+     "e": 5.536
+    },
+    {
+     "w": "a",
+     "s": 5.536,
+     "e": 5.709
+    },
+    {
+     "w": "6",
+     "s": 5.709,
+     "e": 6.031
+    },
+    {
+     "w": "ciclos.",
+     "s": 6.031,
+     "e": 6.354
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "CADA CICLO",
+   "items": [
+    "Sueño ligero",
+    "Sueño profundo",
+    "Sueño REM"
+   ],
+   "icon": "→",
+   "color": "#73eff7",
+   "say": "Cada ciclo tiene sueño ligero, sueño profundo y sueño REM, cuando más se sueña.",
+   "show": "Cada ciclo tiene sueño ligero, sueño profundo y sueño REM, cuando más se sueña.",
+   "start": 6.634,
+   "end": 11.267,
+   "words": [
+    {
+     "w": "Cada",
+     "s": 6.634,
+     "e": 6.988
+    },
+    {
+     "w": "ciclo",
+     "s": 6.988,
+     "e": 7.343
+    },
+    {
+     "w": "tiene",
+     "s": 7.343,
+     "e": 7.697
+    },
+    {
+     "w": "sueño",
+     "s": 7.697,
+     "e": 8.052
+    },
+    {
+     "w": "ligero,",
+     "s": 8.052,
+     "e": 8.571
+    },
+    {
+     "w": "sueño",
+     "s": 8.571,
+     "e": 8.926
+    },
+    {
+     "w": "profundo",
+     "s": 8.926,
+     "e": 9.445
+    },
+    {
+     "w": "y",
+     "s": 9.445,
+     "e": 9.635
+    },
+    {
+     "w": "sueño",
+     "s": 9.635,
+     "e": 9.989
+    },
+    {
+     "w": "REM,",
+     "s": 9.989,
+     "e": 10.179
+    },
+    {
+     "w": "cuando",
+     "s": 10.179,
+     "e": 10.534
+    },
+    {
+     "w": "más",
+     "s": 10.534,
+     "e": 10.723
+    },
+    {
+     "w": "se",
+     "s": 10.723,
+     "e": 10.913
+    },
+    {
+     "w": "sueña.",
+     "s": 10.913,
+     "e": 11.267
+    }
+   ]
+  },
+  {
+   "vis": "barras",
+   "label": "SUEÑO PROFUNDO",
+   "from": 0.8,
+   "to": 0.25,
+   "color": "#73eff7",
+   "say": "El sueño profundo domina la primera mitad de la noche.",
+   "show": "El sueño profundo domina la primera mitad de la noche.",
+   "start": 11.547,
+   "end": 14.709,
+   "words": [
+    {
+     "w": "El",
+     "s": 11.547,
+     "e": 11.725
+    },
+    {
+     "w": "sueño",
+     "s": 11.725,
+     "e": 12.056
+    },
+    {
+     "w": "profundo",
+     "s": 12.056,
+     "e": 12.542
+    },
+    {
+     "w": "domina",
+     "s": 12.542,
+     "e": 13.028
+    },
+    {
+     "w": "la",
+     "s": 13.028,
+     "e": 13.205
+    },
+    {
+     "w": "primera",
+     "s": 13.205,
+     "e": 13.691
+    },
+    {
+     "w": "mitad",
+     "s": 13.691,
+     "e": 14.022
+    },
+    {
+     "w": "de",
+     "s": 14.022,
+     "e": 14.2
+    },
+    {
+     "w": "la",
+     "s": 14.2,
+     "e": 14.377
+    },
+    {
+     "w": "noche.",
+     "s": 14.377,
+     "e": 14.709
+    }
+   ]
+  },
+  {
+   "vis": "barras",
+   "label": "SUEÑO REM",
+   "from": 0.25,
+   "to": 0.8,
+   "color": "#b79cff",
+   "say": "Y el REM se alarga hacia la madrugada.",
+   "show": "Y el REM se alarga hacia la madrugada.",
+   "start": 14.989,
+   "end": 17.339,
+   "words": [
+    {
+     "w": "Y",
+     "s": 14.989,
+     "e": 15.167
+    },
+    {
+     "w": "el",
+     "s": 15.167,
+     "e": 15.344
+    },
+    {
+     "w": "REM",
+     "s": 15.344,
+     "e": 15.522
+    },
+    {
+     "w": "se",
+     "s": 15.522,
+     "e": 15.7
+    },
+    {
+     "w": "alarga",
+     "s": 15.7,
+     "e": 16.187
+    },
+    {
+     "w": "hacia",
+     "s": 16.187,
+     "e": 16.52
+    },
+    {
+     "w": "la",
+     "s": 16.52,
+     "e": 16.697
+    },
+    {
+     "w": "madrugada.",
+     "s": 16.697,
+     "e": 17.339
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "MADRUGAR = MENOS REM",
+   "say": "Si recortas la madrugada, pierdes sobre todo sueño REM.",
+   "show": "Si recortas la madrugada, pierdes sobre todo sueño REM.",
+   "start": 17.619,
+   "end": 20.994,
+   "words": [
+    {
+     "w": "Si",
+     "s": 17.619,
+     "e": 17.82
+    },
+    {
+     "w": "recortas",
+     "s": 17.82,
+     "e": 18.369
+    },
+    {
+     "w": "la",
+     "s": 18.369,
+     "e": 18.57
+    },
+    {
+     "w": "madrugada,",
+     "s": 18.57,
+     "e": 19.294
+    },
+    {
+     "w": "pierdes",
+     "s": 19.294,
+     "e": 19.668
+    },
+    {
+     "w": "sobre",
+     "s": 19.668,
+     "e": 20.043
+    },
+    {
+     "w": "todo",
+     "s": 20.043,
+     "e": 20.418
+    },
+    {
+     "w": "sueño",
+     "s": 20.418,
+     "e": 20.793
+    },
+    {
+     "w": "REM.",
+     "s": 20.793,
+     "e": 20.994
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "Múltiplos exactos de 90 minutos",
+   "say": "Mito: dormir en múltiplos exactos de noventa minutos garantiza despertar descansado. Tus ciclos no son tan exactos.",
+   "show": "Mito: dormir en múltiplos exactos de 90 minutos garantiza despertar descansado. Tus ciclos no son tan exactos.",
+   "start": 21.274,
+   "end": 28.169,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 21.274,
+     "e": 21.64
+    },
+    {
+     "w": "dormir",
+     "s": 21.64,
+     "e": 22.005
+    },
+    {
+     "w": "en",
+     "s": 22.005,
+     "e": 22.201
+    },
+    {
+     "w": "múltiplos",
+     "s": 22.201,
+     "e": 22.736
+    },
+    {
+     "w": "exactos",
+     "s": 22.736,
+     "e": 23.272
+    },
+    {
+     "w": "de",
+     "s": 23.272,
+     "e": 23.467
+    },
+    {
+     "w": "90",
+     "s": 23.467,
+     "e": 24.003
+    },
+    {
+     "w": "minutos",
+     "s": 24.003,
+     "e": 24.539
+    },
+    {
+     "w": "garantiza",
+     "s": 24.539,
+     "e": 25.244
+    },
+    {
+     "w": "despertar",
+     "s": 25.244,
+     "e": 25.78
+    },
+    {
+     "w": "descansado.",
+     "s": 25.78,
+     "e": 26.485
+    },
+    {
+     "w": "Tus",
+     "s": 26.485,
+     "e": 26.681
+    },
+    {
+     "w": "ciclos",
+     "s": 26.681,
+     "e": 27.047
+    },
+    {
+     "w": "no",
+     "s": 27.047,
+     "e": 27.242
+    },
+    {
+     "w": "son",
+     "s": 27.242,
+     "e": 27.438
+    },
+    {
+     "w": "tan",
+     "s": 27.438,
+     "e": 27.633
+    },
+    {
+     "w": "exactos.",
+     "s": 27.633,
+     "e": 28.169
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "!",
+   "text": "CONSULTA",
+   "color": "#ff8a8a",
+   "say": "Si roncas fuerte, te ahogas de noche o despiertas cansado siempre, consulta.",
+   "show": "Si roncas fuerte, te ahogas de noche o despiertas cansado siempre, consulta.",
+   "start": 28.449,
+   "end": 32.634,
+   "words": [
+    {
+     "w": "Si",
+     "s": 28.449,
+     "e": 28.635
+    },
+    {
+     "w": "roncas",
+     "s": 28.635,
+     "e": 28.984
+    },
+    {
+     "w": "fuerte,",
+     "s": 28.984,
+     "e": 29.333
+    },
+    {
+     "w": "te",
+     "s": 29.333,
+     "e": 29.519
+    },
+    {
+     "w": "ahogas",
+     "s": 29.519,
+     "e": 30.03
+    },
+    {
+     "w": "de",
+     "s": 30.03,
+     "e": 30.217
+    },
+    {
+     "w": "noche",
+     "s": 30.217,
+     "e": 30.566
+    },
+    {
+     "w": "o",
+     "s": 30.566,
+     "e": 30.752
+    },
+    {
+     "w": "despiertas",
+     "s": 30.752,
+     "e": 31.263
+    },
+    {
+     "w": "cansado",
+     "s": 31.263,
+     "e": 31.774
+    },
+    {
+     "w": "siempre,",
+     "s": 31.774,
+     "e": 32.123
+    },
+    {
+     "w": "consulta.",
+     "s": 32.123,
+     "e": 32.634
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "EL INSOMNIO",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: el insomnio.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: el insomnio.",
+   "start": 32.914,
+   "end": 36.864,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 32.914,
+     "e": 33.412
+    },
+    {
+     "w": "tu",
+     "s": 33.412,
+     "e": 33.595
+    },
+    {
+     "w": "ventana",
+     "s": 33.595,
+     "e": 34.093
+    },
+    {
+     "w": "en",
+     "s": 34.093,
+     "e": 34.275
+    },
+    {
+     "w": "el",
+     "s": 34.275,
+     "e": 34.458
+    },
+    {
+     "w": "link",
+     "s": 34.458,
+     "e": 34.64
+    },
+    {
+     "w": "de",
+     "s": 34.64,
+     "e": 34.822
+    },
+    {
+     "w": "mi",
+     "s": 34.822,
+     "e": 35.004
+    },
+    {
+     "w": "perfil.",
+     "s": 35.004,
+     "e": 35.344
+    },
+    {
+     "w": "Sígueme",
+     "s": 35.344,
+     "e": 35.843
+    },
+    {
+     "w": "para:",
+     "s": 35.843,
+     "e": 36.184
+    },
+    {
+     "w": "el",
+     "s": 36.184,
+     "e": 36.366
+    },
+    {
+     "w": "insomnio.",
+     "s": 36.366,
+     "e": 36.864
+    }
+   ]
+  }
+ ],
+ "total": 38.26441666666667,
+ "scene3d": "molecule"
+}
