@@ -1,0 +1,90 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "EMPEZAR A AYUNAR",
+   "big": "12h",
+   "size": 280,
+   "sub": "EL PRIMER PASO",
+   "pause": 0.2,
+   "say": "Empieza con doce horas, no con veinticuatro.",
+   "show": "Empieza con 12 horas, no con 24."
+  },
+  {
+   "vis": "linea",
+   "h": 12,
+   "label": "CENA 7 PM",
+   "label2": "DESAYUNO 7 AM",
+   "say": "Ejemplo: cenas a las siete de la noche y desayunas a las siete de la mañana.",
+   "show": "Ejemplo: cenas a las 7 de la noche y desayunas a las 7 de la mañana."
+  },
+  {
+   "vis": "texto",
+   "label": "DORMIR TAMBIÉN CUENTA",
+   "say": "Buena parte de esas horas pasan mientras duermes.",
+   "show": "Buena parte de esas horas pasan mientras duermes."
+  },
+  {
+   "vis": "barras",
+   "label": "SUBE DE A POCO",
+   "from": 0.5,
+   "to": 0.67,
+   "color": "#7fd8a8",
+   "h": 14,
+   "say": "Si te sientes bien, sube de a una hora, hasta catorce o dieciséis.",
+   "show": "Si te sientes bien, sube de a una hora, hasta 14 o 16."
+  },
+  {
+   "vis": "lista",
+   "title": "EN LAS HORAS SIN COMER",
+   "items": [
+    "Agua",
+    "Café o té sin azúcar",
+    "Nada de picar"
+   ],
+   "icon": "✓",
+   "color": "#7ee0a8",
+   "say": "En las horas sin comer: agua, café o té sin azúcar, y nada de picar.",
+   "show": "En las horas sin comer: agua, café o té sin azúcar, y nada de picar."
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "MEJOR",
+    "text": "Proteína y verduras"
+   },
+   "b": {
+    "title": "EVITA",
+    "text": "Ultraprocesados"
+   },
+   "say": "Al romperlo, comida real: proteína y verduras, no ultraprocesados.",
+   "show": "Al romperlo, comida real: proteína y verduras, no ultraprocesados."
+  },
+  {
+   "vis": "mito",
+   "text": "Más horas siempre es mejor",
+   "say": "Mito: más horas siempre es mejor. Lo que importa es poder sostenerlo.",
+   "show": "Mito: más horas siempre es mejor. Lo que importa es poder sostenerlo."
+  },
+  {
+   "vis": "sello",
+   "mark": "!",
+   "text": "CONSULTA ANTES",
+   "color": "#ffb86b",
+   "say": "Con diabetes con medicamentos, embarazo, lactancia o trastorno alimentario, habla antes con tu médico.",
+   "show": "Con diabetes con medicamentos, embarazo, lactancia o trastorno alimentario, habla antes con tu médico."
+  },
+  {
+   "vis": "cierre",
+   "next": "TU PRIMERA SEMANA",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: tu primera semana de ayuno.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: tu primera semana de ayuno."
+  }
+ ],
+ "description": "¿Quieres empezar a ayunar? Empieza por aquí 👇\n\n→ Empieza con 12 horas, no con 24. Por ejemplo: cenas a las 7 de la noche y desayunas a las 7 de la mañana.\n→ Buena parte de esas horas pasan mientras duermes.\n→ Si te sientes bien, sube de a una hora (cada varios días), hasta 14 o 16 horas. No hay prisa.\n✅ En las horas sin comer: agua, café o té sin azúcar, y nada de picar.\n✅ Al romper el ayuno, comida real: proteína y verduras, no ultraprocesados.\n❌ Mito: \"más horas siempre es mejor\". Lo que más importa es un horario que puedas sostener.\n⚠️ Si tienes diabetes con medicamentos, estás embarazada o lactando, o tienes o tuviste un trastorno alimentario, habla antes con tu médico.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿A qué hora cenas normalmente? Te leo en comentarios.\n\nPróximo video: TU PRIMERA SEMANA DE AYUNO\n\n#ayunointermitente #ayuno #ayuno12horas #comoempezar #salud #medicina #habitossaludables #nutricion #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "¿Quieres empezar a ayunar? Empieza por aquí 👇\n\n→ Empieza con 12 horas, no con 24. Por ejemplo: cenas a las 7 de la noche y desayunas a las 7 de la mañana.\n→ Buena parte de esas horas pasan mientras duermes.\n→ Si te sientes bien, sube de a una hora (cada varios días), hasta 14 o 16 horas. No hay prisa.\n✅ En las horas sin comer: agua, café o té sin azúcar, y nada de picar.\n✅ Al romper el ayuno, comida real: proteína y verduras, no ultraprocesados.\n❌ Mito: \"más horas siempre es mejor\". Lo que más importa es un horario que puedas sostener.\n⚠️ Si tienes diabetes con medicamentos, estás embarazada o lactando, o tienes o tuviste un trastorno alimentario, habla antes con tu médico.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿A qué hora cenas normalmente? Te leo en comentarios.\n\nPróximo video: TU PRIMERA SEMANA DE AYUNO\n\n#ayunointermitente #ayuno #salud #habitossaludables #dosisdeciencia"
+}

@@ -1,0 +1,673 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "EMPEZAR A AYUNAR",
+   "big": "12h",
+   "size": 280,
+   "sub": "EL PRIMER PASO",
+   "pause": 0.2,
+   "say": "Empieza con doce horas, no con veinticuatro.",
+   "show": "Empieza con 12 horas, no con 24.",
+   "start": 0.45,
+   "end": 2.95,
+   "words": [
+    {
+     "w": "Empieza",
+     "s": 0.45,
+     "e": 0.973
+    },
+    {
+     "w": "con",
+     "s": 0.973,
+     "e": 1.164
+    },
+    {
+     "w": "12",
+     "s": 1.164,
+     "e": 1.688
+    },
+    {
+     "w": "horas,",
+     "s": 1.688,
+     "e": 2.045
+    },
+    {
+     "w": "no",
+     "s": 2.045,
+     "e": 2.236
+    },
+    {
+     "w": "con",
+     "s": 2.236,
+     "e": 2.427
+    },
+    {
+     "w": "24.",
+     "s": 2.427,
+     "e": 2.95
+    }
+   ]
+  },
+  {
+   "vis": "linea",
+   "h": 12,
+   "label": "CENA 7 PM",
+   "label2": "DESAYUNO 7 AM",
+   "say": "Ejemplo: cenas a las siete de la noche y desayunas a las siete de la mañana.",
+   "show": "Ejemplo: cenas a las 7 de la noche y desayunas a las 7 de la mañana.",
+   "start": 3.15,
+   "end": 7.079,
+   "words": [
+    {
+     "w": "Ejemplo:",
+     "s": 3.15,
+     "e": 3.571
+    },
+    {
+     "w": "cenas",
+     "s": 3.571,
+     "e": 3.858
+    },
+    {
+     "w": "a",
+     "s": 3.858,
+     "e": 4.012
+    },
+    {
+     "w": "las",
+     "s": 4.012,
+     "e": 4.166
+    },
+    {
+     "w": "7",
+     "s": 4.166,
+     "e": 4.453
+    },
+    {
+     "w": "de",
+     "s": 4.453,
+     "e": 4.607
+    },
+    {
+     "w": "la",
+     "s": 4.607,
+     "e": 4.76
+    },
+    {
+     "w": "noche",
+     "s": 4.76,
+     "e": 5.048
+    },
+    {
+     "w": "y",
+     "s": 5.048,
+     "e": 5.201
+    },
+    {
+     "w": "desayunas",
+     "s": 5.201,
+     "e": 5.756
+    },
+    {
+     "w": "a",
+     "s": 5.756,
+     "e": 5.91
+    },
+    {
+     "w": "las",
+     "s": 5.91,
+     "e": 6.063
+    },
+    {
+     "w": "7",
+     "s": 6.063,
+     "e": 6.351
+    },
+    {
+     "w": "de",
+     "s": 6.351,
+     "e": 6.504
+    },
+    {
+     "w": "la",
+     "s": 6.504,
+     "e": 6.658
+    },
+    {
+     "w": "mañana.",
+     "s": 6.658,
+     "e": 7.079
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "DORMIR TAMBIÉN CUENTA",
+   "say": "Buena parte de esas horas pasan mientras duermes.",
+   "show": "Buena parte de esas horas pasan mientras duermes.",
+   "start": 7.359,
+   "end": 10.072,
+   "words": [
+    {
+     "w": "Buena",
+     "s": 7.359,
+     "e": 7.719
+    },
+    {
+     "w": "parte",
+     "s": 7.719,
+     "e": 8.079
+    },
+    {
+     "w": "de",
+     "s": 8.079,
+     "e": 8.272
+    },
+    {
+     "w": "esas",
+     "s": 8.272,
+     "e": 8.632
+    },
+    {
+     "w": "horas",
+     "s": 8.632,
+     "e": 8.992
+    },
+    {
+     "w": "pasan",
+     "s": 8.992,
+     "e": 9.352
+    },
+    {
+     "w": "mientras",
+     "s": 9.352,
+     "e": 9.712
+    },
+    {
+     "w": "duermes.",
+     "s": 9.712,
+     "e": 10.072
+    }
+   ]
+  },
+  {
+   "vis": "barras",
+   "label": "SUBE DE A POCO",
+   "from": 0.5,
+   "to": 0.67,
+   "color": "#7fd8a8",
+   "h": 14,
+   "say": "Si te sientes bien, sube de a una hora, hasta catorce o dieciséis.",
+   "show": "Si te sientes bien, sube de a una hora, hasta 14 o 16.",
+   "start": 10.352,
+   "end": 13.833,
+   "words": [
+    {
+     "w": "Si",
+     "s": 10.352,
+     "e": 10.519
+    },
+    {
+     "w": "te",
+     "s": 10.519,
+     "e": 10.686
+    },
+    {
+     "w": "sientes",
+     "s": 10.686,
+     "e": 10.999
+    },
+    {
+     "w": "bien,",
+     "s": 10.999,
+     "e": 11.166
+    },
+    {
+     "w": "sube",
+     "s": 11.166,
+     "e": 11.478
+    },
+    {
+     "w": "de",
+     "s": 11.478,
+     "e": 11.646
+    },
+    {
+     "w": "a",
+     "s": 11.646,
+     "e": 11.813
+    },
+    {
+     "w": "una",
+     "s": 11.813,
+     "e": 12.125
+    },
+    {
+     "w": "hora,",
+     "s": 12.125,
+     "e": 12.438
+    },
+    {
+     "w": "hasta",
+     "s": 12.438,
+     "e": 12.75
+    },
+    {
+     "w": "14",
+     "s": 12.75,
+     "e": 13.208
+    },
+    {
+     "w": "o",
+     "s": 13.208,
+     "e": 13.375
+    },
+    {
+     "w": "16.",
+     "s": 13.375,
+     "e": 13.833
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "EN LAS HORAS SIN COMER",
+   "items": [
+    "Agua",
+    "Café o té sin azúcar",
+    "Nada de picar"
+   ],
+   "icon": "✓",
+   "color": "#7ee0a8",
+   "say": "En las horas sin comer: agua, café o té sin azúcar, y nada de picar.",
+   "show": "En las horas sin comer: agua, café o té sin azúcar, y nada de picar.",
+   "start": 14.113,
+   "end": 17.872,
+   "words": [
+    {
+     "w": "En",
+     "s": 14.113,
+     "e": 14.284
+    },
+    {
+     "w": "las",
+     "s": 14.284,
+     "e": 14.456
+    },
+    {
+     "w": "horas",
+     "s": 14.456,
+     "e": 14.776
+    },
+    {
+     "w": "sin",
+     "s": 14.776,
+     "e": 14.947
+    },
+    {
+     "w": "comer:",
+     "s": 14.947,
+     "e": 15.267
+    },
+    {
+     "w": "agua,",
+     "s": 15.267,
+     "e": 15.587
+    },
+    {
+     "w": "café",
+     "s": 15.587,
+     "e": 15.907
+    },
+    {
+     "w": "o",
+     "s": 15.907,
+     "e": 16.078
+    },
+    {
+     "w": "té",
+     "s": 16.078,
+     "e": 16.249
+    },
+    {
+     "w": "sin",
+     "s": 16.249,
+     "e": 16.42
+    },
+    {
+     "w": "azúcar,",
+     "s": 16.42,
+     "e": 16.889
+    },
+    {
+     "w": "y",
+     "s": 16.889,
+     "e": 17.061
+    },
+    {
+     "w": "nada",
+     "s": 17.061,
+     "e": 17.381
+    },
+    {
+     "w": "de",
+     "s": 17.381,
+     "e": 17.552
+    },
+    {
+     "w": "picar.",
+     "s": 17.552,
+     "e": 17.872
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "MEJOR",
+    "text": "Proteína y verduras"
+   },
+   "b": {
+    "title": "EVITA",
+    "text": "Ultraprocesados"
+   },
+   "say": "Al romperlo, comida real: proteína y verduras, no ultraprocesados.",
+   "show": "Al romperlo, comida real: proteína y verduras, no ultraprocesados.",
+   "start": 18.152,
+   "end": 21.975,
+   "words": [
+    {
+     "w": "Al",
+     "s": 18.152,
+     "e": 18.34
+    },
+    {
+     "w": "romperlo,",
+     "s": 18.34,
+     "e": 18.856
+    },
+    {
+     "w": "comida",
+     "s": 18.856,
+     "e": 19.372
+    },
+    {
+     "w": "real:",
+     "s": 19.372,
+     "e": 19.56
+    },
+    {
+     "w": "proteína",
+     "s": 19.56,
+     "e": 20.076
+    },
+    {
+     "w": "y",
+     "s": 20.076,
+     "e": 20.264
+    },
+    {
+     "w": "verduras,",
+     "s": 20.264,
+     "e": 20.779
+    },
+    {
+     "w": "no",
+     "s": 20.779,
+     "e": 20.968
+    },
+    {
+     "w": "ultraprocesados.",
+     "s": 20.968,
+     "e": 21.975
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "Más horas siempre es mejor",
+   "say": "Mito: más horas siempre es mejor. Lo que importa es poder sostenerlo.",
+   "show": "Mito: más horas siempre es mejor. Lo que importa es poder sostenerlo.",
+   "start": 22.255,
+   "end": 25.992,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 22.255,
+     "e": 22.592
+    },
+    {
+     "w": "más",
+     "s": 22.592,
+     "e": 22.773
+    },
+    {
+     "w": "horas",
+     "s": 22.773,
+     "e": 23.11
+    },
+    {
+     "w": "siempre",
+     "s": 23.11,
+     "e": 23.448
+    },
+    {
+     "w": "es",
+     "s": 23.448,
+     "e": 23.629
+    },
+    {
+     "w": "mejor.",
+     "s": 23.629,
+     "e": 23.966
+    },
+    {
+     "w": "Lo",
+     "s": 23.966,
+     "e": 24.147
+    },
+    {
+     "w": "que",
+     "s": 24.147,
+     "e": 24.327
+    },
+    {
+     "w": "importa",
+     "s": 24.327,
+     "e": 24.822
+    },
+    {
+     "w": "es",
+     "s": 24.822,
+     "e": 25.003
+    },
+    {
+     "w": "poder",
+     "s": 25.003,
+     "e": 25.34
+    },
+    {
+     "w": "sostenerlo.",
+     "s": 25.34,
+     "e": 25.992
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "!",
+   "text": "CONSULTA ANTES",
+   "color": "#ffb86b",
+   "say": "Con diabetes con medicamentos, embarazo, lactancia o trastorno alimentario, habla antes con tu médico.",
+   "show": "Con diabetes con medicamentos, embarazo, lactancia o trastorno alimentario, habla antes con tu médico.",
+   "start": 26.272,
+   "end": 32.121,
+   "words": [
+    {
+     "w": "Con",
+     "s": 26.272,
+     "e": 26.453
+    },
+    {
+     "w": "diabetes",
+     "s": 26.453,
+     "e": 26.95
+    },
+    {
+     "w": "con",
+     "s": 26.95,
+     "e": 27.131
+    },
+    {
+     "w": "medicamentos,",
+     "s": 27.131,
+     "e": 27.943
+    },
+    {
+     "w": "embarazo,",
+     "s": 27.943,
+     "e": 28.597
+    },
+    {
+     "w": "lactancia",
+     "s": 28.597,
+     "e": 29.094
+    },
+    {
+     "w": "o",
+     "s": 29.094,
+     "e": 29.275
+    },
+    {
+     "w": "trastorno",
+     "s": 29.275,
+     "e": 29.772
+    },
+    {
+     "w": "alimentario,",
+     "s": 29.772,
+     "e": 30.584
+    },
+    {
+     "w": "habla",
+     "s": 30.584,
+     "e": 30.923
+    },
+    {
+     "w": "antes",
+     "s": 30.923,
+     "e": 31.262
+    },
+    {
+     "w": "con",
+     "s": 31.262,
+     "e": 31.443
+    },
+    {
+     "w": "tu",
+     "s": 31.443,
+     "e": 31.625
+    },
+    {
+     "w": "médico.",
+     "s": 31.625,
+     "e": 32.121
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "TU PRIMERA SEMANA",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: tu primera semana de ayuno.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: tu primera semana de ayuno.",
+   "start": 32.401,
+   "end": 37.184,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 32.401,
+     "e": 32.866
+    },
+    {
+     "w": "tu",
+     "s": 32.866,
+     "e": 33.036
+    },
+    {
+     "w": "ventana",
+     "s": 33.036,
+     "e": 33.501
+    },
+    {
+     "w": "en",
+     "s": 33.501,
+     "e": 33.671
+    },
+    {
+     "w": "el",
+     "s": 33.671,
+     "e": 33.84
+    },
+    {
+     "w": "link",
+     "s": 33.84,
+     "e": 34.01
+    },
+    {
+     "w": "de",
+     "s": 34.01,
+     "e": 34.18
+    },
+    {
+     "w": "mi",
+     "s": 34.18,
+     "e": 34.35
+    },
+    {
+     "w": "perfil.",
+     "s": 34.35,
+     "e": 34.667
+    },
+    {
+     "w": "Sígueme",
+     "s": 34.667,
+     "e": 35.132
+    },
+    {
+     "w": "para:",
+     "s": 35.132,
+     "e": 35.449
+    },
+    {
+     "w": "tu",
+     "s": 35.449,
+     "e": 35.619
+    },
+    {
+     "w": "primera",
+     "s": 35.619,
+     "e": 36.084
+    },
+    {
+     "w": "semana",
+     "s": 36.084,
+     "e": 36.549
+    },
+    {
+     "w": "de",
+     "s": 36.549,
+     "e": 36.719
+    },
+    {
+     "w": "ayuno.",
+     "s": 36.719,
+     "e": 37.184
+    }
+   ]
+  }
+ ],
+ "total": 38.583958333333335,
+ "scene3d": "cell"
+}

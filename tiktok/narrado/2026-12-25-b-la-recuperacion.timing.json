@@ -1,0 +1,664 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "LA RECUPERACIÓN",
+   "big": "48h",
+   "size": 280,
+   "sub": "PARA EL MISMO MÚSCULO",
+   "pause": 0.2,
+   "say": "¿Cuarenta y ocho horas para recuperar el músculo?",
+   "show": "¿48 horas para recuperar el músculo?",
+   "start": 0.45,
+   "end": 3.08,
+   "words": [
+    {
+     "w": "¿48",
+     "s": 0.45,
+     "e": 0.971
+    },
+    {
+     "w": "horas",
+     "s": 0.971,
+     "e": 1.327
+    },
+    {
+     "w": "para",
+     "s": 1.327,
+     "e": 1.682
+    },
+    {
+     "w": "recuperar",
+     "s": 1.682,
+     "e": 2.369
+    },
+    {
+     "w": "el",
+     "s": 2.369,
+     "e": 2.559
+    },
+    {
+     "w": "músculo?",
+     "s": 2.559,
+     "e": 3.08
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "SE ADAPTA AL DESCANSAR",
+   "say": "El entrenamiento es el estímulo; el músculo se adapta mientras descansas.",
+   "show": "El entrenamiento es el estímulo; el músculo se adapta mientras descansas.",
+   "start": 3.28,
+   "end": 7.359,
+   "words": [
+    {
+     "w": "El",
+     "s": 3.28,
+     "e": 3.456
+    },
+    {
+     "w": "entrenamiento",
+     "s": 3.456,
+     "e": 4.245
+    },
+    {
+     "w": "es",
+     "s": 4.245,
+     "e": 4.421
+    },
+    {
+     "w": "el",
+     "s": 4.421,
+     "e": 4.597
+    },
+    {
+     "w": "estímulo;",
+     "s": 4.597,
+     "e": 5.232
+    },
+    {
+     "w": "el",
+     "s": 5.232,
+     "e": 5.408
+    },
+    {
+     "w": "músculo",
+     "s": 5.408,
+     "e": 5.89
+    },
+    {
+     "w": "se",
+     "s": 5.89,
+     "e": 6.066
+    },
+    {
+     "w": "adapta",
+     "s": 6.066,
+     "e": 6.548
+    },
+    {
+     "w": "mientras",
+     "s": 6.548,
+     "e": 6.877
+    },
+    {
+     "w": "descansas.",
+     "s": 6.877,
+     "e": 7.359
+    }
+   ]
+  },
+  {
+   "vis": "dato",
+   "label": "LAS GUÍAS SUGIEREN",
+   "value": "≈48",
+   "unit": "HORAS ENTRE SESIONES",
+   "say": "Las guías sugieren unas cuarenta y ocho horas antes de repetir el mismo músculo.",
+   "show": "Las guías sugieren unas 48 horas antes de repetir el mismo músculo.",
+   "start": 7.639,
+   "end": 12.038,
+   "words": [
+    {
+     "w": "Las",
+     "s": 7.639,
+     "e": 7.835
+    },
+    {
+     "w": "guías",
+     "s": 7.835,
+     "e": 8.031
+    },
+    {
+     "w": "sugieren",
+     "s": 8.031,
+     "e": 8.568
+    },
+    {
+     "w": "unas",
+     "s": 8.568,
+     "e": 8.935
+    },
+    {
+     "w": "48",
+     "s": 8.935,
+     "e": 9.472
+    },
+    {
+     "w": "horas",
+     "s": 9.472,
+     "e": 9.838
+    },
+    {
+     "w": "antes",
+     "s": 9.838,
+     "e": 10.205
+    },
+    {
+     "w": "de",
+     "s": 10.205,
+     "e": 10.401
+    },
+    {
+     "w": "repetir",
+     "s": 10.401,
+     "e": 10.938
+    },
+    {
+     "w": "el",
+     "s": 10.938,
+     "e": 11.134
+    },
+    {
+     "w": "mismo",
+     "s": 11.134,
+     "e": 11.501
+    },
+    {
+     "w": "músculo.",
+     "s": 11.501,
+     "e": 12.038
+    }
+   ]
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "UN DÍA",
+    "text": "Piernas"
+   },
+   "b": {
+    "title": "OTRO DÍA",
+    "text": "Brazos y espalda"
+   },
+   "say": "Puedes alternar: piernas un día, brazos y espalda otro.",
+   "show": "Puedes alternar: piernas un día, brazos y espalda otro.",
+   "start": 12.318,
+   "end": 15.457,
+   "words": [
+    {
+     "w": "Puedes",
+     "s": 12.318,
+     "e": 12.686
+    },
+    {
+     "w": "alternar:",
+     "s": 12.686,
+     "e": 13.224
+    },
+    {
+     "w": "piernas",
+     "s": 13.224,
+     "e": 13.592
+    },
+    {
+     "w": "un",
+     "s": 13.592,
+     "e": 13.789
+    },
+    {
+     "w": "día,",
+     "s": 13.789,
+     "e": 13.986
+    },
+    {
+     "w": "brazos",
+     "s": 13.986,
+     "e": 14.353
+    },
+    {
+     "w": "y",
+     "s": 14.353,
+     "e": 14.55
+    },
+    {
+     "w": "espalda",
+     "s": 14.55,
+     "e": 15.089
+    },
+    {
+     "w": "otro.",
+     "s": 15.089,
+     "e": 15.457
+    }
+   ]
+  },
+  {
+   "vis": "nivel",
+   "label": "DORMIR POCO",
+   "from": 0.9,
+   "to": 0.35,
+   "say": "Dormir poco frena la recuperación.",
+   "show": "Dormir poco frena la recuperación.",
+   "start": 15.737,
+   "end": 17.864,
+   "words": [
+    {
+     "w": "Dormir",
+     "s": 15.737,
+     "e": 16.096
+    },
+    {
+     "w": "poco",
+     "s": 16.096,
+     "e": 16.454
+    },
+    {
+     "w": "frena",
+     "s": 16.454,
+     "e": 16.813
+    },
+    {
+     "w": "la",
+     "s": 16.813,
+     "e": 17.005
+    },
+    {
+     "w": "recuperación.",
+     "s": 17.005,
+     "e": 17.864
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "RECUPERA MEJOR",
+   "items": [
+    "Dormir 7 a 9 horas",
+    "Proteína en cada comida",
+    "Caminar suave"
+   ],
+   "icon": "✓",
+   "color": "#7fd8a8",
+   "say": "Ayuda dormir de siete a nueve horas, comer proteína y caminar suave al descansar.",
+   "show": "Ayuda dormir de 7 a 9 horas, comer proteína y caminar suave al descansar.",
+   "start": 18.144,
+   "end": 22.628,
+   "words": [
+    {
+     "w": "Ayuda",
+     "s": 18.144,
+     "e": 18.613
+    },
+    {
+     "w": "dormir",
+     "s": 18.613,
+     "e": 18.934
+    },
+    {
+     "w": "de",
+     "s": 18.934,
+     "e": 19.105
+    },
+    {
+     "w": "7",
+     "s": 19.105,
+     "e": 19.425
+    },
+    {
+     "w": "a",
+     "s": 19.425,
+     "e": 19.596
+    },
+    {
+     "w": "9",
+     "s": 19.596,
+     "e": 19.917
+    },
+    {
+     "w": "horas,",
+     "s": 19.917,
+     "e": 20.237
+    },
+    {
+     "w": "comer",
+     "s": 20.237,
+     "e": 20.557
+    },
+    {
+     "w": "proteína",
+     "s": 20.557,
+     "e": 21.027
+    },
+    {
+     "w": "y",
+     "s": 21.027,
+     "e": 21.198
+    },
+    {
+     "w": "caminar",
+     "s": 21.198,
+     "e": 21.667
+    },
+    {
+     "w": "suave",
+     "s": 21.667,
+     "e": 21.987
+    },
+    {
+     "w": "al",
+     "s": 21.987,
+     "e": 22.159
+    },
+    {
+     "w": "descansar.",
+     "s": 22.159,
+     "e": 22.628
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "Si no duele, no sirvió",
+   "say": "Mito: si no te duele, no sirvió. El dolor no mide qué tan bien entrenaste.",
+   "show": "Mito: si no te duele, no sirvió. El dolor no mide qué tan bien entrenaste.",
+   "start": 22.908,
+   "end": 27.136,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 22.908,
+     "e": 23.268
+    },
+    {
+     "w": "si",
+     "s": 23.268,
+     "e": 23.461
+    },
+    {
+     "w": "no",
+     "s": 23.461,
+     "e": 23.653
+    },
+    {
+     "w": "te",
+     "s": 23.653,
+     "e": 23.846
+    },
+    {
+     "w": "duele,",
+     "s": 23.846,
+     "e": 24.206
+    },
+    {
+     "w": "no",
+     "s": 24.206,
+     "e": 24.398
+    },
+    {
+     "w": "sirvió.",
+     "s": 24.398,
+     "e": 24.758
+    },
+    {
+     "w": "El",
+     "s": 24.758,
+     "e": 24.951
+    },
+    {
+     "w": "dolor",
+     "s": 24.951,
+     "e": 25.311
+    },
+    {
+     "w": "no",
+     "s": 25.311,
+     "e": 25.503
+    },
+    {
+     "w": "mide",
+     "s": 25.503,
+     "e": 25.863
+    },
+    {
+     "w": "qué",
+     "s": 25.863,
+     "e": 26.056
+    },
+    {
+     "w": "tan",
+     "s": 26.056,
+     "e": 26.249
+    },
+    {
+     "w": "bien",
+     "s": 26.249,
+     "e": 26.441
+    },
+    {
+     "w": "entrenaste.",
+     "s": 26.441,
+     "e": 27.136
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "grey": true,
+   "say": "¿Hielo o masajes para recuperarte más rápido? Zona gris.",
+   "show": "¿Hielo o masajes para recuperarte más rápido? Zona gris.",
+   "start": 27.416,
+   "end": 30.532,
+   "words": [
+    {
+     "w": "¿Hielo",
+     "s": 27.416,
+     "e": 27.73
+    },
+    {
+     "w": "o",
+     "s": 27.73,
+     "e": 27.898
+    },
+    {
+     "w": "masajes",
+     "s": 27.898,
+     "e": 28.357
+    },
+    {
+     "w": "para",
+     "s": 28.357,
+     "e": 28.671
+    },
+    {
+     "w": "recuperarte",
+     "s": 28.671,
+     "e": 29.423
+    },
+    {
+     "w": "más",
+     "s": 29.423,
+     "e": 29.591
+    },
+    {
+     "w": "rápido?",
+     "s": 29.591,
+     "e": 30.05
+    },
+    {
+     "w": "Zona",
+     "s": 30.05,
+     "e": 30.364
+    },
+    {
+     "w": "gris.",
+     "s": 30.364,
+     "e": 30.532
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "!",
+   "text": "CONSULTA",
+   "color": "#ff8a8a",
+   "say": "Dolor muy intenso, hinchazón u orina oscura tras entrenar: consulta pronto.",
+   "show": "Dolor muy intenso, hinchazón u orina oscura tras entrenar: consulta pronto.",
+   "start": 30.812,
+   "end": 35.04,
+   "words": [
+    {
+     "w": "Dolor",
+     "s": 30.812,
+     "e": 31.153
+    },
+    {
+     "w": "muy",
+     "s": 31.153,
+     "e": 31.336
+    },
+    {
+     "w": "intenso,",
+     "s": 31.336,
+     "e": 31.835
+    },
+    {
+     "w": "hinchazón",
+     "s": 31.835,
+     "e": 32.335
+    },
+    {
+     "w": "u",
+     "s": 32.335,
+     "e": 32.517
+    },
+    {
+     "w": "orina",
+     "s": 32.517,
+     "e": 33.017
+    },
+    {
+     "w": "oscura",
+     "s": 33.017,
+     "e": 33.517
+    },
+    {
+     "w": "tras",
+     "s": 33.517,
+     "e": 33.699
+    },
+    {
+     "w": "entrenar:",
+     "s": 33.699,
+     "e": 34.199
+    },
+    {
+     "w": "consulta",
+     "s": 34.199,
+     "e": 34.699
+    },
+    {
+     "w": "pronto.",
+     "s": 34.699,
+     "e": 35.04
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "SIN GIMNASIO",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: moverte sin gimnasio.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: moverte sin gimnasio.",
+   "start": 35.32,
+   "end": 39.909,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 35.32,
+     "e": 35.834
+    },
+    {
+     "w": "tu",
+     "s": 35.834,
+     "e": 36.022
+    },
+    {
+     "w": "ventana",
+     "s": 36.022,
+     "e": 36.537
+    },
+    {
+     "w": "en",
+     "s": 36.537,
+     "e": 36.724
+    },
+    {
+     "w": "el",
+     "s": 36.724,
+     "e": 36.912
+    },
+    {
+     "w": "link",
+     "s": 36.912,
+     "e": 37.1
+    },
+    {
+     "w": "de",
+     "s": 37.1,
+     "e": 37.288
+    },
+    {
+     "w": "mi",
+     "s": 37.288,
+     "e": 37.475
+    },
+    {
+     "w": "perfil.",
+     "s": 37.475,
+     "e": 37.827
+    },
+    {
+     "w": "Sígueme",
+     "s": 37.827,
+     "e": 38.341
+    },
+    {
+     "w": "para:",
+     "s": 38.341,
+     "e": 38.692
+    },
+    {
+     "w": "moverte",
+     "s": 38.692,
+     "e": 39.206
+    },
+    {
+     "w": "sin",
+     "s": 39.206,
+     "e": 39.394
+    },
+    {
+     "w": "gimnasio.",
+     "s": 39.394,
+     "e": 39.909
+    }
+   ]
+  }
+ ],
+ "total": 41.30858333333333,
+ "scene3d": "cell"
+}

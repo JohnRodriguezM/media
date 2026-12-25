@@ -1,0 +1,97 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "LA RECUPERACIÓN",
+   "big": "48h",
+   "size": 280,
+   "sub": "PARA EL MISMO MÚSCULO",
+   "pause": 0.2,
+   "say": "¿Cuarenta y ocho horas para recuperar el músculo?",
+   "show": "¿48 horas para recuperar el músculo?"
+  },
+  {
+   "vis": "texto",
+   "label": "SE ADAPTA AL DESCANSAR",
+   "say": "El entrenamiento es el estímulo; el músculo se adapta mientras descansas.",
+   "show": "El entrenamiento es el estímulo; el músculo se adapta mientras descansas."
+  },
+  {
+   "vis": "dato",
+   "label": "LAS GUÍAS SUGIEREN",
+   "value": "≈48",
+   "unit": "HORAS ENTRE SESIONES",
+   "say": "Las guías sugieren unas cuarenta y ocho horas antes de repetir el mismo músculo.",
+   "show": "Las guías sugieren unas 48 horas antes de repetir el mismo músculo."
+  },
+  {
+   "vis": "compara",
+   "a": {
+    "title": "UN DÍA",
+    "text": "Piernas"
+   },
+   "b": {
+    "title": "OTRO DÍA",
+    "text": "Brazos y espalda"
+   },
+   "say": "Puedes alternar: piernas un día, brazos y espalda otro.",
+   "show": "Puedes alternar: piernas un día, brazos y espalda otro."
+  },
+  {
+   "vis": "nivel",
+   "label": "DORMIR POCO",
+   "from": 0.9,
+   "to": 0.35,
+   "say": "Dormir poco frena la recuperación.",
+   "show": "Dormir poco frena la recuperación."
+  },
+  {
+   "vis": "lista",
+   "title": "RECUPERA MEJOR",
+   "items": [
+    "Dormir 7 a 9 horas",
+    "Proteína en cada comida",
+    "Caminar suave"
+   ],
+   "icon": "✓",
+   "color": "#7fd8a8",
+   "say": "Ayuda dormir de siete a nueve horas, comer proteína y caminar suave al descansar.",
+   "show": "Ayuda dormir de 7 a 9 horas, comer proteína y caminar suave al descansar."
+  },
+  {
+   "vis": "mito",
+   "text": "Si no duele, no sirvió",
+   "say": "Mito: si no te duele, no sirvió. El dolor no mide qué tan bien entrenaste.",
+   "show": "Mito: si no te duele, no sirvió. El dolor no mide qué tan bien entrenaste."
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "grey": true,
+   "say": "¿Hielo o masajes para recuperarte más rápido? Zona gris.",
+   "show": "¿Hielo o masajes para recuperarte más rápido? Zona gris."
+  },
+  {
+   "vis": "sello",
+   "mark": "!",
+   "text": "CONSULTA",
+   "color": "#ff8a8a",
+   "say": "Dolor muy intenso, hinchazón u orina oscura tras entrenar: consulta pronto.",
+   "show": "Dolor muy intenso, hinchazón u orina oscura tras entrenar: consulta pronto."
+  },
+  {
+   "vis": "cierre",
+   "next": "SIN GIMNASIO",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: moverte sin gimnasio.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: moverte sin gimnasio."
+  }
+ ],
+ "description": "¿Entrenas todos los días el mismo músculo? 👇\n\n→ El entrenamiento es el estímulo; el músculo se repara y se adapta mientras descansas.\n→ Las guías de ejercicio sugieren unas 48 horas antes de volver a entrenar con fuerza el mismo grupo muscular.\n→ Puedes alternar: piernas un día, brazos y espalda otro.\n→ Dormir poco frena la recuperación.\n✅ Ayuda: dormir de 7 a 9 horas, comer proteína en cada comida y caminar suave en los días de descanso.\n❌ Mito: \"si no te duele, no sirvió\". El dolor muscular no mide qué tan bien entrenaste.\n⚠️ ¿Hielo o masajes para recuperarte más rápido? Zona gris: los estudios son mixtos y el efecto, si existe, es pequeño.\n⚠️ Dolor muy intenso, hinchazón o la orina oscura después de entrenar: consulta pronto.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Cuántos días descansas a la semana? Te leo en comentarios.\n\nPróximo video: MOVERTE SIN GIMNASIO\n\n#recuperacion #musculo #ejercicio #fuerza #descanso #entrenamiento #salud #medicina #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "¿Entrenas todos los días el mismo músculo? 👇\n\n→ El entrenamiento es el estímulo; el músculo se repara y se adapta mientras descansas.\n→ Las guías de ejercicio sugieren unas 48 horas antes de volver a entrenar con fuerza el mismo grupo muscular.\n→ Puedes alternar: piernas un día, brazos y espalda otro.\n→ Dormir poco frena la recuperación.\n✅ Ayuda: dormir de 7 a 9 horas, comer proteína en cada comida y caminar suave en los días de descanso.\n❌ Mito: \"si no te duele, no sirvió\". El dolor muscular no mide qué tan bien entrenaste.\n⚠️ ¿Hielo o masajes para recuperarte más rápido? Zona gris: los estudios son mixtos y el efecto, si existe, es pequeño.\n⚠️ Dolor muy intenso, hinchazón o la orina oscura después de entrenar: consulta pronto.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Cuántos días descansas a la semana? Te leo en comentarios.\n\nPróximo video: MOVERTE SIN GIMNASIO\n\n#recuperacion #musculo #ejercicio #salud #dosisdeciencia"
+}
