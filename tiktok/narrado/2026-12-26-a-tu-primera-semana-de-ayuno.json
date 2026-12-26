@@ -1,0 +1,77 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "PRIMERA SEMANA",
+   "big": "7",
+   "size": 300,
+   "sub": "DÍAS PARA EMPEZAR",
+   "pause": 0.2,
+   "say": "Siete días: tu primera semana de ayuno.",
+   "show": "7 días: tu primera semana de ayuno."
+  },
+  {
+   "vis": "linea",
+   "h": 12,
+   "label": "DÍAS 1 A 3",
+   "label2": "12 HORAS",
+   "say": "Días uno a tres: doce horas, por ejemplo de ocho de la noche a ocho de la mañana.",
+   "show": "Días 1 a 3: 12 horas, por ejemplo de 8 de la noche a 8 de la mañana."
+  },
+  {
+   "vis": "barras",
+   "label": "DÍAS 4 A 7",
+   "from": 0.5,
+   "to": 0.58,
+   "color": "#7fd8a8",
+   "h": 14,
+   "say": "Días cuatro a siete: si te sientes bien, sube a trece o catorce horas.",
+   "show": "Días 4 a 7: si te sientes bien, sube a 13 o 14 horas."
+  },
+  {
+   "vis": "texto",
+   "label": "HAMBRE A TU HORA",
+   "say": "Es normal sentir hambre a tu hora de comer de siempre; suele pasar en un rato.",
+   "show": "Es normal sentir hambre a tu hora de comer de siempre; suele pasar en un rato."
+  },
+  {
+   "vis": "mito",
+   "text": "Hay que llegar a 16 horas ya",
+   "say": "Mito: la primera semana tienes que llegar a dieciséis horas. No hay prisa.",
+   "show": "Mito: la primera semana tienes que llegar a 16 horas. No hay prisa."
+  },
+  {
+   "vis": "lista",
+   "title": "PARA Y CONSULTA SI",
+   "items": [
+    "Mareo fuerte",
+    "Palpitaciones",
+    "Desmayo"
+   ],
+   "icon": "!",
+   "color": "#ffc46b",
+   "say": "Si tienes mareo fuerte, palpitaciones o te desmayas, rompe el ayuno y consulta.",
+   "show": "Si tienes mareo fuerte, palpitaciones o te desmayas, rompe el ayuno y consulta."
+  },
+  {
+   "vis": "sello",
+   "mark": "!",
+   "text": "CONSULTA ANTES",
+   "color": "#ffb86b",
+   "say": "Con diabetes con medicamentos, embarazo, lactancia o trastorno alimentario, habla antes con tu médico.",
+   "show": "Con diabetes con medicamentos, embarazo, lactancia o trastorno alimentario, habla antes con tu médico."
+  },
+  {
+   "vis": "cierre",
+   "next": "HORA 14",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: la hora catorce.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: la hora 14."
+  }
+ ],
+ "description": "Tu primera semana de ayuno, día por día 👇\n\n→ Días 1 a 3: 12 horas sin comer. Por ejemplo, de 8 de la noche a 8 de la mañana.\n→ Días 4 a 7: si te sientes bien, sube a 13 o 14 horas. No hay prisa.\n→ Es normal sentir hambre a tu hora de comer de siempre; suele pasar en un rato.\n❌ Mito: \"la primera semana tienes que llegar a 16 horas\". Lo que importa es un horario que puedas sostener.\n⚠️ Si tienes mareo fuerte, palpitaciones o te desmayas, rompe el ayuno y consulta.\n⚠️ Si tienes diabetes con medicamentos, estás embarazada o lactando, o tienes o tuviste un trastorno alimentario, habla antes con tu médico.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿En qué día de tu primera semana vas? Te leo en comentarios.\n\nPróximo video: HORA 14\n\n#ayunointermitente #ayuno #ayuno12horas #primerasemana #salud #medicina #habitossaludables #nutricion #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "Tu primera semana de ayuno, día por día 👇\n\n→ Días 1 a 3: 12 horas sin comer. Por ejemplo, de 8 de la noche a 8 de la mañana.\n→ Días 4 a 7: si te sientes bien, sube a 13 o 14 horas. No hay prisa.\n→ Es normal sentir hambre a tu hora de comer de siempre; suele pasar en un rato.\n❌ Mito: \"la primera semana tienes que llegar a 16 horas\". Lo que importa es un horario que puedas sostener.\n⚠️ Si tienes mareo fuerte, palpitaciones o te desmayas, rompe el ayuno y consulta.\n⚠️ Si tienes diabetes con medicamentos, estás embarazada o lactando, o tienes o tuviste un trastorno alimentario, habla antes con tu médico.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿En qué día de tu primera semana vas? Te leo en comentarios.\n\nPróximo video: HORA 14\n\n#ayunointermitente #ayuno #salud #habitossaludables #dosisdeciencia"
+}

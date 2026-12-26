@@ -1,0 +1,658 @@
+{
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "INTESTINO-CEREBRO",
+   "big": "38",
+   "size": 300,
+   "sub": "BILLONES DE BACTERIAS",
+   "pause": 0.2,
+   "say": "Treinta y ocho billones de bacterias viven en ti.",
+   "show": "38 billones de bacterias viven en ti.",
+   "start": 0.45,
+   "end": 3.334,
+   "words": [
+    {
+     "w": "38",
+     "s": 0.45,
+     "e": 1.054
+    },
+    {
+     "w": "billones",
+     "s": 1.054,
+     "e": 1.657
+    },
+    {
+     "w": "de",
+     "s": 1.657,
+     "e": 1.878
+    },
+    {
+     "w": "bacterias",
+     "s": 1.878,
+     "e": 2.481
+    },
+    {
+     "w": "viven",
+     "s": 2.481,
+     "e": 2.893
+    },
+    {
+     "w": "en",
+     "s": 2.893,
+     "e": 3.114
+    },
+    {
+     "w": "ti.",
+     "s": 3.114,
+     "e": 3.334
+    }
+   ]
+  },
+  {
+   "vis": "texto",
+   "label": "CASI TODAS EN EL COLON",
+   "say": "Casi todas viven en tu colon, no en el estómago.",
+   "show": "Casi todas viven en tu colon, no en el estómago.",
+   "start": 3.534,
+   "end": 6.103,
+   "words": [
+    {
+     "w": "Casi",
+     "s": 3.534,
+     "e": 3.833
+    },
+    {
+     "w": "todas",
+     "s": 3.833,
+     "e": 4.131
+    },
+    {
+     "w": "viven",
+     "s": 4.131,
+     "e": 4.43
+    },
+    {
+     "w": "en",
+     "s": 4.43,
+     "e": 4.589
+    },
+    {
+     "w": "tu",
+     "s": 4.589,
+     "e": 4.749
+    },
+    {
+     "w": "colon,",
+     "s": 4.749,
+     "e": 5.048
+    },
+    {
+     "w": "no",
+     "s": 5.048,
+     "e": 5.207
+    },
+    {
+     "w": "en",
+     "s": 5.207,
+     "e": 5.367
+    },
+    {
+     "w": "el",
+     "s": 5.367,
+     "e": 5.527
+    },
+    {
+     "w": "estómago.",
+     "s": 5.527,
+     "e": 6.103
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "QUÉ HACEN",
+   "items": [
+    "Fermentan la fibra",
+    "Frenan microbios dañinos",
+    "Entrenan tus defensas"
+   ],
+   "icon": "✓",
+   "color": "#7ee0a8",
+   "say": "Fermentan la fibra que no digieres, frenan microbios dañinos y entrenan tus defensas.",
+   "show": "Fermentan la fibra que no digieres, frenan microbios dañinos y entrenan tus defensas.",
+   "start": 6.383,
+   "end": 11.142,
+   "words": [
+    {
+     "w": "Fermentan",
+     "s": 6.383,
+     "e": 6.901
+    },
+    {
+     "w": "la",
+     "s": 6.901,
+     "e": 7.09
+    },
+    {
+     "w": "fibra",
+     "s": 7.09,
+     "e": 7.443
+    },
+    {
+     "w": "que",
+     "s": 7.443,
+     "e": 7.632
+    },
+    {
+     "w": "no",
+     "s": 7.632,
+     "e": 7.821
+    },
+    {
+     "w": "digieres,",
+     "s": 7.821,
+     "e": 8.339
+    },
+    {
+     "w": "frenan",
+     "s": 8.339,
+     "e": 8.692
+    },
+    {
+     "w": "microbios",
+     "s": 8.692,
+     "e": 9.21
+    },
+    {
+     "w": "dañinos",
+     "s": 9.21,
+     "e": 9.728
+    },
+    {
+     "w": "y",
+     "s": 9.728,
+     "e": 9.917
+    },
+    {
+     "w": "entrenan",
+     "s": 9.917,
+     "e": 10.435
+    },
+    {
+     "w": "tus",
+     "s": 10.435,
+     "e": 10.624
+    },
+    {
+     "w": "defensas.",
+     "s": 10.624,
+     "e": 11.142
+    }
+   ]
+  },
+  {
+   "vis": "dato",
+   "label": "ESPECIES CONOCIDAS",
+   "value": "+1.000",
+   "unit": "CADA QUIEN, SU MEZCLA",
+   "say": "Se conocen más de mil especies, y cada persona tiene su mezcla.",
+   "show": "Se conocen más de 1.000 especies, y cada persona tiene su mezcla.",
+   "start": 11.422,
+   "end": 15.009,
+   "words": [
+    {
+     "w": "Se",
+     "s": 11.422,
+     "e": 11.582
+    },
+    {
+     "w": "conocen",
+     "s": 11.582,
+     "e": 12.02
+    },
+    {
+     "w": "más",
+     "s": 12.02,
+     "e": 12.179
+    },
+    {
+     "w": "de",
+     "s": 12.179,
+     "e": 12.339
+    },
+    {
+     "w": "1.000",
+     "s": 12.339,
+     "e": 12.917
+    },
+    {
+     "w": "especies,",
+     "s": 12.917,
+     "e": 13.355
+    },
+    {
+     "w": "y",
+     "s": 13.355,
+     "e": 13.515
+    },
+    {
+     "w": "cada",
+     "s": 13.515,
+     "e": 13.813
+    },
+    {
+     "w": "persona",
+     "s": 13.813,
+     "e": 14.252
+    },
+    {
+     "w": "tiene",
+     "s": 14.252,
+     "e": 14.551
+    },
+    {
+     "w": "su",
+     "s": 14.551,
+     "e": 14.71
+    },
+    {
+     "w": "mezcla.",
+     "s": 14.71,
+     "e": 15.009
+    }
+   ]
+  },
+  {
+   "vis": "barras",
+   "label": "MÁS PLANTAS, MÁS VARIEDAD",
+   "from": 0.45,
+   "to": 0.85,
+   "color": "#73eff7",
+   "say": "Comer más variedad de plantas se asocia con una microbiota más variada.",
+   "show": "Comer más variedad de plantas se asocia con una microbiota más variada.",
+   "start": 15.289,
+   "end": 19.368,
+   "words": [
+    {
+     "w": "Comer",
+     "s": 15.289,
+     "e": 15.629
+    },
+    {
+     "w": "más",
+     "s": 15.629,
+     "e": 15.811
+    },
+    {
+     "w": "variedad",
+     "s": 15.811,
+     "e": 16.309
+    },
+    {
+     "w": "de",
+     "s": 16.309,
+     "e": 16.491
+    },
+    {
+     "w": "plantas",
+     "s": 16.491,
+     "e": 16.831
+    },
+    {
+     "w": "se",
+     "s": 16.831,
+     "e": 17.012
+    },
+    {
+     "w": "asocia",
+     "s": 17.012,
+     "e": 17.51
+    },
+    {
+     "w": "con",
+     "s": 17.51,
+     "e": 17.692
+    },
+    {
+     "w": "una",
+     "s": 17.692,
+     "e": 18.032
+    },
+    {
+     "w": "microbiota",
+     "s": 18.032,
+     "e": 18.688
+    },
+    {
+     "w": "más",
+     "s": 18.688,
+     "e": 18.87
+    },
+    {
+     "w": "variada.",
+     "s": 18.87,
+     "e": 19.368
+    }
+   ]
+  },
+  {
+   "vis": "mito",
+   "text": "Un test te dice qué comer",
+   "say": "Mito: un test de microbioma te dice qué comer. No hay pruebas suficientes.",
+   "show": "Mito: un test de microbioma te dice qué comer. No hay pruebas suficientes.",
+   "start": 19.648,
+   "end": 23.748,
+   "words": [
+    {
+     "w": "Mito:",
+     "s": 19.648,
+     "e": 20.001
+    },
+    {
+     "w": "un",
+     "s": 20.001,
+     "e": 20.19
+    },
+    {
+     "w": "test",
+     "s": 20.19,
+     "e": 20.379
+    },
+    {
+     "w": "de",
+     "s": 20.379,
+     "e": 20.568
+    },
+    {
+     "w": "microbioma",
+     "s": 20.568,
+     "e": 21.25
+    },
+    {
+     "w": "te",
+     "s": 21.25,
+     "e": 21.439
+    },
+    {
+     "w": "dice",
+     "s": 21.439,
+     "e": 21.792
+    },
+    {
+     "w": "qué",
+     "s": 21.792,
+     "e": 21.981
+    },
+    {
+     "w": "comer.",
+     "s": 21.981,
+     "e": 22.335
+    },
+    {
+     "w": "No",
+     "s": 22.335,
+     "e": 22.524
+    },
+    {
+     "w": "hay",
+     "s": 22.524,
+     "e": 22.713
+    },
+    {
+     "w": "pruebas",
+     "s": 22.713,
+     "e": 23.066
+    },
+    {
+     "w": "suficientes.",
+     "s": 23.066,
+     "e": 23.748
+    }
+   ]
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "grey": true,
+   "say": "¿Influye en tu ánimo? En personas, zona gris.",
+   "show": "¿Influye en tu ánimo? En personas, zona gris.",
+   "start": 24.028,
+   "end": 26.545,
+   "words": [
+    {
+     "w": "¿Influye",
+     "s": 24.028,
+     "e": 24.517
+    },
+    {
+     "w": "en",
+     "s": 24.517,
+     "e": 24.696
+    },
+    {
+     "w": "tu",
+     "s": 24.696,
+     "e": 24.875
+    },
+    {
+     "w": "ánimo?",
+     "s": 24.875,
+     "e": 25.364
+    },
+    {
+     "w": "En",
+     "s": 25.364,
+     "e": 25.543
+    },
+    {
+     "w": "personas,",
+     "s": 25.543,
+     "e": 26.032
+    },
+    {
+     "w": "zona",
+     "s": 26.032,
+     "e": 26.366
+    },
+    {
+     "w": "gris.",
+     "s": 26.366,
+     "e": 26.545
+    }
+   ]
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA SI",
+   "items": [
+    "Sangre en las heces",
+    "Ritmo que cambia y no vuelve",
+    "Bajas de peso sin buscarlo"
+   ],
+   "icon": "!",
+   "color": "#ffc46b",
+   "say": "Consulta si ves sangre en las heces, tu ritmo cambia y no vuelve, o bajas de peso sin buscarlo.",
+   "show": "Consulta si ves sangre en las heces, tu ritmo cambia y no vuelve, o bajas de peso sin buscarlo.",
+   "start": 26.825,
+   "end": 32.098,
+   "words": [
+    {
+     "w": "Consulta",
+     "s": 26.825,
+     "e": 27.33
+    },
+    {
+     "w": "si",
+     "s": 27.33,
+     "e": 27.515
+    },
+    {
+     "w": "ves",
+     "s": 27.515,
+     "e": 27.7
+    },
+    {
+     "w": "sangre",
+     "s": 27.7,
+     "e": 28.045
+    },
+    {
+     "w": "en",
+     "s": 28.045,
+     "e": 28.229
+    },
+    {
+     "w": "las",
+     "s": 28.229,
+     "e": 28.414
+    },
+    {
+     "w": "heces,",
+     "s": 28.414,
+     "e": 28.759
+    },
+    {
+     "w": "tu",
+     "s": 28.759,
+     "e": 28.944
+    },
+    {
+     "w": "ritmo",
+     "s": 28.944,
+     "e": 29.289
+    },
+    {
+     "w": "cambia",
+     "s": 29.289,
+     "e": 29.634
+    },
+    {
+     "w": "y",
+     "s": 29.634,
+     "e": 29.819
+    },
+    {
+     "w": "no",
+     "s": 29.819,
+     "e": 30.003
+    },
+    {
+     "w": "vuelve,",
+     "s": 30.003,
+     "e": 30.348
+    },
+    {
+     "w": "o",
+     "s": 30.348,
+     "e": 30.533
+    },
+    {
+     "w": "bajas",
+     "s": 30.533,
+     "e": 30.878
+    },
+    {
+     "w": "de",
+     "s": 30.878,
+     "e": 31.063
+    },
+    {
+     "w": "peso",
+     "s": 31.063,
+     "e": 31.408
+    },
+    {
+     "w": "sin",
+     "s": 31.408,
+     "e": 31.592
+    },
+    {
+     "w": "buscarlo.",
+     "s": 31.592,
+     "e": 32.098
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "next": "EL ESTREÑIMIENTO",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: el estreñimiento.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: el estreñimiento.",
+   "start": 32.378,
+   "end": 36.563,
+   "words": [
+    {
+     "w": "Calcula",
+     "s": 32.378,
+     "e": 32.867
+    },
+    {
+     "w": "tu",
+     "s": 32.867,
+     "e": 33.046
+    },
+    {
+     "w": "ventana",
+     "s": 33.046,
+     "e": 33.535
+    },
+    {
+     "w": "en",
+     "s": 33.535,
+     "e": 33.714
+    },
+    {
+     "w": "el",
+     "s": 33.714,
+     "e": 33.892
+    },
+    {
+     "w": "link",
+     "s": 33.892,
+     "e": 34.071
+    },
+    {
+     "w": "de",
+     "s": 34.071,
+     "e": 34.249
+    },
+    {
+     "w": "mi",
+     "s": 34.249,
+     "e": 34.428
+    },
+    {
+     "w": "perfil.",
+     "s": 34.428,
+     "e": 34.762
+    },
+    {
+     "w": "Sígueme",
+     "s": 34.762,
+     "e": 35.251
+    },
+    {
+     "w": "para:",
+     "s": 35.251,
+     "e": 35.585
+    },
+    {
+     "w": "el",
+     "s": 35.585,
+     "e": 35.764
+    },
+    {
+     "w": "estreñimiento.",
+     "s": 35.764,
+     "e": 36.563
+    }
+   ]
+  }
+ ],
+ "total": 37.963375,
+ "scene3d": "cell"
+}

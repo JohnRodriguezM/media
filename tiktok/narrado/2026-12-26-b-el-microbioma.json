@@ -1,0 +1,90 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "scene3d": "cell",
+ "beats": [
+  {
+   "vis": "gancho",
+   "kicker": "INTESTINO-CEREBRO",
+   "big": "38",
+   "size": 300,
+   "sub": "BILLONES DE BACTERIAS",
+   "pause": 0.2,
+   "say": "Treinta y ocho billones de bacterias viven en ti.",
+   "show": "38 billones de bacterias viven en ti."
+  },
+  {
+   "vis": "texto",
+   "label": "CASI TODAS EN EL COLON",
+   "say": "Casi todas viven en tu colon, no en el estómago.",
+   "show": "Casi todas viven en tu colon, no en el estómago."
+  },
+  {
+   "vis": "lista",
+   "title": "QUÉ HACEN",
+   "items": [
+    "Fermentan la fibra",
+    "Frenan microbios dañinos",
+    "Entrenan tus defensas"
+   ],
+   "icon": "✓",
+   "color": "#7ee0a8",
+   "say": "Fermentan la fibra que no digieres, frenan microbios dañinos y entrenan tus defensas.",
+   "show": "Fermentan la fibra que no digieres, frenan microbios dañinos y entrenan tus defensas."
+  },
+  {
+   "vis": "dato",
+   "label": "ESPECIES CONOCIDAS",
+   "value": "+1.000",
+   "unit": "CADA QUIEN, SU MEZCLA",
+   "say": "Se conocen más de mil especies, y cada persona tiene su mezcla.",
+   "show": "Se conocen más de 1.000 especies, y cada persona tiene su mezcla."
+  },
+  {
+   "vis": "barras",
+   "label": "MÁS PLANTAS, MÁS VARIEDAD",
+   "from": 0.45,
+   "to": 0.85,
+   "color": "#73eff7",
+   "say": "Comer más variedad de plantas se asocia con una microbiota más variada.",
+   "show": "Comer más variedad de plantas se asocia con una microbiota más variada."
+  },
+  {
+   "vis": "mito",
+   "text": "Un test te dice qué comer",
+   "say": "Mito: un test de microbioma te dice qué comer. No hay pruebas suficientes.",
+   "show": "Mito: un test de microbioma te dice qué comer. No hay pruebas suficientes."
+  },
+  {
+   "vis": "sello",
+   "mark": "?",
+   "text": "ZONA GRIS",
+   "color": "#b9b9c8",
+   "grey": true,
+   "say": "¿Influye en tu ánimo? En personas, zona gris.",
+   "show": "¿Influye en tu ánimo? En personas, zona gris."
+  },
+  {
+   "vis": "lista",
+   "title": "CONSULTA SI",
+   "items": [
+    "Sangre en las heces",
+    "Ritmo que cambia y no vuelve",
+    "Bajas de peso sin buscarlo"
+   ],
+   "icon": "!",
+   "color": "#ffc46b",
+   "say": "Consulta si ves sangre en las heces, tu ritmo cambia y no vuelve, o bajas de peso sin buscarlo.",
+   "show": "Consulta si ves sangre en las heces, tu ritmo cambia y no vuelve, o bajas de peso sin buscarlo."
+  },
+  {
+   "vis": "cierre",
+   "next": "EL ESTREÑIMIENTO",
+   "pause": 0.6,
+   "say": "Calcula tu ventana en el link de mi perfil. Sígueme para: el estreñimiento.",
+   "show": "Calcula tu ventana en el link de mi perfil. Sígueme para: el estreñimiento."
+  }
+ ],
+ "description": "38 billones de bacterias viven en ti: tu microbioma 👇\n\n→ Son más o menos tantas como tus propias células, y casi todas viven en el colon, no en el estómago.\n✅ Fermentan la fibra que tú no digieres, ayudan a frenar microbios dañinos y entrenan tus defensas.\n→ Se conocen más de 1.000 especies, y cada persona tiene su propia mezcla.\n✅ Comer más variedad de plantas (frutas, verduras, legumbres, granos enteros) se asocia con una microbiota más variada.\n❌ Mito: \"un test de microbioma te dice qué comer\". Hoy no hay pruebas suficientes para eso.\n⚠️ ¿El microbioma influye en el ánimo? En ratones sí; en personas es zona gris.\n⚠️ Consulta si ves sangre en las heces, un cambio en tu ritmo intestinal que no se va, o bajas de peso sin buscarlo.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Cuántas plantas distintas comiste esta semana? Te leo en comentarios.\n\nPróximo video: EL ESTREÑIMIENTO\n\n#microbioma #microbiota #intestino #saluddigestiva #bacterias #salud #medicina #ciencia #dosisdeciencia #ladosisdeciencia",
+ "description_ig": "38 billones de bacterias viven en ti: tu microbioma 👇\n\n→ Son más o menos tantas como tus propias células, y casi todas viven en el colon, no en el estómago.\n✅ Fermentan la fibra que tú no digieres, ayudan a frenar microbios dañinos y entrenan tus defensas.\n→ Se conocen más de 1.000 especies, y cada persona tiene su propia mezcla.\n✅ Comer más variedad de plantas (frutas, verduras, legumbres, granos enteros) se asocia con una microbiota más variada.\n❌ Mito: \"un test de microbioma te dice qué comer\". Hoy no hay pruebas suficientes para eso.\n⚠️ ¿El microbioma influye en el ánimo? En ratones sí; en personas es zona gris.\n⚠️ Consulta si ves sangre en las heces, un cambio en tu ritmo intestinal que no se va, o bajas de peso sin buscarlo.\n\nCalcula gratis tu ventana de ayuno ideal: link en el perfil.\n\n¿Cuántas plantas distintas comiste esta semana? Te leo en comentarios.\n\nPróximo video: EL ESTREÑIMIENTO\n\n#microbioma #microbiota #intestino #salud #dosisdeciencia"
+}
